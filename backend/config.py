@@ -14,8 +14,8 @@ class Settings:
 
 def load_settings() -> Settings:
     provider = os.getenv("LLM_PROVIDER", "ollama").strip().lower()
-    if provider not in {"ollama", "gemini"}:
-        raise ValueError("LLM_PROVIDER must be either 'ollama' or 'gemini'.")
+    if provider not in {"ollama", "gemini", "faq"}:
+        raise ValueError("LLM_PROVIDER must be 'faq', 'ollama' or 'gemini'.")
 
     return Settings(
         provider=provider,

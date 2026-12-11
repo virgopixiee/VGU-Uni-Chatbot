@@ -1,6 +1,7 @@
 import csv
 import json
-import re
+from collections import Counter
+from tempfile import NamedTemporaryFile
 from pathlib import Path
 
 CURATED_DIR = Path("data/curated")
@@ -47,102 +48,43 @@ def read_rows(path: Path) -> list[dict[str, str]]:
     return result
 
 
-def sheet_pages() -> list[dict] | None:
-    """Pages from the data team's spreadsheet. None if no sheet file exists."""
-    files = sorted(
-        p
-        for p in CURATED_DIR.glob("*")
-        if p.suffix.lower() in {".csv", ".xlsx"} and not p.name.startswith("~$")
-    )
-    if not files:
-        return None
-    pages, seen_ids = [], set()
-    problems = 0
-    for path in files:
-        rows = read_rows(path)
-        if not rows:
-            print(f"{path.name}: no rows found")
-            continue
-        missing = [c for c in REQUIRED_COLUMNS if c not in rows[0]]
-        if missing:
-            raise SystemExit(f"{path.name}: missing column(s): {', '.join(missing)}")
-        kept = 0
-        for n, row in enumerate(rows, start=2):  # row 1 is the header
-            rid = row.get("id", "")
-            lang = row.get("language", "").lower()
-            if any(not row.get(c) for c in REQUIRED_COLUMNS):
-                print(f"  skipped {path.name} row {n} ({rid or 'no id'}): empty required cell")
-                problems += 1
-                continue
-            if rid in seen_ids:
-                print(f"  skipped {path.name} row {n} ({rid}): duplicate id")
-                problems += 1
-                continue
-            seen_ids.add(rid)
-            if lang not in LANGS:
-                continue
-            lines = [row["question"], row["answer"]]
-            category = row["category"].replace("_", " ")
-            lines.append(f"Topic: {category}")
-            if row.get("year"):
-                lines.append(f"Applies to: {row['year']}")
-            note = row.get("note", "")
-            status = row.get("status", "").lower()
-            if status == "needs_confirmation" or "confirm" in note.lower():
-                lines.append(f"Note: {note or 'Not confirmed. Check with VGU.'}")
-            pages.append(
-                {
-                    "url": row["source"],
-                    "title": row["question"],
-                    "text": "\n".join(lines),
-                    "lang": lang,
-                }
-            )
-            kept += 1
-        print(f"Spreadsheet {path.name}: {kept} pages ({', '.join(LANGS)})")
-    if problems:
-        print(f"  {problems} row(s) skipped, please tell the data team")
-    return pages
-
-
-def split_sections(file_title: str, text: str) -> list[tuple[str, str]]:
-    """Split Markdown text at headings; otherwise keep it as one section."""
-    parts = re.split(r"^(#{1,3} .+)$", text, flags=re.MULTILINE)
-    sections = []
-    if parts[0].strip():
-        sections.append((file_title, parts[0].strip()))
-    for heading, body in zip(parts[1::2], parts[2::2]):
-        if body.strip():
-            sections.append(
-                (f"{file_title} - {heading.lstrip('# ').strip()}", body.strip())
-            )
-    return sections
-
-
-def curated_pages() -> list[dict]:
-    CURATED_DIR.mkdir(parents=True, exist_ok=True)
+def sheet_pages() -> list[dict]:
+    workbook = CURATED_DIR / "knowledge_base_v4.xlsx"
+    if not workbook.is_file():
+        raise SystemExit(f"Missing pilot workbook: {workbook}")
+    rows = read_rows(workbook)
+    required = {*REQUIRED_COLUMNS, "record_type", "verification_status", "group_id"}
+    if not rows or required.difference(rows[0]):
+        raise SystemExit("The pilot workbook is empty or missing v4 columns.")
     pages = []
-    for path in sorted(CURATED_DIR.rglob("*")):
-        if path.suffix.lower() not in {".txt", ".md"}:
+    ids = set()
+    counts = Counter()
+    for row in rows:
+        lang, kind = row["language"], row["record_type"]
+        if lang not in LANGS or kind not in {"kb_faq", "corpus_section"}:
             continue
-        text = path.read_text(encoding="utf-8")
-        title = path.stem.replace("_", " ").replace("-", " ")
-        for section_title, body in split_sections(title, text):
-            pages.append(
-                {"url": path.as_posix(), "title": section_title, "text": body}
-            )
-    print(f"Curated text files: {len(pages)} sections")
+        if row["verification_status"] != "VERIFIED":
+            continue
+        if any(not row[k] for k in required) or row["id"] in ids:
+            raise SystemExit(f"Invalid or duplicate knowledge record: {row['id']}")
+        ids.add(row["id"])
+        counts[lang, kind] += 1
+        pages.append(dict(url=row["source"], title=row["question"],
+                          text=row["answer"], lang=lang, group=row["group_id"]))
+    if not pages:
+        raise SystemExit("No verified pilot records found.")
+    for (lang, kind), count in sorted(counts.items()):
+        print(f"{lang} {kind}: {count}")
     return pages
 
 
 def build_primary() -> None:
-    # The .xlsx/.csv files in data/curated/ are the only data source.
     pages = sheet_pages()
-    if pages is None:
-        raise SystemExit("No .xlsx or .csv file found in data/curated/. Add the spreadsheet first.")
-    pages += curated_pages()
-    PRIMARY_OUT.write_text(json.dumps(pages, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Primary: wrote {len(pages)} pages to {PRIMARY_OUT}")
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=PRIMARY_OUT.parent,
+                            delete=False) as output:
+        json.dump(pages, output, ensure_ascii=False, indent=2)
+    Path(output.name).replace(PRIMARY_OUT)
+    print(f"Indexed {len(pages)} records from v4.")
 
 
 if __name__ == "__main__":
