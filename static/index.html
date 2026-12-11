@@ -1,1 +1,18 @@
-
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e39"><title>VGU · CSE Assistant</title>
+  <link rel="stylesheet" href="/static/site.css"><script defer src="/static/chat.js"></script>
+</head>
+<body>
+<header><div class="brand"><strong>VGU</strong><span>CSE Assistant</span></div>
+<nav aria-label="Language"><button id="vi" lang="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button><button id="en" lang="en" aria-label="English" aria-pressed="false">EN</button></nav></header>
+<main>
+<section id="intro"><div class="eyebrow">VIETNAMESE-GERMAN UNIVERSITY</div>
+<h1 id="heading"></h1><p id="description"></p>
+<div id="topics"></div></section>
+<div id="conversation" role="log" aria-live="polite"></div>
+<form><label for="question" id="label"></label><div class="field"><textarea id="question" rows="2" maxlength="1000" required></textarea><button id="send" type="submit"><span id="send-label"></span> ↑</button></div>
+<small id="status" role="status"></small></form>
+</main></body></html>

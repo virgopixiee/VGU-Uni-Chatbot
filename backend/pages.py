@@ -7,6 +7,7 @@ class Page:
     title: str
     text: str
     lang: str = ""
+    group: str = ""
 
 
 def serialize_pages(pages: list[Page]) -> list[dict[str, str]]:
@@ -20,6 +21,6 @@ def deserialize_pages(items: list[dict[str, str]]) -> list[Page]:
         if isinstance(url, str) and isinstance(title, str) and isinstance(text, str):
             lang = item.get("lang")
             pages.append(
-                Page(url=url, title=title, text=text, lang=lang if isinstance(lang, str) else "")
+                Page(url=url, title=title, text=text, group=item.get("group", ""), lang=lang if isinstance(lang, str) else "")
             )
     return pages

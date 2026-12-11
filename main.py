@@ -7,12 +7,14 @@ from pathlib import Path
 
 import httpx
 from fastapi import FastAPI, HTTPException
+from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from backend.config import load_settings
 from backend.pages import Page, deserialize_pages
-from backend.llm import answer_question
+from backend.faq import direct_answer, confident_match, normalized, paraphrase_answer
+from backend.llm import answer_question, NO_INFO_MESSAGES
 from backend.search import SearchResult, search_pages
 from dotenv import load_dotenv
 load_dotenv()
@@ -25,6 +27,9 @@ pages: list[Page] = []
 pages_by_lang: dict[str, list[Page]] = {"en": [], "vi": []}
 data_path = Path(settings.data_file)
 web_root = Path(__file__).parent / "static"
+
+
+app.mount("/static", StaticFiles(directory=web_root), name="static")
 
 
 class ChatRequest(BaseModel):
@@ -117,6 +122,8 @@ def find_sources(question: str) -> tuple[str, list[SearchResult]]:
         hits = search_pages(question, pages_by_lang[lang], limit=6)
         if hits and (not best or hits[0].score > best[0].score):
             best_lang, best = lang, hits
+    if forced is None and len(_plain_words(question) & VIETNAMESE_HINT_WORDS) >= 2:
+        return "vi", search_pages(question, pages_by_lang["vi"], limit=6)
     if best_lang is None:  # nothing matched: only guess the language of the reply
         vietnamese = forced or len(_plain_words(question) & VIETNAMESE_HINT_WORDS) >= 2
         best_lang = "vi" if vietnamese else "en"
@@ -134,13 +141,44 @@ def chat(request: ChatRequest) -> dict[str, object]:
             detail="No knowledge base is loaded yet. Run scripts/build_pages.py first.",
         )
     language, sources = find_sources(text)
-    try:
-        answer = answer_question(text, sources, settings, language)
-    except (httpx.HTTPError, RuntimeError, ValueError) as exc:
-        logger.exception("The configured language model could not answer.")
-        raise HTTPException(status_code=502, detail=str(exc)) from exc
+    choices = []
+    vi = language == "vi"
+    query = normalized(text)
+    direct = direct_answer(text, pages_by_lang[language])
+    if direct:
+        answer, sources = direct.page.text, [direct]
+    elif re.fullmatch(r"(diem chuan( nganh)? cse|cse (admission )?cutoff)( score)?", query):
+        answer = ("Bạn muốn xem điểm chuẩn CSE năm nào và theo phương thức nào (THPT hay TestAS)?"
+                  if vi else "Which admission year and route do you mean (THPT or TestAS)?")
+        sources = []
+    elif match := paraphrase_answer(text, pages_by_lang[language]):
+        answer, sources = match.page.text, [match]
+    elif confident_match(text, sources):
+        sources = sources[:1]
+        answer = sources[0].page.text
+    else:
+        # Generic question words alone are insufficient evidence of a VGU topic.
+        meaningful = _plain_words(text) - set("ai la thi gi cua co toi minh cho o va the a is what who are in of do does how much can i me at to my about for on".split())
+        sources = [s for s in sources if meaningful & _plain_words(s.page.title)]
+        if not sources:
+            answer = NO_INFO_MESSAGES[language]
+        else:
+            answer = ""
+            if settings.provider != "faq":
+                try:
+                    answer = answer_question(text, sources, settings, language)
+                except (httpx.HTTPError, RuntimeError, ValueError):
+                    logger.warning("Model unavailable; offering related workbook questions.")
+            if not answer:
+                choices = [s.page.title for s in sources[:2] if s.page.group]
+                prompt = ("Bạn muốn hỏi về nội dung nào?" if vi else "Which of these topics did you mean?")
+                answer = prompt if choices else NO_INFO_MESSAGES[language]
+                if choices:
+                    answer += "\n\n" + "\n".join("• " + title for title in choices)
+                sources = []
     return {
         "answer": answer,
+        "suggestions": choices,
         "language": language,
         "sources": [
             {
