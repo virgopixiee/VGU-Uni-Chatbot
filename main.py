@@ -13,7 +13,7 @@ from pydantic import BaseModel, Field
 
 from backend.config import load_settings
 from backend.pages import Page, deserialize_pages
-from backend.faq import direct_answer, confident_match, normalized, paraphrase_answer
+from backend.faq import direct_answer, confident_match, normalized, paraphrase_answer, related_choices
 from backend.llm import answer_question, NO_INFO_MESSAGES
 from backend.search import SearchResult, search_pages
 from dotenv import load_dotenv
@@ -170,7 +170,7 @@ def chat(request: ChatRequest) -> dict[str, object]:
                 except (httpx.HTTPError, RuntimeError, ValueError):
                     logger.warning("Model unavailable; offering related workbook questions.")
             if not answer:
-                choices = [s.page.title for s in sources[:2] if s.page.group]
+                choices = related_choices(text, sources)
                 prompt = ("Bạn muốn hỏi về nội dung nào?" if vi else "Which of these topics did you mean?")
                 answer = prompt if choices else NO_INFO_MESSAGES[language]
                 if choices:

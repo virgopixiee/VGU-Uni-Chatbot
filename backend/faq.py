@@ -90,3 +90,17 @@ def paraphrase_answer(question, pages):
         return None
     page = ranked[0][1]
     return SearchResult(page, ranked[0][0], page.text)
+
+
+def related_choices(question, sources):
+    """Only offer refinements when a candidate supports the question's vocabulary."""
+    words = set(normalized(question).split()) - FILLER
+    titles = []
+    for source in sources:
+        page = source.page
+        if not page.group or not words:
+            continue
+        evidence = set(normalized(page.title + " " + page.text).split())
+        if len(words & evidence) / len(words) >= .8:
+            titles.append(page.title)
+    return titles[:2]
