@@ -1,0 +1,288 @@
+{
+  "workbook_sha256": "4f42d179c97d3d0a815fd37a8726892dbec42dd2e32995be74b20933f918a8e2",
+  "reviews": [
+    {
+      "url": "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
+      "audit_sha256": "3f4a108fe4ceb30afccfceacbe3b1ce43db505079f99e1d109fbd876f12927a2",
+      "reviewer": "Codex data review",
+      "review_method": "Visual inspection of the downloaded scanned notice",
+      "corroborating_source": null,
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_157_tuition_2025",
+          "locator": "PDF page 5, fee table, CSE row",
+          "finding": "The 2025 domestic and international amounts are VND 42.6m and 63.9m per semester."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/14921/10713048/20250212_53_QD-DHVD_Ve%2Bviec%2Bban%2Bhanh%2BQuy%2Bdinh%2Bve%2Bhoc%2Bbong%2Btai%2Bnang%2Bcac%2Bchuong%2Btrinh%2Bdao%2Btao%2Btrinh%2Bdo%2Bdai%2Bhoc_EN.pdf/c1aedc25-178e-4ef9-9eb3-74f216de5baf#page=3",
+      "audit_sha256": "44650da6595d8732f729c21dd708483e41526aaf565c21a85df9010b594cd05d",
+      "reviewer": "Codex data review",
+      "review_method": "Visual inspection of the downloaded signed decision and scanned regulation",
+      "corroborating_source": null,
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_147_scholarship_policy",
+          "locator": "PDF pages 1 and 3, signature and Annex Article 2",
+          "finding": "Decision 53 applies from academic year 2025–26. Article 2 lists the 100, 50 and 25 percent tuition categories."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/en_GB/scholarships-for-bachelor-programs",
+      "audit_sha256": "8471b0969dcc0cb70075ccd49128f08c947069ae0030debfd36990a70f714f45",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of official search-rendered page",
+      "corroborating_source": null,
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_063_directory",
+          "locator": "Page heading, Scholarships for Bachelor Programs",
+          "finding": "This is the VGU bachelor scholarship directory, as linked in the answer."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/en_GB/study-programs/bachelor/cs",
+      "audit_sha256": "18896c8a5c7add649f6a44d972b59746264b8273a4c456cc993ce7deab16f217",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of official search-rendered page and the CSE-specific regulation",
+      "corroborating_source": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3",
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_075_award_title",
+          "locator": "Programme degree paragraph and applicable CSE regulation, Article 10",
+          "finding": "The programme page gives the B.Sc. award. Article 10 gives the exact title Bachelor of Science in Computer Science."
+        },
+        {
+          "group_id": "cse_077_exchange_degree",
+          "locator": "Programme degree paragraph, requirement to pass the Bachelor examination",
+          "finding": "The degree description requires successful completion. It gives no automatic entitlement from participating in an exchange."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs",
+      "audit_sha256": "34038e1f5b58416722f84d381ac99db78d1dd8c4a990115042ee772074386c48",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of official search-rendered fee page",
+      "corroborating_source": null,
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_158_tuition_payment_frequency",
+          "locator": "2026 fee schedule, first tuition table and its heading",
+          "finding": "The undergraduate schedule lists fee amounts per semester. The due date is a separate notice."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/eu/frequently-asked-questions-faqs-",
+      "audit_sha256": "82d6f1ec9a64822b77ec6b713078cccf29922dd34d10bda711509b13d950c745",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of the official indexed FAQ and cross-check with the official Foundation Year structure",
+      "corroborating_source": "https://vgu.edu.vn/en_GB/study-programs/bachelor/fy/program-structure",
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_037_phases",
+          "locator": "Foundation Year organization question; programme structure phase schedule",
+          "finding": "The published structure identifies two semesters and four phases. The programme structure explicitly gives eight weeks per phase."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/eu/study-programs/bachelor/fy/other-services",
+      "audit_sha256": "c43f6068e25e1f46d6eed81179207ac56281af93e5f68dd7b1cbe8079afdd901",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of the official search-rendered language centre page",
+      "corroborating_source": null,
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_097_ielts_registration",
+          "locator": "IELTS test centre, registration options and email",
+          "finding": "The centre lists fy@vgu.edu.vn for IELTS registration enquiries. The answer directs the user to confirm dates and availability."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs",
+      "audit_sha256": "d69ebf7a7efdb1e6eafab1fb9c5dd4a4d90e510eab575d0f90eb60d98da42f4b",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of the official rendered fee table and its English locale",
+      "corroborating_source": "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs",
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_057_domestic",
+          "locator": "2026 semester tuition table, Computer Science domestic column",
+          "finding": "The domestic 2026 CSE tuition rate is VND 43,700,000 per semester."
+        },
+        {
+          "group_id": "cse_058_international",
+          "locator": "2026 semester tuition table, CSE international column and footnote",
+          "finding": "The international rate is VND 65,550,000. The footnote lists exceptions for lower-middle- and low-income countries and German exchange partner universities."
+        },
+        {
+          "group_id": "cse_060_annual",
+          "locator": "2026 semester tuition table, CSE domestic column",
+          "finding": "Two semesters at the listed domestic VND 43,700,000 rate yield the stated estimate of VND 87,400,000."
+        },
+        {
+          "group_id": "cse_061_full_program",
+          "locator": "2026 semester tuition table, CSE domestic column and standard study period",
+          "finding": "Eight semesters at VND 43,700,000 yield the stated estimate of VND 349,600,000 before other charges."
+        },
+        {
+          "group_id": "cse_062_partner_fee",
+          "locator": "2026 fee schedule section 4, partner teaching fees, joint ECE and CSE entry",
+          "finding": "The partner teaching fee is EUR 560 per student, payable in VND at the exchange rate at time of payment."
+        },
+        {
+          "group_id": "cse_145_tuition_and_fees",
+          "locator": "2026 semester tuition table, CSE row and footnote",
+          "finding": "The schedule lists the domestic and international rates and the two classes of exceptions stated in the comparison."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/lo/vgu-full-merit-scholarship-for-intake-2026",
+      "audit_sha256": "cee46b834fcc1b4aba0d1c51318633d2fe6e38bb5184336e50e9018fbb96253b",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of the official search-rendered 2026 Full Merit announcement",
+      "corroborating_source": null,
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_064_full_coverage",
+          "locator": "Announcement section 1, eligibility and scholarship coverage",
+          "finding": "Eligible successful students receive 100 percent tuition for the four-year programme, subject to the renewal requirements."
+        },
+        {
+          "group_id": "cse_065_english",
+          "locator": "Announcement section 2(a), language criterion",
+          "finding": "A valid English qualification equivalent to at least IELTS Academic 7.0 is required."
+        },
+        {
+          "group_id": "cse_066_academic",
+          "locator": "Announcement section 2(b–d), academic routes",
+          "finding": "The site lists 100 percent TestAS merit, qualifying competition prizes, and international qualifying test results."
+        },
+        {
+          "group_id": "cse_067_renewal",
+          "locator": "Announcement section 3, renewal threshold",
+          "finding": "For CSE the prior year cumulative thresholds are at least 8.70 on the Vietnamese scale or strictly better than 1.70 on the German scale."
+        },
+        {
+          "group_id": "cse_068_contact",
+          "locator": "Announcement contact line, Student Affairs",
+          "finding": "The announcement identifies the Student Affairs mailbox for questions. Admissions details come from the separate admissions source."
+        },
+        {
+          "group_id": "cse_147_scholarship_policy",
+          "locator": "Announcement sections 1–3, Full Merit and maintenance",
+          "finding": "The separate 2026 Full Merit award requires the academic route and language threshold, with maintenance requirements from year two."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/vi/gia-han-hoc-phi",
+      "audit_sha256": "df5e77a79709428b482e85beeed4735e2fadb10484a9e734a2592b3e1b462a9c",
+      "reviewer": "Codex data review",
+      "review_method": "Inspection of official Vietnamese and English indexed guidance",
+      "corroborating_source": "https://vgu.edu.vn/uk/gia-han-hoc-phi",
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_117_delay_eligibility",
+          "locator": "Eligibility section",
+          "finding": "Current students with justified circumstances may apply; the review process does not grant automatic approval."
+        },
+        {
+          "group_id": "cse_118_delay_documents",
+          "locator": "How to fill in application, signature and parent/guardian confirmation",
+          "finding": "The instructions request an accurate completed and signed form with a parent or guardian confirmation."
+        },
+        {
+          "group_id": "cse_119_delay_submission",
+          "locator": "Submission methods",
+          "finding": "The published methods are a PDF to asa.ticket@vgu.edu.vn or a hard copy at Room 218 on the second floor of the Administration Building."
+        },
+        {
+          "group_id": "cse_120_delay_timeline",
+          "locator": "Submission timeline and response",
+          "finding": "The instructions require submission two weeks before the published deadline and give five working days for response to a complete valid application."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db",
+      "audit_sha256": "79fea5aa4477351aa4e15de7ca2e13bf5bdddbdb159bf5ac3c232804538b69fb",
+      "reviewer": "Codex data review",
+      "review_method": "Visual inspection of signed PDF rendered from the official file",
+      "corroborating_source": "https://vgu.edu.vn/vi/academic-regulations",
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_147_scholarship_policy",
+          "locator": "PDF p. 1, promulgating Art. 2; p. 3, annex Art. 2.1–2.2",
+          "finding": "Decision 213 replaces Decision 53 from 2026–2027. The annex lists A/B/C awards of 100%, 50%, and 25% with eligibility by admission route."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63",
+      "audit_sha256": "3a0499a69ff6445b6dc43a19b19beba76a6f4b7661273b9223df4263de872052",
+      "reviewer": "Codex data review",
+      "review_method": "Visual inspection of signed PDF rendered from the official file",
+      "corroborating_source": "https://vgu.edu.vn/vi/academic-regulations",
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_058_international",
+          "locator": "PDF p. 1, scope paragraph and country list",
+          "finding": "The 11 June 2026 Finance notice grants the Vietnamese tuition rate to students from its listed countries from semester 1 of academic year 2026–2027."
+        },
+        {
+          "group_id": "cse_145_tuition_and_fees",
+          "locator": "PDF p. 1, scope paragraph and country list",
+          "finding": "The 11 June 2026 Finance notice grants the Vietnamese tuition rate to students from its listed countries from semester 1 of academic year 2026–2027."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c",
+      "audit_sha256": "d1e81a0c971ebc6507985d9fcd78c01f9e7ba67258ffe44dc4deb9543fc9679d",
+      "reviewer": "Codex data review",
+      "review_method": "Visual inspection of signed PDF rendered from the official file",
+      "corroborating_source": "https://vgu.edu.vn/vi/academic-regulations",
+      "verified_on": "2026-12-15",
+      "expires_on": "2026-12-29",
+      "checks": [
+        {
+          "group_id": "cse_098_dorm_cost",
+          "locator": "PDF pp. 1 and 3, Decision 508 and §2.1 room rates",
+          "finding": "The signed decision applies in academic year 2026–2027. The VND/person/month table lists 1.2m and 1.0m for basic air-conditioned double and triple places, and 2.6m and 1.4m for service single and double places. Deposit is two months' rent and utilities and other services are excluded."
+        }
+      ]
+    }
+  ]
+}

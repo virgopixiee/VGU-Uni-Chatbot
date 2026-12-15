@@ -1,0 +1,242 @@
+[
+  {
+    "language": "en",
+    "question": "Is German GPA 1.70 sufficient to renew Full Merit?",
+    "query_id": "stress_01_en",
+    "target_group": "cse_067_renewal"
+  },
+  {
+    "language": "vi",
+    "question": "GPA Đức đúng 1,70 có giữ được Full Merit không?",
+    "query_id": "stress_01_vi",
+    "target_group": "cse_067_renewal"
+  },
+  {
+    "language": "en",
+    "question": "What currency do I pay the German training charge in?",
+    "query_id": "stress_02_en",
+    "target_group": "cse_062_partner_fee"
+  },
+  {
+    "language": "vi",
+    "question": "Phí bên Đức nộp tiền Việt hay euro?",
+    "query_id": "stress_02_vi",
+    "target_group": "cse_062_partner_fee"
+  },
+  {
+    "language": "en",
+    "question": "How early do I have to ask for extra time to pay fees?",
+    "query_id": "stress_03_en",
+    "target_group": "cse_120_delay_timeline"
+  },
+  {
+    "language": "vi",
+    "question": "xin hoãn đóng học phí trước hạn mấy tuần",
+    "query_id": "stress_03_vi",
+    "target_group": "cse_120_delay_timeline"
+  },
+  {
+    "language": "en",
+    "question": "Where do I send my tuition deferral paperwork?",
+    "query_id": "workflow_119_en",
+    "target_group": "cse_119_delay_submission"
+  },
+  {
+    "language": "vi",
+    "question": "Nộp đơn gia hạn học phí ở phòng nào?",
+    "query_id": "workflow_119_vi",
+    "target_group": "cse_119_delay_submission"
+  },
+  {
+    "language": "en",
+    "question": "Can I apply for an internship with only 119 credits?",
+    "query_id": "stress_05_en",
+    "target_group": "cse_124_internship_prerequisite"
+  },
+  {
+    "language": "vi",
+    "question": "119 tín đã được xin thực tập chưa?",
+    "query_id": "stress_05_vi",
+    "target_group": "cse_124_internship_prerequisite"
+  },
+  {
+    "language": "en",
+    "question": "What approvals do I need before starting my dissertation?",
+    "query_id": "stress_06_en",
+    "target_group": "cse_125_thesis_prerequisite"
+  },
+  {
+    "language": "vi",
+    "question": "Trước khi làm khóa luận em cần ai duyệt thực tập?",
+    "query_id": "stress_06_vi",
+    "target_group": "cse_125_thesis_prerequisite"
+  },
+  {
+    "language": "en",
+    "question": "I missed my exam sick. Who needs my doctor’s note and when?",
+    "query_id": "workflow_129_en",
+    "target_group": "cse_129_illness_exam"
+  },
+  {
+    "language": "vi",
+    "question": "Bị ốm nghỉ thi nộp giấy bác sĩ cho ai và hạn bao lâu?",
+    "query_id": "workflow_129_vi",
+    "target_group": "cse_129_illness_exam"
+  },
+  {
+    "language": "en",
+    "question": "Can I redo a subject I passed for a better mark?",
+    "query_id": "stress_08_en",
+    "target_group": "cse_128_improve_passed_grade"
+  },
+  {
+    "language": "vi",
+    "question": "qua môn rồi muốn thi cải thiện điểm có được ko",
+    "query_id": "stress_08_vi",
+    "target_group": "cse_128_improve_passed_grade"
+  },
+  {
+    "language": "en",
+    "question": "I failed the same test twice. How many tries are left?",
+    "query_id": "workflow_127_en",
+    "target_group": "cse_127_module_retakes"
+  },
+  {
+    "language": "vi",
+    "question": "Rớt hai lần rồi còn được thi mấy lần nữa?",
+    "query_id": "workflow_127_vi",
+    "target_group": "cse_127_module_retakes"
+  },
+  {
+    "language": "en",
+    "question": "Do I need certified transcripts for M2?",
+    "query_id": "stress_10_en",
+    "target_group": "cse_163_m2_documents"
+  },
+  {
+    "language": "vi",
+    "question": "M2 cần học bạ có xác nhận mấy năm?",
+    "query_id": "stress_10_vi",
+    "target_group": "cse_163_m2_documents"
+  },
+  {
+    "language": "en",
+    "question": "Does M5 accept last year’s national results?",
+    "query_id": "workflow_165_en",
+    "target_group": "cse_165_m5_previous_results"
+  },
+  {
+    "language": "vi",
+    "question": "xet m5 dung diem thi nam ngoai duoc ko",
+    "query_id": "workflow_165_vi",
+    "target_group": "cse_165_m5_previous_results"
+  },
+  {
+    "language": "en",
+    "question": "Is signing up at VGU enough for the May 16 TestAS?",
+    "query_id": "stress_12_en",
+    "target_group": "cse_164_m1_registration"
+  },
+  {
+    "language": "vi",
+    "question": "Ngày 16 tháng 5 năm 2026 đăng ký TestAS ở đâu?",
+    "query_id": "stress_12_vi",
+    "target_group": "cse_164_m1_registration"
+  },
+  {
+    "language": "en",
+    "question": "Can I study at the library at 5:30 pm Saturday?",
+    "query_id": "stress_13_en",
+    "target_group": "cse_161_library_hours"
+  },
+  {
+    "language": "vi",
+    "question": "thu vien thu bay 17h30 con mo khong",
+    "query_id": "stress_13_vi",
+    "target_group": "cse_161_library_hours"
+  },
+  {
+    "language": "en",
+    "question": "How do I reach IT by email?",
+    "query_id": "stress_14_en",
+    "target_group": "cse_130_helpdesk_request"
+  },
+  {
+    "language": "vi",
+    "question": "email it la gi",
+    "query_id": "stress_14_vi",
+    "target_group": "cse_130_helpdesk_request"
+  },
+  {
+    "language": "en",
+    "question": "I need an appointment with a counsellor",
+    "query_id": "workflow_134_en",
+    "target_group": "cse_134_counselling_booking"
+  },
+  {
+    "language": "vi",
+    "question": "Đặt lịch tư vấn tâm lý thế nào ạ?",
+    "query_id": "workflow_134_vi",
+    "target_group": "cse_134_counselling_booking"
+  },
+  {
+    "language": "en",
+    "question": "What did a shared air conditioned dorm room cost in 2024–25?",
+    "query_id": "stress_16_en",
+    "target_group": "cse_159_dorm_rates_2024_2025"
+  },
+  {
+    "language": "vi",
+    "question": "KTX 2024-2025 phòng đôi máy lạnh giá nhiêu?",
+    "query_id": "stress_16_vi",
+    "target_group": "cse_159_dorm_rates_2024_2025"
+  },
+  {
+    "language": "en",
+    "question": "What was the digital M4 TestAS floor in the extra 2026 intake?",
+    "query_id": "stress_17_en",
+    "target_group": "cse_160_supplement_testas"
+  },
+  {
+    "language": "vi",
+    "question": "Đợt bổ sung 2026 điểm TestAS máy M4 bao nhiêu?",
+    "query_id": "stress_17_vi",
+    "target_group": "cse_160_supplement_testas"
+  },
+  {
+    "language": "en",
+    "question": "When did the 2022 curriculum put 61CSE216?",
+    "query_id": "stress_18_en",
+    "target_group": "cse_123_database_semester"
+  },
+  {
+    "language": "vi",
+    "question": "61CSE216 mấy chỉ theo tài liệu 2022?",
+    "query_id": "stress_18_vi",
+    "target_group": "cse_123_database_semester"
+  },
+  {
+    "language": "en",
+    "question": "Core or subject, which counts more in Digital TestAS?",
+    "query_id": "workflow_45_en",
+    "target_group": "cse_045_testas_weight"
+  },
+  {
+    "language": "vi",
+    "question": "Bài chuyên ngành chiếm mấy phần trăm Digital TestAS?",
+    "query_id": "workflow_45_vi",
+    "target_group": "cse_045_testas_weight"
+  },
+  {
+    "language": "en",
+    "question": "How much did locals pay for CSE each term in 2025?",
+    "query_id": "stress_20_en",
+    "target_group": "cse_157_tuition_2025"
+  },
+  {
+    "language": "vi",
+    "question": "khóa 2025 người Việt đóng bao nhiêu mỗi kỳ?",
+    "query_id": "stress_20_vi",
+    "target_group": "cse_157_tuition_2025"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "status": "internal_candidate",
+  "version": 2,
+  "independent_review": false,
+  "count": 400,
+  "paired_scenarios": 200,
+  "fixture_sha256": "3b3a214d567fefc76a3a808ee27dc798e5b62cc3d539196e63243cfa1229c90e",
+  "workbook_sha256": "4f42d179c97d3d0a815fd37a8726892dbec42dd2e32995be74b20933f918a8e2",
+  "previous_frozen_candidate": {
+    "status": "internal_candidate",
+    "independent_review": false,
+    "count": 18,
+    "fixture_sha256": "a6197b256771598f590a6e42e3db6028fb2c83c0f264a0446ea0363a8652a20f",
+    "workbook_sha256": "afe9dc5ef3b974927ad2568699845ce9bebe4958cb768a8c16550fd338702edb",
+    "note": "Authored after final workbook edit. Six paired multi-topic scenarios and three paired unsupported scenarios."
+  },
+  "note": "Codex authored 191 bilingual scenario pairs using workbook evidence and published source references. The original 18 cases are unchanged. Questions and rubrics were frozen before the expanded holdout retrieval run. Only preflight evidence and overlap checks were used before freezing.",
+  "evidence_offset_migration": {
+    "previous_fixture_sha256": "1da7035f9f4d790ab4c36473fc279d9245fe18253d1bbc28a17b871e21cd310d",
+    "previous_workbook_sha256": "51486135c5fc7a4635a4d53fb9db6af86bd651b6a74a4559052dce351c43d8f9",
+    "reason": "Re-anchored unchanged evidence text after official Decision 213 and Decision 508 were added. Questions, claim text and intended behavior are unchanged.",
+    "holdout_cases_with_offset_changes": [
+      "internal2_money_16_en",
+      "internal2_money_16_vi",
+      "internal2_money_23_en",
+      "internal2_money_23_vi",
+      "internal2_campus_21_en",
+      "internal2_campus_21_vi",
+      "internal2_campus_40_en",
+      "internal2_campus_40_vi"
+    ]
+  },
+  "title_revision_after_evidence_migration": [
+    "cse_098_dorm_cost_de",
+    "cse_147_scholarship_policy_en",
+    "cse_166_module_registration_vi"
+  ]
+}
