@@ -1,0 +1,61 @@
+{
+  "workbook_sha256": "3380b416d6fc64054e6fad605c6f687c3898596b14290c3cb1511486f57f4dbf",
+  "title_edits": {
+    "cse_061_full_program_vi": {
+      "question": "Dự toán học phí CSE khóa 2026 trong tám học kỳ gồm khoản nào?"
+    },
+    "cse_043_portal_vi": {
+      "question": "Mở tài khoản và nộp hồ sơ tuyển sinh VGU qua đường dẫn nào?"
+    },
+    "cse_038_placement_vi": {
+      "question": "Bài kiểm tra xếp lớp tiếng Anh EPT dùng để làm gì?"
+    },
+    "cse_041_methods_vi": {
+      "question": "Tuyển sinh CSE 2026 có những phương thức xét tuyển nào?"
+    },
+    "cse_044_testas_module_vi": {
+      "question": "Ngành Khoa học Máy tính chọn Subject Module nào của TestAS?"
+    }
+  },
+  "tuning_suites": [
+    "eval",
+    "acceptance",
+    "development"
+  ],
+  "development_gains_at_6": 14,
+  "regression_losses_at_6": 0,
+  "selection": "Combined edit selected using Vietnamese development, regression and acceptance before release evaluation.",
+  "status": "reverted",
+  "released_workbook_sha256": "208a9df54eb65a30cc36579db6aff96514feec343b3b7779046c37b66051a50f",
+  "overlap": [
+    {
+      "ids": [
+        "chapter_041_vi",
+        "cse_041_methods_vi"
+      ],
+      "suites": [
+        "development",
+        "serving"
+      ]
+    }
+  ],
+  "holdout_vi_full_at_6_before": 90,
+  "holdout_vi_full_at_6_candidate": 87,
+  "holdout_vi_critical_at_6_before": 66,
+  "holdout_vi_critical_at_6_candidate": 63,
+  "candidate_permutation_critical_ids": [
+    "coverage_033_de",
+    "coverage_gap_62_de",
+    "followup_051_vi",
+    "followup_052_vi",
+    "internal2_admission_09_vi",
+    "internal2_money_18_vi",
+    "p5_combine_19_en",
+    "p6_boundary_033_1_vi",
+    "p6_boundary_038_1_vi",
+    "p6_boundary_042_1_en",
+    "p6_boundary_042_2_vi",
+    "p6_boundary_077_2_en",
+    "workflow_87_de"
+  ]
+}

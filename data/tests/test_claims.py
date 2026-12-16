@@ -1,11 +1,13 @@
 """Regression tests for numerical and scope failures found during the audit."""
 from copy import deepcopy
+import json
 from pathlib import Path
 import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from quality import contains_integer, quality_issues, scoped_claim_issues
+from quality import contains_decimal, contains_integer, quality_issues, scoped_claim_issues
+from check_release import source_review_coverage
 from validate import read_corpus
 
 
@@ -16,13 +18,28 @@ class ClaimIntegrityTests(unittest.TestCase):
 
     def test_known_mutations(self):
         for number, correct, wrong in [
+            (45, "40%", "90%"),
+            (45, "40% of your Core score plus 60%", "60% of your Core score plus 40%"),
+            (46, "50 in each part", "49 in each part"),
+            (46, "at least 15 out of 30", "more than 15 out of 30"),
+            (46, "and graduates of international high-school programs", ""),
             (57, "43,700,000", "99,700,000"),
             (58, "65,550,000", "45,550,000"),
             (60, "87,400,000", "87,000,000"),
             (67, "better than", "at least"),
-            (119, "218", "888"),
+            (98, "3,000 per kWh", "4,000 per kWh"),
+            (98, "two months' rent", "three months' rent"),
+            (119, "online form", "paper form at Room 218"),
+            (120, "5–7 working days", "five calendar days"),
             (125, "150", "200"),
             (129, "three days", "ten days"),
+            (147, "governed academic year 2025–2026", "governs academic year 2026–2027"),
+            (157, "42,600,000", "43,700,000"),
+            (158, "before August 31", "on or before August 31"),
+            (124, "at least 120 CP", "more than 120 CP"),
+            (129, "if the Examination Board accepts the reason", "as soon as you provide a reason"),
+            (166, "when the eligibility conditions are met", "regardless of eligibility"),
+            (167, "before the deadline", "after the deadline"),
         ]:
             with self.subTest(group=number):
                 rows = deepcopy(self.corpus)
@@ -31,11 +48,50 @@ class ClaimIntegrityTests(unittest.TestCase):
                 rows[rid]["answer"] = rows[rid]["answer"].replace(correct, wrong)
                 self.assertIn(rid, scoped_claim_issues(rows)["claim_answer_mismatch"])
 
+    def test_missing_structured_claim_in_one_translation(self):
+        rows = deepcopy(self.corpus)
+        rid = "cse_045_testas_weight_en"
+        claims = json.loads(rows[rid]["claim_evidence"])
+        rows[rid]["claim_evidence"] = json.dumps(claims[1:])
+        self.assertIn("cse_045_testas_weight", quality_issues(rows, self.groups)["translation_claims"])
+
+    def test_review_ledger_detects_dropped_claim_across_all_translations(self):
+        gid = "cse_045_testas_weight"
+        groups = {gid: deepcopy(self.groups[gid])}
+        first_row = groups[gid][0]
+        claims = json.loads(first_row["claim_evidence"])
+        ledger = {"workbook_sha256": "example", "groups": [{
+            "group_id": gid,
+            "source_checked_at": first_row["source_checked_at"],
+            "source_urls": [first_row["source"]],
+            "confirmed_claim_ids": [claim["claim_id"] for claim in claims],
+        }]}
+        self.assertEqual(source_review_coverage(ledger, groups, "example")["structured_groups"], 1)
+        for row in groups[gid]:
+            row["claim_evidence"] = json.dumps(json.loads(row["claim_evidence"])[1:])
+        self.assertEqual(source_review_coverage(ledger, groups, "example")["inconsistent_groups"], [gid])
+        self.assertFalse(source_review_coverage(ledger, groups, "stale")["ledger_matches_workbook"])
+
     def test_multilingual_currency_formatting_and_boundaries(self):
         for display in ["43,700,000 VND", "43.700.000 đồng", "43 700 000 VND"]:
             self.assertTrue(contains_integer(display, 43700000))
         self.assertFalse(contains_integer("143,700,000 VND", 43700000))
         self.assertFalse(contains_integer("3.5 days", 3))
+
+    def test_decimal_claim_anchors_accept_both_locales(self):
+        self.assertTrue(contains_decimal("mindestens IELTS 6,0", 6.0))
+        self.assertTrue(contains_decimal("IELTS 6.00", 6.0))
+        self.assertFalse(contains_decimal("16.0", 6.0))
+        self.assertFalse(contains_decimal("6.01", 6.0))
+
+    def test_claim_value_cannot_match_an_unrelated_number(self):
+        rows = deepcopy(self.corpus)
+        rid = "cse_061_full_program_en"
+        claims = json.loads(rows[rid]["claim_evidence"])
+        estimate = next(claim for claim in claims if claim["claim_id"] == "cse_domestic_eight_semesters")
+        estimate["value"] = 43700000
+        rows[rid]["claim_evidence"] = json.dumps(claims)
+        self.assertIn(rid, scoped_claim_issues(rows)["claim_numeric_mismatch"])
 
     def test_single_year_in_two_cohort_comparison(self):
         rows = deepcopy(self.corpus)
@@ -46,5 +102,7 @@ class ClaimIntegrityTests(unittest.TestCase):
     def test_unsupported_official_currency_exception(self):
         rows = deepcopy(self.corpus)
         rid = "cse_058_international_en"
-        rows[rid]["answer"] = rows[rid]["answer"].replace(" and students from German exchange partner universities", "")
+        rows[rid]["answer"] = rows[rid]["answer"].replace(
+            "Students on exchange from a German partner university also qualify for the Vietnamese rate. ", ""
+        )
         self.assertIn(rid, scoped_claim_issues(rows)["claim_answer_mismatch"])

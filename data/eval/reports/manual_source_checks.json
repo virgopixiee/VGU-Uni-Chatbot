@@ -1,5 +1,5 @@
 {
-  "workbook_sha256": "4f42d179c97d3d0a815fd37a8726892dbec42dd2e32995be74b20933f918a8e2",
+  "workbook_sha256": "f0abc30d8e32d7149336fc0874589ea4b8e1ade6626c559a1e0c42c4ed3fc1c2",
   "reviews": [
     {
       "url": "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
@@ -7,8 +7,8 @@
       "reviewer": "Codex data review",
       "review_method": "Visual inspection of the downloaded scanned notice",
       "corroborating_source": null,
-      "verified_on": "2026-12-15",
-      "expires_on": "2026-12-29",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
       "checks": [
         {
           "group_id": "cse_157_tuition_2025",
@@ -71,22 +71,6 @@
       ]
     },
     {
-      "url": "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs",
-      "audit_sha256": "34038e1f5b58416722f84d381ac99db78d1dd8c4a990115042ee772074386c48",
-      "reviewer": "Codex data review",
-      "review_method": "Inspection of official search-rendered fee page",
-      "corroborating_source": null,
-      "verified_on": "2026-12-15",
-      "expires_on": "2026-12-29",
-      "checks": [
-        {
-          "group_id": "cse_158_tuition_payment_frequency",
-          "locator": "2026 fee schedule, first tuition table and its heading",
-          "finding": "The undergraduate schedule lists fee amounts per semester. The due date is a separate notice."
-        }
-      ]
-    },
-    {
       "url": "https://vgu.edu.vn/eu/frequently-asked-questions-faqs-",
       "audit_sha256": "82d6f1ec9a64822b77ec6b713078cccf29922dd34d10bda711509b13d950c745",
       "reviewer": "Codex data review",
@@ -124,8 +108,8 @@
       "reviewer": "Codex data review",
       "review_method": "Inspection of the official rendered fee table and its English locale",
       "corroborating_source": "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs",
-      "verified_on": "2026-12-15",
-      "expires_on": "2026-12-29",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
       "checks": [
         {
           "group_id": "cse_057_domestic",
@@ -157,7 +141,8 @@
           "locator": "2026 semester tuition table, CSE row and footnote",
           "finding": "The schedule lists the domestic and international rates and the two classes of exceptions stated in the comparison."
         }
-      ]
+      ],
+      "rendered_passage_sha256": "5a598270de8fe817d1cf9e180fad9ec72d10803436758ea62755ae7f6da3b4f4"
     },
     {
       "url": "https://vgu.edu.vn/lo/vgu-full-merit-scholarship-for-intake-2026",
@@ -204,32 +189,33 @@
       "url": "https://vgu.edu.vn/vi/gia-han-hoc-phi",
       "audit_sha256": "df5e77a79709428b482e85beeed4735e2fadb10484a9e734a2592b3e1b462a9c",
       "reviewer": "Codex data review",
-      "review_method": "Inspection of official Vietnamese and English indexed guidance",
-      "corroborating_source": "https://vgu.edu.vn/uk/gia-han-hoc-phi",
-      "verified_on": "2026-12-15",
-      "expires_on": "2026-12-29",
+      "review_method": "Visually reviewed the rendered Vietnamese instructions. The raw HTTP response still serves an unrendered template.",
+      "corroborating_source": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
       "checks": [
         {
           "group_id": "cse_117_delay_eligibility",
-          "locator": "Eligibility section",
-          "finding": "Current students with justified circumstances may apply; the review process does not grant automatic approval."
+          "locator": "§3 Eligibility",
+          "finding": "Current students with justified circumstances may apply and are assessed individually."
         },
         {
           "group_id": "cse_118_delay_documents",
-          "locator": "How to fill in application, signature and parent/guardian confirmation",
-          "finding": "The instructions request an accurate completed and signed form with a parent or guardian confirmation."
+          "locator": "§2 How to apply",
+          "finding": "Use the online form and follow form and email instructions. The public page does not state the former signature requirements."
         },
         {
           "group_id": "cse_119_delay_submission",
-          "locator": "Submission methods",
-          "finding": "The published methods are a PDF to asa.ticket@vgu.edu.vn or a hard copy at Room 218 on the second floor of the Administration Building."
+          "locator": "§2 and contact footer",
+          "finding": "Submission is via the linked online form. ASA gives studentaffairs@vgu.edu.vn for questions. The current instructions do not list Room 218 or the old PDF mailbox."
         },
         {
           "group_id": "cse_120_delay_timeline",
-          "locator": "Submission timeline and response",
-          "finding": "The instructions require submission two weeks before the published deadline and give five working days for response to a complete valid application."
+          "locator": "§4 Notes",
+          "finding": "Register two weeks before the deadline. ASA replies in 5–7 working days after a valid registration. It declines late or invalid applications."
         }
-      ]
+      ],
+      "rendered_passage_sha256": "1340a7d5fa186cd5d8d3f037a2c2ae2be674730371a976e40e6e679341657ced"
     },
     {
       "url": "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db",
@@ -237,7 +223,7 @@
       "reviewer": "Codex data review",
       "review_method": "Visual inspection of signed PDF rendered from the official file",
       "corroborating_source": "https://vgu.edu.vn/vi/academic-regulations",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2026-12-29",
       "checks": [
         {
@@ -253,8 +239,8 @@
       "reviewer": "Codex data review",
       "review_method": "Visual inspection of signed PDF rendered from the official file",
       "corroborating_source": "https://vgu.edu.vn/vi/academic-regulations",
-      "verified_on": "2026-12-15",
-      "expires_on": "2026-12-29",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
       "checks": [
         {
           "group_id": "cse_058_international",
@@ -274,15 +260,187 @@
       "reviewer": "Codex data review",
       "review_method": "Visual inspection of signed PDF rendered from the official file",
       "corroborating_source": "https://vgu.edu.vn/vi/academic-regulations",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2026-12-29",
       "checks": [
         {
           "group_id": "cse_098_dorm_cost",
-          "locator": "PDF pp. 1 and 3, Decision 508 and §2.1 room rates",
-          "finding": "The signed decision applies in academic year 2026–2027. The VND/person/month table lists 1.2m and 1.0m for basic air-conditioned double and triple places, and 2.6m and 1.4m for service single and double places. Deposit is two months' rent and utilities and other services are excluded."
+          "locator": "PDF pp. 1 and 3–4, Decision 508 and §§2.1–2.2",
+          "finding": "The signed decision applies in academic year 2026–2027. The VND/person/month table lists 1.2m and 1.0m for basic air-conditioned double and triple places, and 2.6m and 1.4m for service single and double places. Deposit is two months' rent and utilities and other services are excluded. Section 2.2 gives the separate electricity, water, management and temporary-residence registration fees."
         }
       ]
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
+      "audit_sha256": "4568749121f3c241fdd09714756ccce1637c0256d056fe0489b49e092414f1a0",
+      "reviewer": "Codex data review",
+      "review_method": "Visually inspected signed Decision 239, its table and amendment 718 from the official regulations directory. Amendment 718 changes the Mechanical Engineering internship charge.",
+      "corroborating_source": "https://vgu.edu.vn/vi/academic-regulations",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
+      "checks": [
+        {
+          "group_id": "cse_057_domestic",
+          "locator": "PDF p. 12, Appendix 1, intake 2026 CSE row",
+          "finding": "Vietnamese-student tuition is VND 43,700,000 per semester."
+        },
+        {
+          "group_id": "cse_058_international",
+          "locator": "PDF pp. 10, 12, Art. 9 and Appendix 1",
+          "finding": "Default rate VND 65,550,000, with listed-country, German exchange, official exchange and bilateral-agreement provisions."
+        },
+        {
+          "group_id": "cse_059_fixed",
+          "locator": "PDF pp. 5, 11–12, Arts. 3.1, 11.1 and Appendix 1",
+          "finding": "Semester billing and fixed tuition through the standard cohort duration. The CSE 2025 cohort is listed separately."
+        },
+        {
+          "group_id": "cse_060_annual",
+          "locator": "PDF pp. 4, 12, Art. 2.1 and Appendix 1",
+          "finding": "VND 43,700,000 per semester; two semesters yield VND 87,400,000 before other fees."
+        },
+        {
+          "group_id": "cse_061_full_program",
+          "locator": "PDF pp. 4, 12, Art. 2.1 and Appendix 1",
+          "finding": "Eight standard undergraduate semesters at the listed domestic CSE rate yield VND 349,600,000."
+        },
+        {
+          "group_id": "cse_062_partner_fee",
+          "locator": "PDF pp. 5, 17, Art. 2.6 and Appendix 5",
+          "finding": "The merged ECE/CSE Appendix 5 lists EUR 560 per student payable in VND at the exchange rate at payment."
+        },
+        {
+          "group_id": "cse_117_delay_eligibility",
+          "locator": "PDF p. 10, Art. 10.4",
+          "finding": "Delays can be requested for difficulties. Previously owed tuition must have been paid in full for approval."
+        },
+        {
+          "group_id": "cse_118_delay_documents",
+          "locator": "PDF p. 10, Art. 10.4",
+          "finding": "Payment plan must cover all fees by semester end, go to the coordinator for comment, then to ASA and Finance."
+        },
+        {
+          "group_id": "cse_120_delay_timeline",
+          "locator": "PDF p. 10, Art. 10.4",
+          "finding": "The proposed delay must be requested at least two weeks before the semester payment deadline."
+        },
+        {
+          "group_id": "cse_145_tuition_and_fees",
+          "locator": "PDF pp. 10, 12, Art. 9 and Appendix 1",
+          "finding": "Confirms the two 2026 CSE semester figures and the distinct international provisions."
+        },
+        {
+          "group_id": "cse_157_tuition_2025",
+          "locator": "PDF p. 12, Appendix 1, CSE 2025 and 2026 rows",
+          "finding": "Confirms both published rates for each intake."
+        },
+        {
+          "group_id": "cse_158_tuition_payment_frequency",
+          "locator": "PDF p. 10, Art. 10.1–2",
+          "finding": "Billed per semester. Pay before February 28 for summer and before August 31 for winter."
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
+      "audit_sha256": "e02a239d1c495f23db9df4682b6910bd0e2f2b4d39ca2e1f9e136b0d6522908c",
+      "reviewer": "Codex data review",
+      "review_method": "Inspected Decision 20 as linked by the CSE program page and compared articles 11–15 and 23.",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
+      "checks": [
+        {
+          "group_id": "cse_127_module_retakes",
+          "locator": "Decision 20, PDF p. 11, Arts. 12.4–5; Decision 20, PDF p. 11, Art. 12.4; Decision 20, PDF p. 11, Art. 12.5",
+          "finding": "One resit before a module repeat after two failures, followed by up to two attempts; Automatic registration for next available resit; Repeat-module fee depends on credit points"
+        },
+        {
+          "group_id": "cse_128_improve_passed_grade",
+          "locator": "Decision 20, PDF p. 11, Art. 12.1",
+          "finding": "Already passed examination cannot be retaken"
+        },
+        {
+          "group_id": "cse_129_illness_exam",
+          "locator": "Decision 20, PDF p. 12, Art. 13.2; Decision 20, PDF p. 13, Art. 15.2; Decision 20, PDF p. 12, Art. 13.3",
+          "finding": "Prompt written notice to Examination Board via program assistant; Medical certificate due within three days following exam; Promptly tell examiner if unable to continue; Exam not counted if the Examination Board accepts the reason"
+        },
+        {
+          "group_id": "cse_166_module_registration",
+          "locator": "Decision 20, PDF p. 11, Art. 11.2; Decision 20, PDF p. 11, Art. 11.3; Decision 20, PDF p. 11, Art. 11.6",
+          "finding": "Electronic registration includes exam enrollment; register or withdraw within one week; Eligible students are automatically registered for mandatory modules; Written, prompt and justified notice for withdrawal from the exam itself"
+        },
+        {
+          "group_id": "cse_167_thesis_extension",
+          "locator": "Decision 20, PDF p. 20, Art. 23.10",
+          "finding": "Request before deadline; chair may grant once for reasons beyond student control"
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
+      "audit_sha256": "e2bfe19cbd42ef106c0eff08ba0633e1e53b6a83582f76495e1af877a301949d",
+      "reviewer": "Codex data review",
+      "review_method": "Inspected the signed Decision 40 linked by the CSE program page, including the scope from intake 2021 and the practical training and thesis rules.",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
+      "checks": [
+        {
+          "group_id": "cse_086_duration",
+          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1",
+          "finding": "Specific regulation applies from intake 2021; Regulatory duration is three months"
+        },
+        {
+          "group_id": "cse_087_thesis_duration",
+          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.1",
+          "finding": "Specific regulation applies from intake 2021; Regulatory duration is three months"
+        },
+        {
+          "group_id": "cse_124_internship_prerequisite",
+          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1",
+          "finding": "Specific regulation applies from intake 2021; Minimum credits before internship application"
+        },
+        {
+          "group_id": "cse_125_thesis_prerequisite",
+          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 7.1",
+          "finding": "Specific regulation applies from intake 2021; Completed coursework credits before starting thesis; Coordinator approval of the internship is also required"
+        },
+        {
+          "group_id": "cse_126_internship_confirmation",
+          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.2",
+          "finding": "Specific regulation applies from intake 2021; Signed confirmation at beginning of placement; Report work to coordinator after placement"
+        },
+        {
+          "group_id": "cse_152_graduation_requirements",
+          "locator": "Decision 40, PDF pp. 5–6, Arts. 3.1 and 5.2; Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 7, Art. 9.1; Decision 40, PDF p. 6, Art. 5.2",
+          "finding": "Four-year degree includes Foundation Year and 180 specialization credits; Specific regulation applies from intake 2021; All compulsory modules and thesis must be passed; 150 CP coursework, 15 CP internship and 15 CP thesis"
+        },
+        {
+          "group_id": "cse_167_thesis_extension",
+          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3",
+          "finding": "Specific regulation applies from intake 2021; Possible extension of up to four weeks; thesis written in English"
+        }
+      ]
+    },
+    {
+      "url": "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure",
+      "audit_sha256": "484afe9090a7fe4d10ec00bef75762aac886b6ae786226da336da3aebe72b8bb",
+      "reviewer": "Codex data review",
+      "review_method": "Inspected the rendered VGU program page and confirmed its phase durations and the two linked signed decisions.",
+      "verified_on": "2026-12-16",
+      "expires_on": "2026-12-30",
+      "checks": [
+        {
+          "group_id": "cse_086_duration",
+          "locator": "Program Structure, third-year practical training and thesis description",
+          "finding": "Published program overview describes the phase in weeks"
+        },
+        {
+          "group_id": "cse_087_thesis_duration",
+          "locator": "Program Structure, third-year practical training and thesis description",
+          "finding": "Published program overview describes the phase in weeks"
+        }
+      ],
+      "rendered_passage_sha256": "4afb9a70ba0372d4f3c410fd78393417e802b3b16dc61ead1add1d133f23a2ff"
     }
   ]
 }

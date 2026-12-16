@@ -12,24 +12,24 @@ University admissions notices, fee tables, academic regulations, and administrat
 | Vietnamese | 8/18 | 17/18 | 18/18 |
 | German, offline | 8/18 | 12/18 | 14/18 |
 
-The original 137 cases remain available. The 1,526 development cases include at least two dedicated English and Vietnamese questions and one German question per group. English and Vietnamese each have 50 multi-document and 75 unsupported cases. Each of the 72 critical groups has three boundary questions in both serving languages. All four frontend prompts retrieve their required evidence.
+The original 137 cases remain available. The 1,565 development cases include at least two dedicated English and Vietnamese questions and one German question per group. English and Vietnamese each have 50 multi-document and 75 unsupported cases. Each of the 72 critical groups has at least three boundary questions in both serving languages. All four frontend prompts retrieve their required evidence within six results. Nine of the 18 new exam cases retrieve complete evidence. For the other nine, the required document ranks outside the first six.
 
-All 501 rows have review notes, structured provenance fields and review dates. The audit checked 50 URLs. Thirteen manual checks tie claims to particular scanned or rendered documents and their fingerprints. The release gate accepted 12 of these for critical groups. The remaining check supports the standard-risk dormitory record. Decision 213 supersedes Decision 53 from 2026–2027. Decision 508 documents the room rates and deposit for that academic year. The June 2026 Finance notice governs the country list from semester one. [Source review ledger](eval/reports/source_review.json)
+All 501 rows have review notes, provenance fields and review dates. The audit checked 50 URLs. Sixteen manual source entries tie claims to scanned or rendered documents and their fingerprints. The release gate accepted 15 of these for critical groups. Decision 239 and its amendment document tuition, and the June 2026 Finance notice identifies country-list eligibility starting in semester one of 2026–2027. Decisions 20 and 40 govern examinations for the stated scope. Decision 40 specifies three months each for the internship and thesis, while the CSE program overview gives 14 and nine weeks respectively. The workbook advises students to confirm their applicable dates. [Source review ledger](eval/reports/source_review.json)
 
 The frozen internal holdout has 200 scenarios and 400 English and Vietnamese cases. Each language contains 150 answerable cases and 50 cases requiring abstention or clarification. Codex authored the questions and rubrics. Review by an independent evaluator remains pending. Some rubrics require whole-answer snippets and deserve an additional claim-level review.
 
 | Complete evidence at six results | English | Vietnamese | German offline |
 |---|---:|---:|---:|
-| General regression | 11/14 | 24/31 | 6/10 |
+| General regression | 11/14 | 23/31 | 6/10 |
 | Retained stress cases | 18/20 | 19/20 | — |
-| Development | 513/600 | 430/600 | 127/176 |
-| Internal holdout | 101/150 | 90/150 | — |
-| Critical internal holdout | 66/93 | 66/93 | — |
-| Multi-document internal holdout | 58/101 | 47/101 | — |
+| Development | 525/614 | 444/614 | 132/187 |
+| Internal holdout | 104/150 | 90/150 | — |
+| Critical internal holdout | 69/93 | 66/93 | — |
+| Multi-document internal holdout | 61/101 | 47/101 | — |
 
-The holdout Wilson 95% intervals are 59.5–74.3% for English and 52.0–67.5% for Vietnamese. Twenty fixed permutations exposed 11 critical cases where successful retrieval depended on page order. Maximum overall drift was 1.02 percentage points in English, 0.50 in Vietnamese and 2.94 in offline German.
+The holdout Wilson 95% intervals are 61.5–76.2% for English and 52.0–67.5% for Vietnamese. Twenty fixed permutations exposed 17 critical cases where successful retrieval depended on page order. Maximum overall drift was 1.38 percentage points in English, 0.86 in Vietnamese and 2.79 in offline German. One Vietnamese regression case about semester billing remains below the cutoff.
 
-The automated rubric awards **73.00/100 in documented evidence**. Structure, factual review, freshness and benchmark coverage pass the data-side checker. Retrieval misses the required thresholds. Generated answers and refusals remain unmeasured because a real configured model was unavailable. Release remains blocked pending retrieval, live answer evaluation and independent assurance. [Release report](eval/reports/release.json) · [Retrieval breakdown](eval/reports/retrieval.json)
+The revised automated rubric awards **64.92/100 in documented evidence**. The previous rubric awarded 73.00 and gave full provenance credit for populated claim fields. The revised checker reconciles the review ledger with the workbook and finds that 32 of 167 groups have identifiers on every claim entry. Structure, freshness and benchmark coverage pass. Release remains blocked on factual integrity, retrieval, live answer evaluation and independent assurance. Generated answers remain unmeasured because the workspace has no reachable configured model. [Current release report](eval/reports/release.json) · [Historical retrieval breakdown](eval/reports/retrieval.json)
 
 ## Open coverage gaps
 

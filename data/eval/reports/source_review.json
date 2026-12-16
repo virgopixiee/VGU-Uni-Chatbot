@@ -1,5 +1,5 @@
 {
-  "workbook_sha256": "4f42d179c97d3d0a815fd37a8726892dbec42dd2e32995be74b20933f918a8e2",
+  "workbook_sha256": "f0abc30d8e32d7149336fc0874589ea4b8e1ade6626c559a1e0c42c4ed3fc1c2",
   "method": "Cumulative official-document and web text review since the comparison baseline. The source_reviewed_in_this_pass category includes the second audit and its continuations. No independent certification.",
   "counts": {
     "source_reviewed_in_this_pass": 167
@@ -688,9 +688,12 @@
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
       ],
       "source_locator": "M1 §2, test components and composite weighting",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "M1 §2, test components and composite weighting",
-      "confirmed_claim_ids": [],
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "The 2026 VGU admissions notice gives the Digital TestAS Core and Subject Module weights separately in M1 §2.",
+      "confirmed_claim_ids": [
+        "m1_digital_core_weight_2026",
+        "m1_digital_subject_weight_2026"
+      ],
       "independent_review": false,
       "follow_up_review": {
         "checked_at": "2026-12-15",
@@ -701,6 +704,16 @@
         "method": "Official admissions HTML, reviewed in Vietnamese",
         "outcome": "Core contributes 40%; Subject Module contributes 60%.",
         "translation_check": "Compared all three workbook answers with the source conditions. No correction required."
+      },
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "urls": [
+          "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
+        ],
+        "locator": "M1 §2, Digital TestAS composite scoring",
+        "method": "Official admissions HTML, reviewed in Vietnamese",
+        "outcome": "The 2026 VGU admissions notice gives the Digital TestAS Core and Subject Module weights separately in M1 §2.",
+        "translation_check": "Reviewed English, Vietnamese and German against the same M1 provisions."
       }
     },
     {
@@ -708,14 +721,23 @@
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
       "scope": "2026 admissions; Method 1",
-      "translations_changed": [],
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
       ],
       "source_locator": "M1 §3, component minimum and admission conditions",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "M1 §3, component minimum and admission conditions",
-      "confirmed_claim_ids": [],
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "M1 §3 specifies the component floor, English requirement, program cutoff, applicable graduation exam arithmetic, and exemptions.",
+      "confirmed_claim_ids": [
+        "m1_digital_component_minimum_2026",
+        "m1_graduation_exam_minimum_2026",
+        "m1_graduation_exam_exceptions_2026",
+        "m1_cse_additional_conditions_2026"
+      ],
       "independent_review": false,
       "follow_up_review": {
         "checked_at": "2026-12-15",
@@ -726,6 +748,16 @@
         "method": "Official admissions HTML, reviewed in Vietnamese",
         "outcome": "Both components require at least 50. The program cutoff and other conditions still apply.",
         "translation_check": "Compared all three workbook answers with the source conditions. No correction required."
+      },
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "urls": [
+          "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
+        ],
+        "locator": "M1 §3, Digital TestAS and admission cutoff",
+        "method": "Official admissions HTML, reviewed in Vietnamese",
+        "outcome": "M1 §3 specifies the component floor, English requirement, program cutoff, applicable graduation exam arithmetic, and exemptions.",
+        "translation_check": "Reviewed English, Vietnamese and German against the same M1 provisions."
       }
     },
     {
@@ -906,16 +938,22 @@
       "scope": "2026 admissions",
       "translations_changed": [],
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs"
       ],
-      "source_locator": "2026 table, CSE domestic semester rate",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Undergraduate Tuition, 2026 table, CSE domestic semester rate",
+      "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row.",
       "confirmed_claim_ids": [
         "cse_domestic_2026"
       ],
-      "independent_review": false
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row.",
+        "locator": "Decision 239, PDF p. 12, Appendix 1, CSE row"
+      }
     },
     {
       "group_id": "cse_058_international",
@@ -928,15 +966,18 @@
         "de"
       ],
       "source_urls": [
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63",
         "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs"
       ],
-      "source_locator": "2026 table, CSE international semester rate and footnote below table",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Undergraduate Tuition, 2026 table, CSE international semester rate and footnote below table. VGU Finance notice of 11 June 2026 names the eligible countries, effective from semester 1 of 2026–2027.",
+      "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2.",
       "confirmed_claim_ids": [
         "cse_international_2026",
-        "international_exception"
+        "international_country_list_2026_27",
+        "international_german_partner_exchange",
+        "international_agreement_routes"
       ],
       "independent_review": false,
       "follow_up_review": {
@@ -947,6 +988,12 @@
         "locator": "PDF p. 1, scope paragraph and country list",
         "outcome": "The 11 June 2026 Finance notice grants the Vietnamese tuition rate to students from its listed countries from semester 1 of academic year 2026–2027.",
         "method": "Visual review of the official PDF, followed by a three-language editorial check."
+      },
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2.",
+        "locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2"
       }
     },
     {
@@ -956,13 +1003,23 @@
       "scope": "2025 tuition cohort",
       "translations_changed": [],
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
+        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
       ],
-      "source_locator": "Tuition fees, 2025 CSE intake and duration of rate",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Computer Science admissions overview. Tuition fees, 2025 CSE intake and duration of rate.",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "CSE program page, Tuition fees, 2025 paragraph; Decision 239, PDF pp. 5 and 11, Arts. 3.1 and 11.1",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against CSE program page, Tuition fees, 2025 paragraph; Decision 239, PDF pp. 5 and 11, Arts. 3.1 and 11.1.",
+      "confirmed_claim_ids": [
+        "cse_2025_fixed_semester_rate",
+        "cse_tuition_cohort_preserved"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against CSE program page, Tuition fees, 2025 paragraph; Decision 239, PDF pp. 5 and 11, Arts. 3.1 and 11.1.",
+        "locator": "CSE program page, Tuition fees, 2025 paragraph; Decision 239, PDF pp. 5 and 11, Arts. 3.1 and 11.1"
+      }
     },
     {
       "group_id": "cse_060_annual",
@@ -971,16 +1028,24 @@
       "scope": "2026 intake; tuition-only estimate",
       "translations_changed": [],
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/nhaphoc",
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs"
       ],
-      "source_locator": "2026 table, CSE domestic semester rate; derived two-semester estimate",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Undergraduate Tuition, 2026 table, CSE domestic semester rate; derived two-semester estimate",
+      "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation.",
       "confirmed_claim_ids": [
-        "cse_domestic_two_semesters"
+        "cse_domestic_two_semesters",
+        "cse_domestic_2026",
+        "cse_domestic_two_semesters_inputs"
       ],
-      "independent_review": false
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation.",
+        "locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation"
+      }
     },
     {
       "group_id": "cse_061_full_program",
@@ -989,16 +1054,24 @@
       "scope": "2026 intake; tuition-only estimate",
       "translations_changed": [],
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/nhaphoc",
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs"
       ],
-      "source_locator": "2026 table, CSE domestic semester rate; derived eight-semester estimate",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Undergraduate Tuition, 2026 table, CSE domestic semester rate; derived eight-semester estimate",
+      "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation.",
       "confirmed_claim_ids": [
-        "cse_domestic_eight_semesters"
+        "cse_domestic_eight_semesters",
+        "cse_domestic_2026",
+        "cse_domestic_eight_semesters_inputs"
       ],
-      "independent_review": false
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation.",
+        "locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation"
+      }
     },
     {
       "group_id": "cse_062_partner_fee",
@@ -1007,13 +1080,22 @@
       "scope": "2026 intake partner fee",
       "translations_changed": [],
       "source_urls": [
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs"
       ],
-      "source_locator": "Section 4, merged partner-teaching-fee rows for ECE and CSE",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Undergraduate Tuition, Section 4, merged partner-teaching-fee rows for ECE and CSE",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 239, PDF pp. 5 and 17, Art. 2.6 and Appendix 5",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF pp. 5 and 17, Art. 2.6 and Appendix 5.",
+      "confirmed_claim_ids": [
+        "cse_partner_training_fee"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF pp. 5 and 17, Art. 2.6 and Appendix 5.",
+        "locator": "Decision 239, PDF pp. 5 and 17, Art. 2.6 and Appendix 5"
+      }
     },
     {
       "group_id": "cse_063_directory",
@@ -1374,18 +1456,29 @@
       "status": "source_reviewed_in_this_pass",
       "scope": "Published CSE examination regulation, subject to cohort applicability",
       "translations_changed": [
-        "vi",
         "en",
+        "vi",
         "de"
       ],
       "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3"
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
+        "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure"
       ],
-      "source_locator": "Article 6(1), practical study elements",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "CSE Specific Examination Regulation, Article 6(1), practical study elements",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1; Program Structure, third-year practical training and thesis description",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1; Program Structure, third-year practical training and thesis description.",
+      "confirmed_claim_ids": [
+        "cse_exam_scope_decision_40",
+        "cse_exam_086_duration",
+        "cse_overview_086_duration"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1; Program Structure, third-year practical training and thesis description",
+        "outcome": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1; Program Structure, third-year practical training and thesis description."
+      }
     },
     {
       "group_id": "cse_087_thesis_duration",
@@ -1393,18 +1486,29 @@
       "status": "source_reviewed_in_this_pass",
       "scope": "Published CSE examination regulation, subject to cohort applicability",
       "translations_changed": [
-        "vi",
         "en",
+        "vi",
         "de"
       ],
       "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3"
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
+        "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure"
       ],
-      "source_locator": "Article 8(1), thesis submission period",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "CSE Specific Examination Regulation, Article 8(1), thesis submission period",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.1; Program Structure, third-year practical training and thesis description",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.1; Program Structure, third-year practical training and thesis description.",
+      "confirmed_claim_ids": [
+        "cse_exam_scope_decision_40",
+        "cse_exam_087_duration",
+        "cse_overview_087_duration"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.1; Program Structure, third-year practical training and thesis description",
+        "outcome": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.1; Program Structure, third-year practical training and thesis description."
+      }
     },
     {
       "group_id": "cse_088_paid",
@@ -1571,17 +1675,23 @@
       ],
       "source_urls": [
         "https://dorm.vgu.edu.vn/",
-        "https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4",
         "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c"
       ],
-      "source_locator": "PDF p. 1, Arts. 1–2; PDF p. 3, §2.1 room and deposit table and exclusions",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "Signed Decision 508 states the academic year and replaces prior regulations. The §2.1 table gives per-person monthly room prices and the deposit, with utilities and other services excluded.",
+      "source_locator": "PDF p. 1, Arts. 1–2; pp. 3–4, §§2.1–2.2, room rates, deposit and other fees",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Decision 508 confirms 2026–2027 room and deposit rates, excluded charges and the separate fee table.",
       "confirmed_claim_ids": [
         "dorm_2026_basic_double",
         "dorm_2026_basic_triple",
+        "dorm_2026_service_single",
         "dorm_2026_service_double",
-        "dorm_2026_service_single"
+        "dorm_2026_deposit_months",
+        "dorm_2026_exclusions",
+        "dorm_live_rates_referral",
+        "dorm_2026_power",
+        "dorm_2026_water",
+        "dorm_2026_management",
+        "dorm_2026_registration"
       ],
       "independent_review": false,
       "follow_up_review": {
@@ -1592,6 +1702,12 @@
         "locator": "PDF pp. 1 and 3, Decision 508 and §2.1 room rates",
         "outcome": "The signed decision applies in academic year 2026–2027. The VND/person/month table lists 1.2m and 1.0m for basic air-conditioned double and triple places, and 2.6m and 1.4m for service single and double places. Deposit is two months' rent and utilities and other services are excluded.",
         "method": "Visual review of the official PDF, followed by a three-language editorial check."
+      },
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Visual inspection of the signed official PDFs and comparison with the serving translations.",
+        "outcome": "Decision 508 confirms 2026–2027 room and deposit rates, excluded charges and the separate fee table.",
+        "locator": "PDF p. 1, Arts. 1–2; pp. 3–4, §§2.1–2.2, room rates, deposit and other fees"
       }
     },
     {
@@ -1874,63 +1990,117 @@
       "group_id": "cse_117_delay_eligibility",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
-      "scope": null,
-      "translations_changed": [],
+      "scope": "Current enrolled students; VGU online instructions and Decision 239, Art. 10.4",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/vi/gia-han-hoc-phi"
       ],
-      "source_locator": "Eligibility and reason for requesting an extension",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU tuition payment extension instructions, Eligibility and reason for requesting an extension",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Current online tuition-extension instructions, §3; Decision 239, PDF p. 10, Art. 10.4",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Current online tuition-extension instructions, §3; Decision 239, PDF p. 10, Art. 10.4.",
+      "confirmed_claim_ids": [
+        "tuition_extension_eligibility",
+        "tuition_extension_prior_fees"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Current online tuition-extension instructions, §3; Decision 239, PDF p. 10, Art. 10.4.",
+        "locator": "Current online tuition-extension instructions, §3; Decision 239, PDF p. 10, Art. 10.4"
+      }
     },
     {
       "group_id": "cse_118_delay_documents",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
-      "scope": null,
-      "translations_changed": [],
+      "scope": "Current enrolled students; VGU online instructions and Decision 239, Art. 10.4",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/vi/gia-han-hoc-phi"
       ],
-      "source_locator": "Application form, signature and parent or guardian confirmation",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU tuition payment extension instructions, Application form, signature and parent or guardian confirmation",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Current online tuition-extension instructions, §2; Decision 239, PDF p. 10, Art. 10.4",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Current online tuition-extension instructions, §2; Decision 239, PDF p. 10, Art. 10.4.",
+      "confirmed_claim_ids": [
+        "tuition_extension_form_instructions",
+        "tuition_extension_payment_plan"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Current online tuition-extension instructions, §2; Decision 239, PDF p. 10, Art. 10.4.",
+        "locator": "Current online tuition-extension instructions, §2; Decision 239, PDF p. 10, Art. 10.4"
+      }
     },
     {
       "group_id": "cse_119_delay_submission",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
-      "scope": null,
-      "translations_changed": [],
+      "scope": "Current enrolled students; VGU online instructions and Decision 239, Art. 10.4",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
         "https://vgu.edu.vn/vi/gia-han-hoc-phi"
       ],
-      "source_locator": "Submission, email and Room 218",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU tuition payment extension instructions, Submission, email and Room 218",
+      "source_locator": "Current online tuition-extension instructions, §2; Current online tuition-extension instructions, contact at end",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Current online tuition-extension instructions, §2; Current online tuition-extension instructions, contact at end.",
       "confirmed_claim_ids": [
-        "tuition_extension_room"
+        "tuition_extension_online_submission",
+        "tuition_extension_asa_contact"
       ],
-      "independent_review": false
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Current online tuition-extension instructions, §2; Current online tuition-extension instructions, contact at end.",
+        "locator": "Current online tuition-extension instructions, §2; Current online tuition-extension instructions, contact at end"
+      }
     },
     {
       "group_id": "cse_120_delay_timeline",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
-      "scope": null,
-      "translations_changed": [],
+      "scope": "Current enrolled students; VGU online instructions and Decision 239, Art. 10.4",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/vi/gia-han-hoc-phi"
       ],
-      "source_locator": "Advance submission and response time",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU tuition payment extension instructions, Advance submission and response time",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 239, PDF p. 10, Art. 10.4; Current online tuition-extension instructions, §4",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 10, Art. 10.4; Current online tuition-extension instructions, §4.",
+      "confirmed_claim_ids": [
+        "tuition_extension_advance_notice",
+        "tuition_extension_response_window",
+        "tuition_extension_invalid_or_late"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 10, Art. 10.4; Current online tuition-extension instructions, §4.",
+        "locator": "Decision 239, PDF p. 10, Art. 10.4; Current online tuition-extension instructions, §4"
+      }
     },
     {
       "group_id": "cse_121_java_prerequisite",
@@ -1982,62 +2152,115 @@
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
       "scope": "CSE examination annex; confirm its applicability to the cohort",
-      "translations_changed": [],
-      "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3"
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
       ],
-      "source_locator": "Article 6(1), internship prerequisite",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "CSE Specific Examination Regulation, Article 6(1), internship prerequisite",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833"
+      ],
+      "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1.",
+      "confirmed_claim_ids": [
+        "cse_exam_scope_decision_40",
+        "cse_internship_minimum_cp"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1",
+        "outcome": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1."
+      }
     },
     {
       "group_id": "cse_125_thesis_prerequisite",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
       "scope": "CSE examination annex; confirm its applicability to the cohort",
-      "translations_changed": [],
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3"
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833"
       ],
-      "source_locator": "Article 7(1), two thesis prerequisites",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "CSE Specific Examination Regulation, Article 7(1), two thesis prerequisites",
+      "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 7.1",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 7.1.",
       "confirmed_claim_ids": [
-        "thesis_coursework_cp"
+        "cse_exam_scope_decision_40",
+        "thesis_coursework_cp",
+        "cse_thesis_internship_approval"
       ],
-      "independent_review": false
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 7.1",
+        "outcome": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 7.1."
+      }
     },
     {
       "group_id": "cse_126_internship_confirmation",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
       "scope": "CSE examination annex; confirm its applicability to the cohort",
-      "translations_changed": [],
-      "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3"
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
       ],
-      "source_locator": "Article 6(2), signed confirmation",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "CSE Specific Examination Regulation, Article 6(2), signed confirmation",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833"
+      ],
+      "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.2",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.2.",
+      "confirmed_claim_ids": [
+        "cse_exam_scope_decision_40",
+        "cse_signed_internship_confirmation",
+        "cse_internship_end_report"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.2",
+        "outcome": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.2."
+      }
     },
     {
       "group_id": "cse_127_module_retakes",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
       "scope": "2022 handbook or examination regulation edition",
-      "translations_changed": [],
-      "source_urls": [
-        "https://vgu.edu.vn/documents/14921/7069235/General%2BExamination%2BRegulation%2Bfor%2BBachelor%2Band%2BMaster%2Bprograms_EN.pdf/afa0cf3b-31dd-4a5f-b098-3cb56aeb320e"
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
       ],
-      "source_locator": "Article 12(4)–(5), attempts and repeating a module",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "General Examination Regulation for Bachelor and Master Programs, Article 12(4)–(5), attempts and repeating a module",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      ],
+      "source_locator": "Decision 20, PDF p. 11, Arts. 12.4–5; Decision 20, PDF p. 11, Art. 12.4; Decision 20, PDF p. 11, Art. 12.5",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 20, PDF p. 11, Arts. 12.4–5; Decision 20, PDF p. 11, Art. 12.4; Decision 20, PDF p. 11, Art. 12.5.",
+      "confirmed_claim_ids": [
+        "ger_failed_resit_and_module_repeat",
+        "ger_resit_registration",
+        "ger_module_repeat_fee"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 20, PDF p. 11, Arts. 12.4–5; Decision 20, PDF p. 11, Art. 12.4; Decision 20, PDF p. 11, Art. 12.5",
+        "outcome": "Checked against Decision 20, PDF p. 11, Arts. 12.4–5; Decision 20, PDF p. 11, Art. 12.4; Decision 20, PDF p. 11, Art. 12.5."
+      }
     },
     {
       "group_id": "cse_128_improve_passed_grade",
@@ -2046,30 +2269,51 @@
       "scope": "2022 handbook or examination regulation edition",
       "translations_changed": [],
       "source_urls": [
-        "https://vgu.edu.vn/documents/14921/7069235/General%2BExamination%2BRegulation%2Bfor%2BBachelor%2Band%2BMaster%2Bprograms_EN.pdf/afa0cf3b-31dd-4a5f-b098-3cb56aeb320e"
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
       ],
-      "source_locator": "Article 12(4), passed examinations",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "General Examination Regulation for Bachelor and Master Programs, Article 12(4), passed examinations",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 20, PDF p. 11, Art. 12.1",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 20, PDF p. 11, Art. 12.1.",
+      "confirmed_claim_ids": [
+        "ger_passed_exam_cannot_repeat"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 20, PDF p. 11, Art. 12.1",
+        "outcome": "Checked against Decision 20, PDF p. 11, Art. 12.1."
+      }
     },
     {
       "group_id": "cse_129_illness_exam",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
       "scope": "2022 handbook or examination regulation edition",
-      "translations_changed": [],
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
-        "https://vgu.edu.vn/documents/14921/7069235/General%2BExamination%2BRegulation%2Bfor%2BBachelor%2Band%2BMaster%2Bprograms_EN.pdf/afa0cf3b-31dd-4a5f-b098-3cb56aeb320e"
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
       ],
-      "source_locator": "Articles 13(2) and 15(2), notice and medical certificate",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "General Examination Regulation for Bachelor and Master Programs, Articles 13(2) and 15(2), notice and medical certificate",
+      "source_locator": "Decision 20, PDF p. 12, Art. 13.2; Decision 20, PDF p. 13, Art. 15.2; Decision 20, PDF p. 12, Art. 13.3",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 20, PDF p. 12, Art. 13.2; Decision 20, PDF p. 13, Art. 15.2; Decision 20, PDF p. 12, Art. 13.3.",
       "confirmed_claim_ids": [
-        "missed_exam_certificate_days"
+        "ger_exam_notice",
+        "missed_exam_certificate_days",
+        "ger_illness_during_exam",
+        "ger_excused_absence_attempt"
       ],
-      "independent_review": false
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 20, PDF p. 12, Art. 13.2; Decision 20, PDF p. 13, Art. 15.2; Decision 20, PDF p. 12, Art. 13.3",
+        "outcome": "Checked against Decision 20, PDF p. 12, Art. 13.2; Decision 20, PDF p. 13, Art. 15.2; Decision 20, PDF p. 12, Art. 13.3."
+      }
     },
     {
       "group_id": "cse_130_helpdesk_request",
@@ -2314,16 +2558,19 @@
         "de"
       ],
       "source_urls": [
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
         "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63",
         "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs"
       ],
-      "source_locator": "2026 table, both CSE semester rates and footnote below table",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Undergraduate Tuition, 2026 table, both CSE semester rates and footnote below table. VGU Finance notice of 11 June 2026 names the eligible countries, effective from semester 1 of 2026–2027.",
+      "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2.",
       "confirmed_claim_ids": [
         "cse_domestic_2026",
         "cse_international_2026",
-        "international_exception"
+        "international_country_list_2026_27",
+        "international_german_partner_exchange",
+        "international_agreement_routes"
       ],
       "independent_review": false,
       "follow_up_review": {
@@ -2334,6 +2581,12 @@
         "locator": "PDF p. 1, scope paragraph and country list",
         "outcome": "The 11 June 2026 Finance notice grants the Vietnamese tuition rate to students from its listed countries from semester 1 of academic year 2026–2027.",
         "method": "Visual review of the official PDF, followed by a three-language editorial check."
+      },
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2.",
+        "locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2"
       }
     },
     {
@@ -2364,14 +2617,24 @@
       ],
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
-        "https://vgu.edu.vn/documents/14921/10713048/20250212_53_QD-DHVD_Ve%2Bviec%2Bban%2Bhanh%2BQuy%2Bdinh%2Bve%2Bhoc%2Bbong%2Btai%2Bnang%2Bcac%2Bchuong%2Btrinh%2Bdao%2Btao%2Btrinh%2Bdo%2Bdai%2Bhoc_EN.pdf/c1aedc25-178e-4ef9-9eb3-74f216de5baf#page=3",
         "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db",
         "https://vgu.edu.vn/lo/vgu-full-merit-scholarship-for-intake-2026"
       ],
       "source_locator": "PDF p. 1, promulgating Art. 2; PDF p. 3, annex Art. 2.1–2.2",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "Signed Decision 213 replaces Decision 53 from 2026–2027. The annex lists the tiers and route-specific first-year rules. Decision 53 is retained as historical evidence. The intake-specific Full Merit announcement documents its separate requirements.",
-      "confirmed_claim_ids": [],
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Decision 213 supersedes Decision 53 starting in 2026–2027. Its annex defines the three tuition tiers and route-specific first-year assessment.",
+      "confirmed_claim_ids": [
+        "merit_213_transition",
+        "merit_213_tier_a",
+        "merit_213_tier_b",
+        "merit_213_tier_c",
+        "merit_213_first_year_routes",
+        "merit_53_historical_tiers",
+        "merit_53_route_specific",
+        "cse_germany_thesis_funding",
+        "full_merit_2026_conditions",
+        "full_merit_2026_renewal_exists"
+      ],
       "independent_review": false,
       "follow_up_review": {
         "checked_at": "2026-12-15",
@@ -2381,6 +2644,12 @@
         "locator": "PDF p. 1, promulgating Art. 2; p. 3, annex Art. 2.1–2.2",
         "outcome": "Decision 213 replaces Decision 53 from 2026–2027. The annex lists A/B/C awards of 100%, 50%, and 25% with eligibility by admission route.",
         "method": "Visual review of the official PDF, followed by a three-language editorial check."
+      },
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Visual inspection of the signed official PDFs and comparison with the serving translations.",
+        "outcome": "Decision 213 supersedes Decision 53 starting in 2026–2027. Its annex defines the three tuition tiers and route-specific first-year assessment.",
+        "locator": "PDF p. 1, promulgating Art. 2; PDF p. 3, annex Art. 2.1–2.2"
       }
     },
     {
@@ -2448,17 +2717,33 @@
       "group_id": "cse_152_graduation_requirements",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
-      "scope": null,
-      "translations_changed": [],
+      "scope": "Decision 40, 2021 intake onward; confirm cohort and double-degree conditions",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3",
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
       ],
-      "source_locator": "Article 5, 180 CP, and Articles 6–8, internship and thesis",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU CSE Specific Examination Regulation. Article 5, 180 CP, and Articles 6–8, internship and thesis.",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 40, PDF pp. 5–6, Arts. 3.1 and 5.2; Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 7, Art. 9.1; Decision 40, PDF p. 6, Art. 5.2; 2024 Foundation Year regulation, §3.6",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 40, PDF pp. 5–6, Arts. 3.1 and 5.2; Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 7, Art. 9.1; Decision 40, PDF p. 6, Art. 5.2; 2024 Foundation Year regulation, §3.6.",
+      "confirmed_claim_ids": [
+        "cse_specialization_ects",
+        "cse_exam_scope_decision_40",
+        "cse_graduation_compulsory_modules",
+        "cse_graduation_credit_breakdown",
+        "cse_fy_english_scope"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 40, PDF pp. 5–6, Arts. 3.1 and 5.2; Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 7, Art. 9.1; Decision 40, PDF p. 6, Art. 5.2; 2024 Foundation Year regulation, §3.6",
+        "outcome": "Checked against Decision 40, PDF pp. 5–6, Arts. 3.1 and 5.2; Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 7, Art. 9.1; Decision 40, PDF p. 6, Art. 5.2; 2024 Foundation Year regulation, §3.6."
+      }
     },
     {
       "group_id": "cse_153_faq_summary",
@@ -2531,15 +2816,17 @@
       "scope": "2025 and 2026 CSE tuition cohorts",
       "translations_changed": [],
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
-        "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5"
+        "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
       ],
-      "source_locator": "Page 5, undergraduate tuition table, CSE row",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "2025 undergraduate admissions notice p. 5 and the 2026 admissions tuition table, CSE row.",
+      "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row.",
       "confirmed_claim_ids": [
         "cse_domestic_2026",
-        "cse_international_2026"
+        "cse_international_2026",
+        "cse_domestic_2025",
+        "cse_international_2025"
       ],
       "independent_review": false,
       "follow_up_review": {
@@ -2553,23 +2840,41 @@
         "method": "Visual inspection of the scanned 2025 table; official HTML and signed 2026 PDF",
         "outcome": "The visible 2025 table gives domestic and international CSE rates of VND 42,600,000 and VND 63,900,000. The 2026 table and signed notice give VND 43,700,000 and VND 65,550,000 per semester. These are listed tariffs by intake.",
         "translation_check": "Compared all three workbook answers with the source conditions. No correction required."
+      },
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 12, Appendix 1, CSE row.",
+        "locator": "Decision 239, PDF p. 12, Appendix 1, CSE row"
       }
     },
     {
       "group_id": "cse_158_tuition_payment_frequency",
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
-      "scope": null,
-      "translations_changed": [],
-      "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
-        "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs"
+      "scope": "Decision 239/QĐ-ĐHVĐ, as amended by Decision 718/QĐ-ĐHVĐ",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
       ],
-      "source_locator": "Tuition fee, semester billing",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "VGU Computer Science admissions overview. Tuition fee, semester billing.",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_urls": [
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
+      ],
+      "source_locator": "Decision 239, PDF p. 10, Art. 10.1; Decision 239, PDF p. 10, Art. 10.2",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Rechecked against Decision 239, PDF p. 10, Art. 10.1; Decision 239, PDF p. 10, Art. 10.2.",
+      "confirmed_claim_ids": [
+        "cse_tuition_semester_billing",
+        "cse_tuition_semester_deadlines"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Inspected linked signed regulations, fee tables, Finance notice or rendered written procedure. Checked all three serving translations.",
+        "outcome": "Rechecked against Decision 239, PDF p. 10, Art. 10.1; Decision 239, PDF p. 10, Art. 10.2.",
+        "locator": "Decision 239, PDF p. 10, Art. 10.1; Decision 239, PDF p. 10, Art. 10.2"
+      }
     },
     {
       "group_id": "cse_159_dorm_rates_2024_2025",
@@ -2684,18 +2989,28 @@
       "status": "source_reviewed_in_this_pass",
       "scope": "Published regulation, subject to cohort applicability",
       "translations_changed": [
-        "vi",
         "en",
+        "vi",
         "de"
       ],
       "source_urls": [
-        "https://vgu.edu.vn/documents/14921/7069235/General%2BExamination%2BRegulation%2Bfor%2BBachelor%2Band%2BMaster%2Bprograms_EN.pdf/afa0cf3b-31dd-4a5f-b098-3cb56aeb320e"
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
       ],
-      "source_locator": "Article 11(2), registration and withdrawal",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "General Examination Regulation for Bachelor and Master Programs, Article 11(2), registration and withdrawal",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 20, PDF p. 11, Art. 11.2; Decision 20, PDF p. 11, Art. 11.3; Decision 20, PDF p. 11, Art. 11.6",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 20, PDF p. 11, Art. 11.2; Decision 20, PDF p. 11, Art. 11.3; Decision 20, PDF p. 11, Art. 11.6.",
+      "confirmed_claim_ids": [
+        "ger_module_registration_and_withdrawal",
+        "ger_mandatory_automatic_module_registration",
+        "ger_exam_specific_withdrawal"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 20, PDF p. 11, Art. 11.2; Decision 20, PDF p. 11, Art. 11.3; Decision 20, PDF p. 11, Art. 11.6",
+        "outcome": "Checked against Decision 20, PDF p. 11, Art. 11.2; Decision 20, PDF p. 11, Art. 11.3; Decision 20, PDF p. 11, Art. 11.6."
+      }
     },
     {
       "group_id": "cse_167_thesis_extension",
@@ -2703,18 +3018,29 @@
       "status": "source_reviewed_in_this_pass",
       "scope": "Published regulation, subject to cohort applicability",
       "translations_changed": [
-        "vi",
         "en",
+        "vi",
         "de"
       ],
       "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3"
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
       ],
-      "source_locator": "Article 8(2)–(3), thesis extension and language",
-      "source_checked_at": "2026-12-15",
-      "review_evidence": "CSE Specific Examination Regulation, Article 8(2)–(3), thesis extension and language",
-      "confirmed_claim_ids": [],
-      "independent_review": false
+      "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3; Decision 20, PDF p. 20, Art. 23.10",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3; Decision 20, PDF p. 20, Art. 23.10.",
+      "confirmed_claim_ids": [
+        "cse_exam_scope_decision_40",
+        "cse_thesis_extension_and_language",
+        "ger_thesis_extension_conditions"
+      ],
+      "independent_review": false,
+      "current_review": {
+        "checked_at": "2026-12-16",
+        "method": "Cross-checked passages in the signed versions linked from the rendered CSE program page; reviewed EN, VI and DE translations.",
+        "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3; Decision 20, PDF p. 20, Art. 23.10",
+        "outcome": "Checked against Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3; Decision 20, PDF p. 20, Art. 23.10."
+      }
     }
   ],
   "comparison_baseline": "495-row pre-overhaul workbook recorded in pre_overhaul.json",

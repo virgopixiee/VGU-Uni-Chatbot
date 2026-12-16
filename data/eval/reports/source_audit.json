@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-15",
-  "workbook_sha256": "4f42d179c97d3d0a815fd37a8726892dbec42dd2e32995be74b20933f918a8e2",
-  "source_anchors_sha256": "326eb7c39f872c7c838cc0011e0bfb43dbd76f0b383d4823113a307fe430802b",
+  "checked_at": "2026-12-16",
+  "workbook_sha256": "f0abc30d8e32d7149336fc0874589ea4b8e1ade6626c559a1e0c42c4ed3fc1c2",
+  "source_anchors_sha256": "7249f4f3aa5395d8de7709182fc47bba5e77517a3021b565ce52b5a352b6a352",
   "sources": [
     {
       "url": "https://dorm.vgu.edu.vn/",
@@ -223,8 +223,7 @@
         "cse_143_career_prospects",
         "cse_144_program_partners_overview",
         "cse_147_scholarship_policy",
-        "cse_148_module_directory",
-        "cse_158_tuition_payment_frequency"
+        "cse_148_module_directory"
       ],
       "checked_anchors": [
         "180 credits",
@@ -233,26 +232,11 @@
       "changed": false
     },
     {
-      "url": "https://tuyensinh.vgu.edu.vn/nhaphoc",
-      "state": "accessible",
-      "destination": "https://tuyensinh.vgu.edu.vn/nhaphoc",
-      "http_status": 200,
-      "sha256": "d83a2ead2a87ed2d120b6e8ccd18c0d4e20ebb2c1bdeaa4429cd7a944a346f19",
-      "groups": [
-        "cse_060_annual",
-        "cse_061_full_program"
-      ],
-      "checked_anchors": [
-        "Khoa học máy tính (CSE) 43.700.000 65.550.000"
-      ],
-      "changed": false
-    },
-    {
       "url": "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
       "state": "accessible",
       "destination": "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
       "http_status": 200,
-      "sha256": "4f6a7950517fb3491077401f99656cb4727cc2251e77f88fa2d0b218c7dbb2f6",
+      "sha256": "9ce5803ec74291bcb1e7db9f67ec88a1da365f15e5d528442c4fd29875f93358",
       "groups": [
         "cse_006_program_code",
         "cse_041_methods",
@@ -269,24 +253,24 @@
         "cse_054_school_english",
         "cse_055_progression",
         "cse_056_english_exemption",
-        "cse_057_domestic",
-        "cse_058_international",
         "cse_068_contact",
         "cse_096_admission_contact",
         "cse_142_entry_requirements",
-        "cse_145_tuition_and_fees",
         "cse_146_admission_deadlines_2026",
         "cse_150_admissions_contact",
         "cse_151_application_steps",
-        "cse_157_tuition_2025",
         "cse_163_m2_documents",
         "cse_164_m1_registration",
         "cse_165_m5_previous_results"
       ],
       "checked_anchors": [
+        "40% điểm Bài thi Cơ bản và 60% điểm Bài thi kiến thức khối chuyên ngành",
         "7480101",
         "apply.vgu.edu.vn",
-        "study@vgu.edu.vn"
+        "phải đạt ít nhất 50 điểm theo thang điểm TestAS",
+        "study@vgu.edu.vn",
+        "thí sinh được đặc cách xét tốt nghiệp THPT và thí sinh tốt nghiệp chương trình THPT quốc tế",
+        "đạt tối thiểu 15,00 điểm theo thang điểm 30"
       ],
       "changed": false
     },
@@ -333,7 +317,6 @@
       "http_status": 200,
       "sha256": "426ae41900d322ad6e79badd9eefc8ba6f6e9bcc4d46da86d1f50872b79785a4",
       "groups": [
-        "cse_098_dorm_cost",
         "cse_159_dorm_rates_2024_2025"
       ],
       "checked_anchors": [],
@@ -374,11 +357,11 @@
       "changed": false
     },
     {
-      "url": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3",
-      "state": "accessible",
-      "destination": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3",
+      "url": "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
+      "state": "manual_pdf",
+      "destination": "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
       "http_status": 200,
-      "sha256": "aeb3b2b684fa7800ca2765ca1f20db3d03a9559351d4b51794e4192139f11058",
+      "sha256": "e2bfe19cbd42ef106c0eff08ba0633e1e53b6a83582f76495e1af877a301949d",
       "groups": [
         "cse_086_duration",
         "cse_087_thesis_duration",
@@ -388,17 +371,22 @@
         "cse_152_graduation_requirements",
         "cse_167_thesis_extension"
       ],
-      "checked_anchors": [
-        "120 CP",
-        "150 CPs of course workload",
-        "3 months to complete",
-        "approved by the program coordinator",
-        "compulsory internship of 3 months",
-        "four weeks may be granted",
-        "signed internship confirmation",
-        "written in English"
+      "checked_anchors": []
+    },
+    {
+      "url": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
+      "state": "manual_pdf",
+      "destination": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
+      "http_status": 200,
+      "sha256": "e02a239d1c495f23db9df4682b6910bd0e2f2b4d39ca2e1f9e136b0d6522908c",
+      "groups": [
+        "cse_127_module_retakes",
+        "cse_128_improve_passed_grade",
+        "cse_129_illness_exam",
+        "cse_166_module_registration",
+        "cse_167_thesis_extension"
       ],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc",
@@ -455,6 +443,29 @@
       "changed": false
     },
     {
+      "url": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
+      "state": "manual_pdf",
+      "destination": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
+      "http_status": 200,
+      "sha256": "4568749121f3c241fdd09714756ccce1637c0256d056fe0489b49e092414f1a0",
+      "groups": [
+        "cse_057_domestic",
+        "cse_058_international",
+        "cse_059_fixed",
+        "cse_060_annual",
+        "cse_061_full_program",
+        "cse_062_partner_fee",
+        "cse_117_delay_eligibility",
+        "cse_118_delay_documents",
+        "cse_120_delay_timeline",
+        "cse_145_tuition_and_fees",
+        "cse_157_tuition_2025",
+        "cse_158_tuition_payment_frequency"
+      ],
+      "checked_anchors": [],
+      "changed": false
+    },
+    {
       "url": "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63",
       "state": "manual_pdf",
       "destination": "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63",
@@ -464,26 +475,7 @@
         "cse_058_international",
         "cse_145_tuition_and_fees"
       ],
-      "checked_anchors": []
-    },
-    {
-      "url": "https://vgu.edu.vn/documents/14921/7069235/General%2BExamination%2BRegulation%2Bfor%2BBachelor%2Band%2BMaster%2Bprograms_EN.pdf/afa0cf3b-31dd-4a5f-b098-3cb56aeb320e",
-      "state": "accessible",
-      "destination": "https://vgu.edu.vn/documents/14921/7069235/General%2BExamination%2BRegulation%2Bfor%2BBachelor%2Band%2BMaster%2Bprograms_EN.pdf/afa0cf3b-31dd-4a5f-b098-3cb56aeb320e",
-      "http_status": 200,
-      "sha256": "420adb05c90c23878abb6b74bd43dce45bc0bd54105c99b4ffeb683e999c534d",
-      "groups": [
-        "cse_127_module_retakes",
-        "cse_128_improve_passed_grade",
-        "cse_129_illness_exam",
-        "cse_166_module_registration"
-      ],
-      "checked_anchors": [
-        "The registration for a module includes",
-        "one week from the beginning of the module",
-        "repeated one time",
-        "within three days"
-      ],
+      "checked_anchors": [],
       "changed": false
     },
     {
@@ -495,7 +487,8 @@
       "groups": [
         "cse_147_scholarship_policy"
       ],
-      "checked_anchors": []
+      "checked_anchors": [],
+      "changed": false
     },
     {
       "url": "https://vgu.edu.vn/documents/48694/4226731/INTERNSHIP%2BGUIDE.pdf/500d109f-db70-4dd8-b958-8fd1a42f1df0",
@@ -521,7 +514,8 @@
       "groups": [
         "cse_098_dorm_cost"
       ],
-      "checked_anchors": []
+      "checked_anchors": [],
+      "changed": false
     },
     {
       "url": "https://vgu.edu.vn/en/student-clubs",
@@ -607,18 +601,6 @@
       "changed": false
     },
     {
-      "url": "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs",
-      "http_status": 200,
-      "sha256": "34038e1f5b58416722f84d381ac99db78d1dd8c4a990115042ee772074386c48",
-      "groups": [
-        "cse_158_tuition_payment_frequency"
-      ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
       "url": "https://vgu.edu.vn/eu/frequently-asked-questions-faqs-",
       "state": "manual_render",
       "destination": "https://vgu.edu.vn/eu/frequently-asked-questions-faqs-",
@@ -672,6 +654,20 @@
       "changed": false
     },
     {
+      "url": "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure",
+      "state": "manual_render",
+      "destination": "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure",
+      "http_status": 200,
+      "sha256": "484afe9090a7fe4d10ec00bef75762aac886b6ae786226da336da3aebe72b8bb",
+      "groups": [
+        "cse_086_duration",
+        "cse_087_thesis_duration"
+      ],
+      "checked_anchors": [],
+      "rendered_passage_sha256": "4afb9a70ba0372d4f3c410fd78393417e802b3b16dc61ead1add1d133f23a2ff",
+      "rendered_passage_checked_at": "2026-12-16"
+    },
+    {
       "url": "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs",
       "state": "manual_render",
       "destination": "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs",
@@ -685,10 +681,7 @@
         "cse_062_partner_fee",
         "cse_145_tuition_and_fees"
       ],
-      "checked_anchors": [
-        "43,700,000",
-        "65,550,000"
-      ],
+      "checked_anchors": [],
       "changed": false
     },
     {
@@ -732,9 +725,7 @@
         "cse_119_delay_submission",
         "cse_120_delay_timeline"
       ],
-      "checked_anchors": [
-        "218"
-      ],
+      "checked_anchors": [],
       "changed": false
     },
     {
@@ -816,14 +807,5 @@
       "checked_anchors": [],
       "changed": false
     }
-  ],
-  "title_only_revision": {
-    "previous_workbook_sha256": "5e10d71d7415754f3d20e2e0495416d4f2b4f4d0f7bf3afa0d72c4a4bb578126",
-    "titles_updated": [
-      "cse_098_dorm_cost_de",
-      "cse_147_scholarship_policy_en",
-      "cse_166_module_registration_vi"
-    ],
-    "reason": "Evaluation against historical and development data. Source URLs, anchors, cited claims and answer text are identical to the audited workbook."
-  }
+  ]
 }

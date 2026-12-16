@@ -29,3 +29,19 @@ Added 324 boundary questions for the remaining 54 critical groups. All 72 critic
 The second internal holdout contains 200 bilingual scenarios and 400 cases. Each serving language contributes 150 answerable and 50 unsupported or clarification cases, including 93 critical answerable and 35 critical unsupported or clarification cases. The first 18 questions and rubrics carry forward. Codex authored and froze the candidate before the larger retrieval run. The release checker detected zero cross-suite or workbook-title overlaps at its configured thresholds. Some evidence spans still cover complete answers.
 
 Decisions 213 and 508 required corpus updates. The exact offsets moved for five general regression, three acceptance, 18 development and eight holdout cases. Their reference text and scoring rules remain in place. The candidate manifest records the pre-migration fixture and corpus hashes. Title edits used regression and development cases. [Candidate manifest](holdout_candidate.json)
+
+## December 16, 2026 — Method 1 admissions boundaries
+
+Added six English and Vietnamese development cases for a Digital TestAS component score of 49, the graduation examination threshold and exemptions, and the other selection requirements after scoring 50 in both components. Each case uses short claims tied to a specific serving record. The cases flag the supplementary M4 TestAS record as a distractor. Existing cases and their original evidence remain intact.
+
+## Merit and dormitory evidence migration
+
+Rebound policy evidence to the corrected answer spans for 44 existing cases. All prompts, scenario IDs, splits and answerability labels are unchanged. Decision 53 questions retain historical evidence. For the historical dormitory comparison, the current FAQ supports the official referral and the archived rates FAQ supplies the per-person requirement. The policy-only comparison preserved the complete-at-six result of every existing case. Added six development cases for the newly sourced utility and administrative fees. The [migration report](policy_span_migration.json) lists affected case IDs and workbook hashes.
+
+## Tuition and extension instructions
+
+Corrected or rebased evidence for 121 existing cases against the current tuition documents. Questions that assumed paper drop-off, PDF submission or former signature instructions remain available as checks of how the bot handles those assumptions. Their evidence now points to the current form and published requirements. Added nine development cases for the semester payment dates, full payment of prior fees as a condition for approval and the published response window. [Migration report](tuition_span_migration.json)
+
+## Signed CSE examination regulations
+
+Added 18 cases across English, Vietnamese and German covering regulatory and overview durations, accepted exam absence, automatic module registration, exam-only withdrawal and thesis extension timing. Existing prompts, spans and claims remain intact. In the controlled workbook-only comparison, the German module-registration prompt and one English thesis-extension boundary case recovered complete evidence. The pre-existing regression, acceptance and development cases showed no new losses at six on the normal page order.

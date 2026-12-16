@@ -1,5 +1,15 @@
 # Data change log
 
+## December 16, 2026
+
+- Rechecked 11 examination, internship, thesis and graduation groups against signed Decisions 20 and 40. Scoped the CSE regulation from intake 2021, distinguished regulatory durations from the published program overview, and clarified exam absence, module withdrawal and extension procedures. Added 18 development cases. Numeric checks now require the claimed value in its own evidence span.
+- Rechecked 13 tuition and payment groups against Decision 239, its amendment, the Finance country list and VGU's rendered extension instructions. The current workbook distinguishes country-list and German exchange eligibility, includes the semester deadlines, and reflects the online extension form and 5–7 working-day response window. The review ledger maps each revised claim to a provision or passage.
+- Reviewed the signed Merit and dormitory decisions. Clarified the end of Decision 53's applicability, retained the historical 2025–2026 tiers, and removed the old fee notice from the current dormitory answer. Added the separately billed utility, management and registration fees from Decision 508.
+- Tested five Vietnamese title edits. The candidate recovered 14 development cases. The subsequent release check found three critical Vietnamese holdout misses and flagged one title for benchmark overlap, so the original titles were restored. See the [trial report](eval/reports/vietnamese_title_trial.json).
+- Reverified Method 1 Digital TestAS against the 2026 VGU notice. Recorded the individual weights, component floor, English and CSE selection requirements, graduation exam threshold and exemptions in the serving workbook.
+- Added six claim-level boundary questions and mutation tests for the previously undetected TestAS errors. All historical questions and gold evidence remain in place.
+- The release checker now reconciles the source review ledger with the workbook and reports coverage of fully identified claim entries. Rubric version 2 awards claim provenance credit from that coverage. Scores from the previous rubric are retained as historical results.
+
 ## Current policies and frozen benchmark
 
 - Rechecked the last five carried-forward reviews directly against VGU publications, including a visual review of the scanned 2025 fee table. The source ledger documents all 167 groups.

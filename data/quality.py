@@ -64,6 +64,12 @@ def contains_integer(text, amount):
     return any(int(re.sub(r"\D", "", value)) == amount for value in re.findall(pattern, text))
 
 
+def contains_decimal(text, amount):
+    pattern = r"(?<![\d.,])\d+[.,]\d+(?!\d|[.,]\d)"
+    expected = Decimal(str(amount))
+    return any(Decimal(value.replace(",", ".")) == expected for value in re.findall(pattern, text))
+
+
 def scoped_claim_issues(corpus):
     issues = defaultdict(list)
     facts = defaultdict(dict)
@@ -74,14 +80,16 @@ def scoped_claim_issues(corpus):
             if not isinstance(claims, list):
                 continue
             for claim in claims:
-                if not isinstance(claim, dict) or not claim.get("claim_id"):
+                if not isinstance(claim, dict) or not isinstance(claim.get("claim_id"), str) or not claim["claim_id"]:
                     continue
                 anchor = claim.get("answer_anchor")
                 value = claim.get("value")
                 if not isinstance(anchor, str) or not normalized(anchor) or not contains_anchor(row["answer"], anchor):
                     issues["claim_answer_mismatch"].append(rid)
-                if type(value) is int and not contains_integer(row["answer"], value) and not (
+                if type(value) is int and not (isinstance(anchor, str) and contains_integer(anchor, value)) and not (
                         value == 3 and isinstance(anchor, str) and normalized(anchor) in {"three days", "ba ngày", "drei tagen"}):
+                    issues["claim_numeric_mismatch"].append(rid)
+                if type(value) is float and not (isinstance(anchor, str) and contains_decimal(anchor, value)):
                     issues["claim_numeric_mismatch"].append(rid)
                 facts[claim["claim_id"]][rid] = (value, claim.get("unit"))
             if row.get("calculation"):
@@ -190,6 +198,28 @@ def quality_issues(corpus, groups, today=None):
         for field in ("intent", "risk_level", "scope_type", "valid_from", "valid_until", "calculation"):
             if len({r.get(field) for r in rows}) > 1:
                 issues["translation_metadata"].append(f"{gid}:{field}")
+        claim_signatures = []
+        for original in rows:
+            row = corpus[original["id"]]
+            try:
+                claims = json.loads(row.get("claim_evidence") or "[]")
+            except (ValueError, TypeError):
+                continue
+            if not isinstance(claims, list):
+                continue
+            signatures = {}
+            for claim in claims:
+                if not isinstance(claim, dict) or not claim.get("claim_id"):
+                    continue
+                key = claim["claim_id"]
+                if not isinstance(key, str) or key in signatures:
+                    issues["claim_provenance"].append(row["id"])
+                    continue
+                signatures[key] = tuple(claim.get(field) for field in
+                                        ("value", "unit", "operator", "intake", "method"))
+            claim_signatures.append(signatures)
+        if claim_signatures and any(signatures != claim_signatures[0] for signatures in claim_signatures):
+            issues["translation_claims"].append(gid)
         for pattern in (r"[\w.+-]+@[\w.-]+\.\w+", r"\b\d{2}CSE\d{3}\b"):
             if len({tuple(sorted(set(re.findall(pattern, r["answer"], re.I)))) for r in rows}) > 1:
                 issues["translation_tokens"].append(gid)

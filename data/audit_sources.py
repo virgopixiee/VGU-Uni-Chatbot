@@ -165,7 +165,7 @@ def main():
 
     previous = {}
     if args.previous:
-        previous = {item["url"]: item["sha256"] for item in
+        previous = {item["url"]: item for item in
                     json.loads(args.previous.read_text())["sources"] if item.get("sha256")}
     with httpx.Client(timeout=12, headers={"User-Agent": "Mozilla/5.0"}) as client:
         with ThreadPoolExecutor(max_workers=6) as pool:
@@ -173,8 +173,12 @@ def main():
     for item in results:
         item["groups"] = sorted(groups_by_url[item["url"]])
         item["checked_anchors"] = sorted(anchors_by_url[item["url"]])
-        if item["url"] in previous and item.get("sha256"):
-            item["changed"] = previous[item["url"]] != item["sha256"]
+        prior = previous.get(item["url"])
+        if prior and item.get("sha256"):
+            if prior.get("checked_anchors", []) == item["checked_anchors"]:
+                item["changed"] = prior["sha256"] != item["sha256"]
+            else:
+                item["anchor_set_changed"] = True
     anchor_hash = sha256(source_anchors_path.read_bytes()).hexdigest() if source_anchors_path.exists() else None
     report = json.dumps({"checked_at": date.today().isoformat(),
                          "workbook_sha256": sha256(WORKBOOK.read_bytes()).hexdigest(),

@@ -93,6 +93,45 @@ def applicability_fraction(issues, total):
     return 1 - min(total, len(rejected))/total
 
 
+def source_review_coverage(ledger, groups, workbook_hash):
+    reviewed = ledger.get("groups", [])
+    by_group = {entry["group_id"]: entry for entry in reviewed}
+    ledger_matches = (
+        ledger.get("workbook_sha256") == workbook_hash
+        and len(by_group) == len(reviewed)
+        and by_group.keys() == groups.keys()
+    )
+    if not ledger_matches:
+        return {"ledger_matches_workbook": False, "reviewed_groups": 0,
+                "structured_groups": 0, "inconsistent_groups": sorted(groups)}
+
+    inconsistent = []
+    structured = 0
+    for gid, rows in groups.items():
+        entry = by_group[gid]
+        confirmed = set(entry.get("confirmed_claim_ids", []))
+        complete = True
+        for row in rows:
+            try:
+                claims = json.loads(row.get("claim_evidence") or "[]")
+            except (ValueError, TypeError):
+                claims = []
+            if not isinstance(claims, list):
+                claims = []
+            ids = {claim["claim_id"] for claim in claims
+                   if isinstance(claim, dict) and isinstance(claim.get("claim_id"), str)
+                   and claim["claim_id"]}
+            if (ids != confirmed or row.get("source_checked_at") != entry.get("source_checked_at")
+                    or row.get("source") not in entry.get("source_urls", [])):
+                inconsistent.append(gid)
+                break
+            complete &= bool(ids) and len(ids) == len(claims)
+        else:
+            structured += int(complete)
+    return {"ledger_matches_workbook": True, "reviewed_groups": len(groups) - len(inconsistent),
+            "structured_groups": structured, "inconsistent_groups": inconsistent}
+
+
 def current_source_report(report, workbook_hash, anchors_hash, today=None):
     today = today or date.today()
     if (report.get("workbook_sha256") != workbook_hash
@@ -187,7 +226,12 @@ def release(capture_path=None, grades_path=None):
     freshness_keys = {"overdue", "review_schedule", "temporal_scope", "misleading_multi_year",
                       "scope_not_in_answer", "date_order", "invalid_date"}
     structure = not structural_keys.intersection(issues)
-    review = not (set(issues) - structural_keys - freshness_keys)
+    ledger_path = DATA/"eval/reports/source_review.json"
+    ledger = json.loads(ledger_path.read_text()) if ledger_path.exists() else {}
+    provenance = source_review_coverage(ledger, groups, workbook_hash)
+    review = (not (set(issues) - structural_keys - freshness_keys)
+              and provenance["structured_groups"] == len(groups)
+              and provenance["reviewed_groups"] == len(groups))
     freshness = not freshness_keys.intersection(issues)
     sources_path = DATA/"eval/reports/source_audit.json"
     source_report = json.loads(sources_path.read_text()) if sources_path.exists() else {}
@@ -247,7 +291,8 @@ def release(capture_path=None, grades_path=None):
     data_gates = tuple(gates)[:5]
     score_components = {
         "structure": 10 + 5 * structure,
-        "claims": 10 * (1 - len(issues.get("claim_provenance", []))/len(corpus)),
+        "claims": 10 * provenance["structured_groups"]/len(groups)
+                  * (1 - len(issues.get("claim_provenance", []))/len(corpus)),
         "reviewed_critical": 8 * sum(bool(r.get("source_checked_at")) for r in corpus.values()
                                     if r["group_id"] in critical_groups)
                                  / max(1, 3 * len(critical_groups)),
@@ -276,6 +321,8 @@ def release(capture_path=None, grades_path=None):
             "end_to_end": answers, "independent_holdout": independent,
             "data_readiness": all(gates[k] for k in data_gates),
             "source_audit_matches_workbook": source_current,
+            "source_review_coverage": provenance,
+            "rubric_version": 2,
             "manual_source_checks_accepted": sorted(manual),
             "unresolved_critical_source_urls": unresolved_critical_urls,
             "development_composition": counts, "frontend_passes": sorted(frontend_passes),

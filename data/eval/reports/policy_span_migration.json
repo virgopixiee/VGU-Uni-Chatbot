@@ -1,0 +1,58 @@
+{
+  "before_sha256": "826cfccec3d722827ae3372f5a88fd014125f210fe90bc4fd446cc18648e10d8",
+  "after_sha256": "208a9df54eb65a30cc36579db6aff96514feec343b3b7779046c37b66051a50f",
+  "case_ids": {
+    "eval": [
+      "q_noisy_07",
+      "q_nat_03",
+      "q_nat_04",
+      "q_cross_02",
+      "q_cross_03"
+    ],
+    "acceptance": [
+      "acc_dorm_contact_vi",
+      "acc_dorm_contact_en",
+      "acc_dorm_contact_de"
+    ],
+    "development": [
+      "workflow_147_vi",
+      "workflow_147_en",
+      "workflow_147_de",
+      "coverage_098_vi",
+      "coverage_098_en",
+      "coverage_098_de",
+      "followup_098_vi",
+      "followup_098_en",
+      "followup_147_vi",
+      "followup_147_en",
+      "p5_combine_38_vi",
+      "p5_combine_38_en",
+      "p6_boundary_147_1_vi",
+      "p6_boundary_147_1_en",
+      "p6_boundary_147_2_vi",
+      "p6_boundary_147_2_en",
+      "p6_boundary_147_3_vi",
+      "p6_boundary_147_3_en",
+      "policy_2026_dorm_deposit_vi",
+      "policy_2026_dorm_deposit_en",
+      "policy_2026_dorm_deposit_de",
+      "policy_2026_dorm_price_vi",
+      "policy_2026_dorm_price_en",
+      "policy_2026_dorm_price_de",
+      "policy_2026_merit_supersession_vi",
+      "policy_2026_merit_supersession_en",
+      "policy_2026_merit_supersession_de"
+    ],
+    "holdout": [
+      "internal2_money_16_en",
+      "internal2_money_16_vi",
+      "internal2_money_23_en",
+      "internal2_money_23_vi",
+      "internal2_campus_21_en",
+      "internal2_campus_21_vi",
+      "internal2_campus_40_en",
+      "internal2_campus_40_vi"
+    ]
+  },
+  "method": "Gold references moved to the localized claims needed by each unchanged question. Historical questions retain historical evidence."
+}
