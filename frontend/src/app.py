@@ -1,99 +1,160 @@
 """
-    pip install streamlit requests
-    streamlit run frontend/src/app.py
+pip install streamlit requests
+streamlit run frontend/src/app.py
 """
-import time
 
 import requests
 import streamlit as st
 
-API_URL = "http://localhost:8000/chat"  # endpoint nhận câu hỏi (POST)
+API_URL = "http://localhost:8000/chat"
 
 SUGGESTIONS = [
-    "Làm sao để đăng ký học phần?",
-    "Học phí mỗi kỳ là bao nhiêu?",
-    "Thư viện mở cửa lúc mấy giờ?",
-    "Điều kiện để xét học bổng?",
+    "📚 Hướng dẫn đăng ký học phần",
+    "💳 Tra cứu học phí",
+    "📖 Thông tin thư viện",
+    "🏅 Điều kiện xét học bổng",
 ]
+
+AVATARS = {"user": "🧑‍🎓", "assistant": "🎓"}
 
 st.set_page_config(page_title="VGU Assistant", page_icon="🎓", layout="centered")
 
-st.markdown(
-    """
-    <style>
-    [data-testid="stSidebar"] { background-color: #082f5f; }
-    [data-testid="stSidebar"] * { color: #ffffff; }
-    [data-testid="stSidebar"] .stButton button {
-        text-align: left; width: 100%;
-        background: rgba(255,255,255,0.08);
-        border: 1px solid rgba(255,255,255,0.18);
-        border-radius: 10px;
-    }
-    [data-testid="stSidebar"] .stButton button:hover {
-        background: rgba(255,255,255,0.2);
-        border-color: #f2b705;
-    }
-    .block-container { padding-top: 2rem; max-width: 760px; }
-    </style>
-    """,
-    unsafe_allow_html=True,
+NAVY = "#0b2a4a"
+ORANGE = "#f28c18"
+
+CSS = """
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+
+/* Không dùng selector * để tránh làm hỏng font icon của Streamlit */
+.stApp, .stApp p, .stApp li, .stApp h1, .stApp h2, .stApp h3,
+.stApp button, .stApp textarea { font-family:'Be Vietnam Pro',sans-serif; }
+
+.stApp { background:#f8fafc; }
+[data-testid="stHeader"] { background:transparent; }
+.block-container { max-width:820px; padding-top:3.5rem; }
+
+.hero { background:NAVY; border-radius:20px; padding:2rem; margin-bottom:1rem; }
+.hero .school { color:#ffc56d; font-weight:600; margin-bottom:.5rem; }
+.hero .title { color:#fff; font-size:clamp(1.6rem,4vw,2.3rem); font-weight:700; line-height:1.25; }
+.hero .sub { color:#dbe8f5; line-height:1.7; margin-top:.6rem; }
+.hero.compact { padding:1rem 1.4rem; }
+.hero.compact .title { font-size:1.2rem; }
+
+[data-testid="stSidebar"] { background:NAVY; }
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] p { color:#fff; }
+[data-testid="stSidebar"] .stButton button {
+    background:ORANGE; border:none; border-radius:12px; font-weight:600;
+}
+[data-testid="stSidebar"] .stButton button p { color:NAVY; }
+
+[data-testid="stMain"] .stButton button {
+    min-height:72px; background:#fff; color:NAVY;
+    border:1px solid #dbe3ec; border-radius:14px;
+}
+[data-testid="stMain"] .stButton button:hover { border-color:ORANGE; background:#fff8ee; }
+
+[data-testid="stChatMessage"] {
+    background:#fff; border:1px solid #e3e9f0; border-radius:16px; padding:.9rem 1.1rem;
+}
+/* Phân biệt tin nhắn theo key của container, không phụ thuộc loại avatar */
+[class*="st-key-user-"] [data-testid="stChatMessage"] {
+    background:#ebf4ff; border-color:#d3e6fb;
+}
+</style>
+""".replace("NAVY", NAVY).replace("ORANGE", ORANGE)
+
+# HTML không thụt lề, không có dòng trống: nếu có, Markdown sẽ in ra thành code
+HERO_FULL = (
+    '<div class="hero">'
+    '<div class="school">🎓 Vietnamese-German University</div>'
+    '<div class="title">Xin chào, mình là VGU Assistant</div>'
+    '<div class="sub">Hỏi mình về học phần, học phí, học bổng, thư viện, '
+    'lịch học và các thủ tục học vụ.</div>'
+    '</div>'
 )
+HERO_COMPACT = '<div class="hero compact"><div class="title">🎓 VGU Assistant</div></div>'
 
 
-# ===== Các hàm xử lý =====
 def ask_backend(question):
-    """Send Q to backend and get the ans"""
     response = requests.post(API_URL, json={"message": question}, timeout=130)
     response.raise_for_status()
     data = response.json()
-    # Backend field name
-    return data.get("answer") or data.get("response") or data.get("reply") or str(data)
+    return (
+        data.get("answer")
+        or data.get("response")
+        or data.get("reply")
+        or str(data)
+    )
+
 
 def pick_suggestion(question):
     st.session_state.pending = question
+
 
 def new_chat():
     st.session_state.messages = []
     st.session_state.pending = None
 
-# ===== Chat Session History =====
+
+def show_message(index, role, content):
+    with st.container(key=f"{role}-{index}"):
+        with st.chat_message(role, avatar=AVATARS[role]):
+            st.markdown(content)
+
+
 st.session_state.setdefault("messages", [])
 st.session_state.setdefault("pending", None)
 
-with st.sidebar:
-    st.title("🎓 VGU Assistant")
-    st.caption("Trợ lý dành cho sinh viên VGU")
-    st.button("Cuộc trò chuyện mới", on_click=new_chat, use_container_width=True)
-    st.divider()
-    st.caption("Câu trả lời có thể chưa chính xác, hãy kiểm tra lại với phòng đào tạo.")
+st.markdown(CSS, unsafe_allow_html=True)
 
-# ===== Chat Session =====
-if not st.session_state.messages and not question:
-    st.title("Xin chào, mình là VGU Assistant")
-    st.write("Bạn có thể hỏi về đăng ký học phần, học phí, học bổng, thư viện và các thủ tục khác của trường.")
+with st.sidebar:
+    st.title("🎓 VGU")
+    st.markdown("Cổng hỗ trợ sinh viên")
+    st.button("✨ Cuộc trò chuyện mới", on_click=new_chat, use_container_width=True)
+    st.divider()
+    st.markdown(
+        "Thông tin chỉ mang tính tham khảo. "
+        "Vui lòng xác nhận với phòng đào tạo khi cần."
+    )
+
+typed_question = st.chat_input("Hãy đặt câu hỏi về VGU...")
+question = st.session_state.pending or typed_question
+st.session_state.pending = None
+
+started = bool(st.session_state.messages or question)
+st.markdown(HERO_COMPACT if started else HERO_FULL, unsafe_allow_html=True)
+
+if not started:
     columns = st.columns(2)
     for i, suggestion in enumerate(SUGGESTIONS):
-        columns[i % 2].button(suggestion, on_click=pick_suggestion, args=(suggestion,))
+        columns[i % 2].button(
+            suggestion,
+            key=f"suggestion-{i}",
+            on_click=pick_suggestion,
+            args=(suggestion,),
+            use_container_width=True,
+        )
 
-# Show back old chat
-for msg in st.session_state.messages:
-    avatar = "🎓" if msg["role"] == "assistant" else None
-    with st.chat_message(msg["role"], avatar=avatar):
-        st.write(msg["content"])
+for i, msg in enumerate(st.session_state.messages):
+    show_message(i, msg["role"], msg["content"])
 
 if question:
-    # Show user's Q
+    index = len(st.session_state.messages)
     st.session_state.messages.append({"role": "user", "content": question})
-    with st.chat_message("user"):
-        st.write(question)
+    show_message(index, "user", question)
 
-    # Call bot and show ans
-    with st.chat_message("assistant", avatar="🎓"):
-        with st.spinner("Đang suy nghĩ..."):
-            try:
-                answer = ask_backend(question)
-            except (requests.RequestException, ValueError) as error:
-                answer = f"Không gọi được backend ({error}). Hãy kiểm tra server đã chạy chưa rồi gửi lại câu hỏi."
-        st.write(answer)
+    with st.container(key=f"assistant-{index + 1}"):
+        with st.chat_message("assistant", avatar=AVATARS["assistant"]):
+            with st.spinner("VGU Assistant đang tìm câu trả lời..."):
+                try:
+                    answer = ask_backend(question)
+                except (requests.RequestException, ValueError) as error:
+                    answer = (
+                        f"Không gọi được backend ({error}). "
+                        "Hãy kiểm tra server rồi thử lại."
+                    )
+            st.markdown(answer)
 
     st.session_state.messages.append({"role": "assistant", "content": answer})
