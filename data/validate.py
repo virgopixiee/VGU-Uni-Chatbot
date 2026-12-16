@@ -12,7 +12,7 @@ from openpyxl import load_workbook
 
 
 DATA = Path(__file__).resolve().parent
-WORKBOOK = DATA / "curated" / "knowledge_base v2.xlsx"
+WORKBOOK = DATA / "curated" / "knowledge_base_v4.xlsx"
 LANGUAGES = {"vi", "en", "de"}
 CORE_FIELDS = {"id", "category", "language", "question", "answer", "source"}
 STATUSES = {"VERIFIED", "CONDITIONAL", "ESTIMATED"}

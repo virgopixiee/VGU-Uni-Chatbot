@@ -1,28 +1,31 @@
 {
   "checked_at": "2026-12-16",
-  "workbook_sha256": "f0abc30d8e32d7149336fc0874589ea4b8e1ade6626c559a1e0c42c4ed3fc1c2",
-  "source_anchors_sha256": "7249f4f3aa5395d8de7709182fc47bba5e77517a3021b565ce52b5a352b6a352",
+  "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808",
+  "source_anchors_sha256": "de687c590d97a03c4ec78cc157d7506625e44bd1b34bd491f26d1563077aa0f3",
   "sources": [
     {
       "url": "https://dorm.vgu.edu.vn/",
       "state": "accessible",
       "destination": "https://dorm.vgu.edu.vn/",
       "http_status": 200,
-      "sha256": "c73c4a91fe9f5219959be54349f95fe76c1f02bdd22d8a7d27125b8653d9a16d",
+      "sha256": "21565df7ff23dfc93fd2ff5d511d5e5caa0e5eea479b6255c9b7dac4cb150e0a",
       "groups": [
         "cse_098_dorm_cost",
         "cse_149_dormitory_and_campus",
         "cse_159_dorm_rates_2024_2025"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Dormitory Information Portal",
+        "Dormitory Management Board",
+        "Find room, contract, payment, announcement and dormitory regulation information"
+      ]
     },
     {
       "url": "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs",
       "state": "accessible",
       "destination": "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs",
       "http_status": 200,
-      "sha256": "dea6d75b485ba26dac7d275be79b6e62375544cb1b3dbb1a2eaedaf31d637dd8",
+      "sha256": "a9791bbe0e2ac570956f92e730e36b87f8100102f8e6a4c279ffddbde5d94ce5",
       "groups": [
         "cse_101_cs_reading_guide",
         "cse_102_c_book",
@@ -31,109 +34,138 @@
         "cse_105_software_book",
         "cse_106_python_resources"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Data structures and algorithms in Java Michael T. Goodrich, Roberto Tamassia",
+        "Discrete mathematics and its applications Kenneth H. Rosen",
+        "Programming in C Stephen G. Kochan",
+        "Software engineering Ian Sommerville"
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/contact/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/contact/",
       "http_status": 200,
-      "sha256": "1049ed28005df6076426ad4a0b39b8461962af75a9e90050fdd3cd33ce4c09bc",
+      "sha256": "4628c9b22ff3405d86eae8705bf845de883e6412396f66b27dd4e136b46aef9c",
       "groups": [
-        "cse_107_library_support"
+        "cse_107_library_support",
+        "cse_168_contacts_routing_guide"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Borrowing – InterLibrary services – Membership",
+        "General inquiries – Information advisory service – Information & Citation skills training",
+        "Tel: (0274) 222 0990. Ext: 70206."
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/faq/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/faq/",
       "http_status": 200,
-      "sha256": "a2fa21110119da01b3f5d54310d69506b0bd8bf2cd3ba90f4233bc3813a2a82c",
+      "sha256": "37403aa3a4755645f0efccc2d73a43fff5003a5b4cd83f075b34984c1b81b494",
       "groups": [
         "cse_112_research_support",
         "cse_140_thesis_examples",
         "cse_161_library_hours"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Information and citation skills training",
+        "The Library open on Saturday from 9:00 am to 5:00pm, closed on Sunday",
+        "VGU Research Repository or Open access theses",
+        "from Monday to Friday, from 8.30 am to 22.00 pm"
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/inter-library-services-loan/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/inter-library-services-loan/",
       "http_status": 200,
-      "sha256": "5f484b0b555f1ea92e4e23ea50249acb4ae6eb2626dccb04a8df7b9cb2deb126",
+      "sha256": "8e8490b7e67cb1c3d963e12fd7d06a41118fff33f6938e5cf17324780c6c47ce",
       "groups": [
         "cse_110_interlibrary_request",
         "cse_111_interlibrary_duration"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Borrowing duration: 5-10 days",
+        "ONE BOOK for each borrowing transaction",
+        "Renew when approved by partner libraries"
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/itutorials/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/itutorials/",
       "http_status": 200,
-      "sha256": "f9288c8230a374062a682ae0701dfa22d59a22c44d022fddaad2df2bfa30e45b",
+      "sha256": "6b5c15e2b3a5b63def21edd21ef55f3c747ef076049ad72ed319923b9d3d2151",
       "groups": [
         "cse_109_renew_guide"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Text guide: Use E-Services on Discovery (Book renew / Hold / Interlibrary loan)",
+        "Video guide: Use E-Services on Discovery"
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/print-copy-scan-services/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/print-copy-scan-services/",
       "http_status": 200,
-      "sha256": "ea1e52a47d903e5d7ffddda89df89e4ddbceb68a0baba3b9de91518d17017f53",
+      "sha256": "da1b10c539b0c945c00c4ef21af5337cc90d94014c2c7805653b074bb791399b",
       "groups": [
         "cse_139_print_copy_scan"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Fee for printing/copying: VND 500 / A4 page (Black & White)",
+        "Scanning: free of charge",
+        "The library provides users with Printing/Copying/Scanning services"
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/privacy/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/privacy/",
       "http_status": 200,
-      "sha256": "9a1f6467ccd25f5259ee1e108f3bc8ffa41b1a6dcc5ed34b8e5459dd89eae0a9",
+      "sha256": "f1e5c7499681ca6c62fe48c25d7bed2b9f6d247ad08319ac1c48f44d0cdbf7b3",
       "groups": [
         "cse_136_lost_library_card"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "notify the library immediately when your cards are lost or stolen",
+        "temporarily locked by the library until your new cards are issued"
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/regulations/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/regulations/",
       "http_status": 200,
-      "sha256": "784afb42dd39acb16987e8681ce3c343d8efa85998f7aad34400fcd58c743cae",
+      "sha256": "15f0a4700e47ccac9163e2f4425be89908c668a6bd8cc05e350141f709fecaae",
       "groups": [
         "cse_135_book_allowance",
         "cse_137_lost_book",
         "cse_161_library_hours"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Double price of the lost materials",
+        "Mondays – Fridays: 8:30 am – 10:00 pm Saturdays: 9:00 am – 6:00 pm",
+        "Students and Administrative staff: 3 books/ week",
+        "Technical processing fee: VND 50,000"
+      ]
     },
     {
       "url": "https://library.vgu.edu.vn/vgu-library-room-service/",
       "state": "accessible",
       "destination": "https://library.vgu.edu.vn/vgu-library-room-service/",
       "http_status": 200,
-      "sha256": "c9b0294a0156dd3120c26bc3cb49d489be52470f92a32d0714d40e526f2a5858",
+      "sha256": "5a90976738b5709fd18ebbf94e0de180001c3d9b6971244101899e4529def37d",
       "groups": [
         "cse_108_room_booking"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Link for Room Registration: https://library.vgu.edu.vn/booking/",
+        "Reserving for a room is free of charge",
+        "The policy is 2 hours per group per day"
+      ]
     },
     {
       "url": "https://portal.vgu.edu.vn/",
@@ -144,8 +176,7 @@
       "groups": [
         "cse_132_forgot_password"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://portal.vgu.edu.vn/guide/welcome-new-students",
@@ -163,8 +194,7 @@
       "checked_anchors": [
         "Microsoft 365",
         "it.ticket@vgu.edu.vn"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://tuyensinh.vgu.edu.vn/",
@@ -175,19 +205,19 @@
       "groups": [
         "cse_076_automatic_double",
         "cse_153_faq_summary",
-        "cse_155_faq_degree_recognition"
+        "cse_155_faq_degree_recognition",
+        "cse_171_degree_recognition_guide"
       ],
       "checked_anchors": [
         "tốt nghiệp song bằng ngành Khoa học Máy tính"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
       "state": "accessible",
       "destination": "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
       "http_status": 200,
-      "sha256": "28d271bdb7f56c8f3ad35542e854bf666c6515d61f5e828bfe347b954e7e5f07",
+      "sha256": "12bb3fb0f50b49d8da14145440169604f80740a43cc9cd31f0a7799c6dd97b98",
       "groups": [
         "cse_001_name",
         "cse_002_duration",
@@ -223,20 +253,19 @@
         "cse_143_career_prospects",
         "cse_144_program_partners_overview",
         "cse_147_scholarship_policy",
-        "cse_148_module_directory"
+        "cse_148_module_directory",
+        "cse_170_internship_thesis_guide"
       ],
       "checked_anchors": [
-        "180 credits",
         "DAAD scholarship"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
       "state": "accessible",
       "destination": "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
       "http_status": 200,
-      "sha256": "9ce5803ec74291bcb1e7db9f67ec88a1da365f15e5d528442c4fd29875f93358",
+      "sha256": "4ec8c070fc58652f36199cfdd4939d22cb54b0bfc3130762da468d5ac2fa34a6",
       "groups": [
         "cse_006_program_code",
         "cse_041_methods",
@@ -261,18 +290,17 @@
         "cse_151_application_steps",
         "cse_163_m2_documents",
         "cse_164_m1_registration",
-        "cse_165_m5_previous_results"
+        "cse_165_m5_previous_results",
+        "cse_168_contacts_routing_guide"
       ],
       "checked_anchors": [
         "40% điểm Bài thi Cơ bản và 60% điểm Bài thi kiến thức khối chuyên ngành",
-        "7480101",
         "apply.vgu.edu.vn",
         "phải đạt ít nhất 50 điểm theo thang điểm TestAS",
         "study@vgu.edu.vn",
         "thí sinh được đặc cách xét tốt nghiệp THPT và thí sinh tốt nghiệp chương trình THPT quốc tế",
         "đạt tối thiểu 15,00 điểm theo thang điểm 30"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026",
@@ -293,8 +321,7 @@
         "Khoa học Máy tính (CSE) 20 8.04",
         "TestAS bài thi trên máy tính 75",
         "TestAS bài thi viết 90"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://vgu.edu.vn/career2",
@@ -305,10 +332,10 @@
       "groups": [
         "cse_083_career_support",
         "cse_084_career_email",
-        "cse_100_salary"
+        "cse_100_salary",
+        "cse_168_contacts_routing_guide"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4",
@@ -319,8 +346,7 @@
       "groups": [
         "cse_159_dorm_rates_2024_2025"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
@@ -336,8 +362,7 @@
         "cse_122_os_workload",
         "cse_123_database_semester"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
@@ -353,8 +378,7 @@
         "cse_016_os",
         "cse_017_realtime"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
@@ -369,7 +393,8 @@
         "cse_125_thesis_prerequisite",
         "cse_126_internship_confirmation",
         "cse_152_graduation_requirements",
-        "cse_167_thesis_extension"
+        "cse_167_thesis_extension",
+        "cse_170_internship_thesis_guide"
       ],
       "checked_anchors": []
     },
@@ -384,7 +409,9 @@
         "cse_128_improve_passed_grade",
         "cse_129_illness_exam",
         "cse_166_module_registration",
-        "cse_167_thesis_extension"
+        "cse_167_thesis_extension",
+        "cse_169_exams_registration_guide",
+        "cse_170_internship_thesis_guide"
       ],
       "checked_anchors": []
     },
@@ -415,8 +442,7 @@
         "August 31st",
         "German language courses",
         "TOEFL equivalent"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
@@ -427,8 +453,7 @@
       "groups": [
         "cse_157_tuition_2025"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/14921/10713048/20250212_53_QD-DHVD_Ve%2Bviec%2Bban%2Bhanh%2BQuy%2Bdinh%2Bve%2Bhoc%2Bbong%2Btai%2Bnang%2Bcac%2Bchuong%2Btrinh%2Bdao%2Btao%2Btrinh%2Bdo%2Bdai%2Bhoc_EN.pdf/c1aedc25-178e-4ef9-9eb3-74f216de5baf#page=3",
@@ -439,8 +464,7 @@
       "groups": [
         "cse_147_scholarship_policy"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -462,8 +486,7 @@
         "cse_157_tuition_2025",
         "cse_158_tuition_payment_frequency"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63",
@@ -475,8 +498,7 @@
         "cse_058_international",
         "cse_145_tuition_and_fees"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db",
@@ -487,8 +509,7 @@
       "groups": [
         "cse_147_scholarship_policy"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/documents/48694/4226731/INTERNSHIP%2BGUIDE.pdf/500d109f-db70-4dd8-b958-8fd1a42f1df0",
@@ -497,13 +518,13 @@
       "http_status": 200,
       "sha256": "3caf6a723e37d119b978c52ebd1648d010720579a92fa45bf906948618ebb263",
       "groups": [
-        "cse_088_paid"
+        "cse_088_paid",
+        "cse_170_internship_thesis_guide"
       ],
       "checked_anchors": [
         "Contract-type Internship",
         "Independently-arranged type Internship"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c",
@@ -514,8 +535,40 @@
       "groups": [
         "cse_098_dorm_cost"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
+    },
+    {
+      "url": "https://vgu.edu.vn/en/frequently-asked-questions-faqs-",
+      "state": "manual_render",
+      "destination": "https://vgu.edu.vn/en/frequently-asked-questions-faqs-",
+      "http_status": 200,
+      "sha256": "82d6f1ec9a64822b77ec6b713078cccf29922dd34d10bda711509b13d950c745",
+      "groups": [
+        "cse_037_phases"
+      ],
+      "checked_anchors": []
+    },
+    {
+      "url": "https://vgu.edu.vn/en/living-costs",
+      "state": "manual_render",
+      "destination": "https://vgu.edu.vn/en/living-costs",
+      "http_status": 200,
+      "sha256": "31a875f8b25c51d27938f54e73330e26c1ff46c72910cc561d6ada6d84b70800",
+      "groups": [
+        "cse_162_canteen_budget"
+      ],
+      "checked_anchors": []
+    },
+    {
+      "url": "https://vgu.edu.vn/en/scholarships-for-bachelor-programs",
+      "state": "manual_render",
+      "destination": "https://vgu.edu.vn/en/scholarships-for-bachelor-programs",
+      "http_status": 200,
+      "sha256": "f4270827ffa87e009d8973b13be7ce2fd42a312596be177cf39d34a52c40c9f4",
+      "groups": [
+        "cse_063_directory"
+      ],
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/en/student-clubs",
@@ -526,10 +579,47 @@
       "groups": [
         "cse_113_robotics_club",
         "cse_114_german_club",
-        "cse_115_football_club"
+        "cse_115_football_club",
+        "cse_116_multiple_clubs"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
+    },
+    {
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs",
+      "state": "manual_render",
+      "destination": "https://vgu.edu.vn/en/study-programs/bachelor/cs",
+      "http_status": 200,
+      "sha256": "25e453393d54451e6673553bea527b161d9d12c381a558e4a0bacd32057fdbca",
+      "groups": [
+        "cse_031_track_selection",
+        "cse_073_gpa",
+        "cse_075_award_title",
+        "cse_077_exchange_degree",
+        "cse_095_academic_contact",
+        "cse_099_missed_classes",
+        "cse_149_dormitory_and_campus",
+        "cse_153_faq_summary",
+        "cse_154_faq_english_instruction",
+        "cse_168_contacts_routing_guide",
+        "cse_171_degree_recognition_guide"
+      ],
+      "checked_anchors": []
+    },
+    {
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories",
+      "state": "manual_render",
+      "destination": "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories",
+      "http_status": 200,
+      "sha256": "ed4d172db81b5f7f89711cec69db3e51b7449b98cb84271c4ade83282657dbc5",
+      "groups": [
+        "cse_089_inventory",
+        "cse_090_general_lab",
+        "cse_091_network_lab",
+        "cse_092_security_lab",
+        "cse_093_open_lab",
+        "cse_094_software"
+      ],
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure",
@@ -543,50 +633,7 @@
         "cse_011_architecture",
         "cse_015_security",
         "cse_016_os",
-        "cse_017_realtime"
-      ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
-      "url": "https://vgu.edu.vn/en_GB/scholarships-for-bachelor-programs",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/en_GB/scholarships-for-bachelor-programs",
-      "http_status": 200,
-      "sha256": "8471b0969dcc0cb70075ccd49128f08c947069ae0030debfd36990a70f714f45",
-      "groups": [
-        "cse_063_directory"
-      ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
-      "url": "https://vgu.edu.vn/en_GB/study-programs/bachelor/cs",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/en_GB/study-programs/bachelor/cs",
-      "http_status": 200,
-      "sha256": "18896c8a5c7add649f6a44d972b59746264b8273a4c456cc993ce7deab16f217",
-      "groups": [
-        "cse_031_track_selection",
-        "cse_073_gpa",
-        "cse_075_award_title",
-        "cse_077_exchange_degree",
-        "cse_095_academic_contact",
-        "cse_099_missed_classes",
-        "cse_149_dormitory_and_campus",
-        "cse_153_faq_summary",
-        "cse_154_faq_english_instruction"
-      ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
-      "url": "https://vgu.edu.vn/en_GB/study-programs/bachelor/cs/program-structure",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/en_GB/study-programs/bachelor/cs/program-structure",
-      "http_status": 200,
-      "sha256": "799eb6701e09342e07d8e3953d6179f5f173c070d2c8ab7d24a8b89b67959179",
-      "groups": [
+        "cse_017_realtime",
         "cse_021_elective_list",
         "cse_022_ic_date",
         "cse_023_ic_modules",
@@ -595,82 +642,29 @@
         "cse_026_module_credits",
         "cse_031_track_selection",
         "cse_032_separate_degree",
-        "cse_156_faq_credit_transfer"
+        "cse_086_duration",
+        "cse_087_thesis_duration",
+        "cse_156_faq_credit_transfer",
+        "cse_170_internship_thesis_guide",
+        "cse_171_degree_recognition_guide"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
-      "url": "https://vgu.edu.vn/eu/frequently-asked-questions-faqs-",
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/fy/other-services",
       "state": "manual_render",
-      "destination": "https://vgu.edu.vn/eu/frequently-asked-questions-faqs-",
-      "http_status": 200,
-      "sha256": "82d6f1ec9a64822b77ec6b713078cccf29922dd34d10bda711509b13d950c745",
-      "groups": [
-        "cse_037_phases"
-      ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
-      "url": "https://vgu.edu.vn/eu/student-clubs",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/eu/student-clubs",
-      "http_status": 200,
-      "sha256": "ff1c16b720c688cc1521981153a59bb124d3e00568e024f3843bcfc9bcc6856e",
-      "groups": [
-        "cse_116_multiple_clubs"
-      ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
-      "url": "https://vgu.edu.vn/eu/study-programs/bachelor/cs/laboratories",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/eu/study-programs/bachelor/cs/laboratories",
-      "http_status": 200,
-      "sha256": "ed4d172db81b5f7f89711cec69db3e51b7449b98cb84271c4ade83282657dbc5",
-      "groups": [
-        "cse_089_inventory",
-        "cse_090_general_lab",
-        "cse_091_network_lab",
-        "cse_092_security_lab",
-        "cse_093_open_lab",
-        "cse_094_software"
-      ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
-      "url": "https://vgu.edu.vn/eu/study-programs/bachelor/fy/other-services",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/eu/study-programs/bachelor/fy/other-services",
+      "destination": "https://vgu.edu.vn/en/study-programs/bachelor/fy/other-services",
       "http_status": 200,
       "sha256": "c43f6068e25e1f46d6eed81179207ac56281af93e5f68dd7b1cbe8079afdd901",
       "groups": [
         "cse_097_ielts_registration"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
-      "url": "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure",
+      "url": "https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs",
       "state": "manual_render",
-      "destination": "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure",
-      "http_status": 200,
-      "sha256": "484afe9090a7fe4d10ec00bef75762aac886b6ae786226da336da3aebe72b8bb",
-      "groups": [
-        "cse_086_duration",
-        "cse_087_thesis_duration"
-      ],
-      "checked_anchors": [],
-      "rendered_passage_sha256": "4afb9a70ba0372d4f3c410fd78393417e802b3b16dc61ead1add1d133f23a2ff",
-      "rendered_passage_checked_at": "2026-12-16"
-    },
-    {
-      "url": "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs",
+      "destination": "https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs",
       "http_status": 200,
       "sha256": "d69ebf7a7efdb1e6eafab1fb9c5dd4a4d90e510eab575d0f90eb60d98da42f4b",
       "groups": [
@@ -681,13 +675,12 @@
         "cse_062_partner_fee",
         "cse_145_tuition_and_fees"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
-      "url": "https://vgu.edu.vn/lo/vgu-full-merit-scholarship-for-intake-2026",
+      "url": "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026",
       "state": "manual_render",
-      "destination": "https://vgu.edu.vn/lo/vgu-full-merit-scholarship-for-intake-2026",
+      "destination": "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026",
       "http_status": 200,
       "sha256": "cee46b834fcc1b4aba0d1c51318633d2fe6e38bb5184336e50e9018fbb96253b",
       "groups": [
@@ -698,20 +691,7 @@
         "cse_068_contact",
         "cse_147_scholarship_policy"
       ],
-      "checked_anchors": [],
-      "changed": false
-    },
-    {
-      "url": "https://vgu.edu.vn/pt/living-costs",
-      "state": "manual_render",
-      "destination": "https://vgu.edu.vn/pt/living-costs",
-      "http_status": 200,
-      "sha256": "31a875f8b25c51d27938f54e73330e26c1ff46c72910cc561d6ada6d84b70800",
-      "groups": [
-        "cse_162_canteen_budget"
-      ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/vi/gia-han-hoc-phi",
@@ -725,8 +705,7 @@
         "cse_119_delay_submission",
         "cse_120_delay_timeline"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://vgu.edu.vn/vi/well-being-and-mental-health-care-services",
@@ -737,8 +716,7 @@
       "groups": [
         "cse_134_counselling_booking"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": []
     },
     {
       "url": "https://www.frankfurt-university.de/en/start/international-admission/master-with-international-certificates",
@@ -747,25 +725,28 @@
       "http_status": 200,
       "sha256": "9219744d87c24da3b5f7e8c7093cb3c5ac3881f655162f947e5f063f3367057e",
       "groups": [
-        "cse_078_master_acceptance"
+        "cse_078_master_acceptance",
+        "cse_171_degree_recognition_guide"
       ],
       "checked_anchors": [
         "undergraduate degree abroad",
         "uni-assist"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://www.frankfurt-university.de/en/start/international-office/incomings/exchange/living-in-frankfurt",
       "state": "accessible",
       "destination": "https://www.frankfurt-university.de/en/start/international-office/incomings/exchange/living-in-frankfurt",
       "http_status": 200,
-      "sha256": "a9869d139499dfc063486d3e2cf2663a3ea02185498b0337431b49e590b4add0",
+      "sha256": "f8e1559f5d886bc6a8f8e56090a09df31fe126cdb319155e449cb463637f7008",
       "groups": [
         "cse_074_budget"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Living costs in Frankfurt",
+        "Semester fee approx. €360 per semester",
+        "Student dormitory €390-800 per month"
+      ]
     },
     {
       "url": "https://www.frankfurt-university.de/en/start/international-office/partners-and-networks/io-partner-universities/faculty-2-overseas-partner-universities",
@@ -776,36 +757,41 @@
       "groups": [
         "cse_076_automatic_double",
         "cse_077_exchange_degree",
-        "cse_155_faq_degree_recognition"
+        "cse_155_faq_degree_recognition",
+        "cse_171_degree_recognition_guide"
       ],
       "checked_anchors": [
         "Vietnam Vietnamese German University Particularly suitable for Computer Science"
-      ],
-      "changed": false
+      ]
     },
     {
       "url": "https://www.frankfurt-university.de/fachbereich-2/kontakte-fb-2/pruefungsamt-am-fachbereich-2",
       "state": "accessible",
       "destination": "https://www.frankfurt-university.de/fachbereich-2/kontakte-fb-2/pruefungsamt-am-fachbereich-2",
       "http_status": 200,
-      "sha256": "80d0e4f718bef46aa1eb567bd26e9f7c4448acbfee3ba39e073b960855267065",
+      "sha256": "b027f0d524307ac5b8d48c1a51e7d9473cd6227cc3ab7ba8055d80c2191bab96",
       "groups": [
         "cse_156_faq_credit_transfer"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Anerkennung von Studien- und Prüfungsleistungen",
+        "Anerkennung von an anderen Hochschulen erbrachten Leistungen",
+        "Lehreinheit Informatik"
+      ]
     },
     {
       "url": "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen",
       "state": "accessible",
       "destination": "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen",
       "http_status": 200,
-      "sha256": "59300212ee08d6da20c6180befc8ee31758919c6f5f7189068e4aef1decba4ad",
+      "sha256": "7ad2fadbe3b61d5f68711009bbd496a0a788d00c901818c88702020511f2996b",
       "groups": [
         "cse_144_program_partners_overview"
       ],
-      "checked_anchors": [],
-      "changed": false
+      "checked_anchors": [
+        "Vietnam Vietnamese German University Besonders geeignet für Informatik (Bachelor)",
+        "Übersee Partnerhochschulen des Fachbereichs 2"
+      ]
     }
   ]
 }

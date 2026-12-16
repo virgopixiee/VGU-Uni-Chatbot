@@ -1,4 +1,55 @@
 {
+  "https://dorm.vgu.edu.vn/": [
+    "Dormitory Information Portal",
+    "Dormitory Management Board",
+    "Find room, contract, payment, announcement and dormitory regulation information"
+  ],
+  "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs": [
+    "Programming in C Stephen G. Kochan",
+    "Discrete mathematics and its applications Kenneth H. Rosen",
+    "Data structures and algorithms in Java Michael T. Goodrich, Roberto Tamassia",
+    "Software engineering Ian Sommerville"
+  ],
+  "https://library.vgu.edu.vn/contact/": [
+    "General inquiries – Information advisory service – Information & Citation skills training",
+    "Borrowing – InterLibrary services – Membership",
+    "Tel: (0274) 222 0990. Ext: 70206."
+  ],
+  "https://library.vgu.edu.vn/faq/": [
+    "The Library open on Saturday from 9:00 am to 5:00pm, closed on Sunday",
+    "from Monday to Friday, from 8.30 am to 22.00 pm",
+    "VGU Research Repository or Open access theses",
+    "Information and citation skills training"
+  ],
+  "https://library.vgu.edu.vn/inter-library-services-loan/": [
+    "Borrowing duration: 5-10 days",
+    "ONE BOOK for each borrowing transaction",
+    "Renew when approved by partner libraries"
+  ],
+  "https://library.vgu.edu.vn/itutorials/": [
+    "Text guide: Use E-Services on Discovery (Book renew / Hold / Interlibrary loan)",
+    "Video guide: Use E-Services on Discovery"
+  ],
+  "https://library.vgu.edu.vn/print-copy-scan-services/": [
+    "The library provides users with Printing/Copying/Scanning services",
+    "Fee for printing/copying: VND 500 / A4 page (Black & White)",
+    "Scanning: free of charge"
+  ],
+  "https://library.vgu.edu.vn/privacy/": [
+    "notify the library immediately when your cards are lost or stolen",
+    "temporarily locked by the library until your new cards are issued"
+  ],
+  "https://library.vgu.edu.vn/regulations/": [
+    "Mondays – Fridays: 8:30 am – 10:00 pm Saturdays: 9:00 am – 6:00 pm",
+    "Students and Administrative staff: 3 books/ week",
+    "Technical processing fee: VND 50,000",
+    "Double price of the lost materials"
+  ],
+  "https://library.vgu.edu.vn/vgu-library-room-service/": [
+    "Reserving for a room is free of charge",
+    "Link for Room Registration: https://library.vgu.edu.vn/booking/",
+    "The policy is 2 hours per group per day"
+  ],
   "https://tuyensinh.vgu.edu.vn/": [
     "tốt nghiệp song bằng ngành Khoa học Máy tính"
   ],
@@ -29,7 +80,21 @@
     "undergraduate degree abroad",
     "uni-assist"
   ],
+  "https://www.frankfurt-university.de/en/start/international-office/incomings/exchange/living-in-frankfurt": [
+    "Living costs in Frankfurt",
+    "Semester fee approx. €360 per semester",
+    "Student dormitory €390-800 per month"
+  ],
   "https://www.frankfurt-university.de/en/start/international-office/partners-and-networks/io-partner-universities/faculty-2-overseas-partner-universities": [
     "Vietnam Vietnamese German University Particularly suitable for Computer Science"
+  ],
+  "https://www.frankfurt-university.de/fachbereich-2/kontakte-fb-2/pruefungsamt-am-fachbereich-2": [
+    "Anerkennung von an anderen Hochschulen erbrachten Leistungen",
+    "Anerkennung von Studien- und Prüfungsleistungen",
+    "Lehreinheit Informatik"
+  ],
+  "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen": [
+    "Übersee Partnerhochschulen des Fachbereichs 2",
+    "Vietnam Vietnamese German University Besonders geeignet für Informatik (Bachelor)"
   ]
 }

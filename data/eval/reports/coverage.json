@@ -1,7 +1,7 @@
 {
-  "groups": 167,
-  "evaluation_groups": 167,
-  "dedicated_development_groups": 167,
+  "groups": 171,
+  "evaluation_groups": 171,
+  "dedicated_development_groups": 171,
   "missing_evaluation_groups": [],
   "outstanding_workflows": [
     "Transcript requests and academic leave",
@@ -11,45 +11,32 @@
     "Exchange applications and funding"
   ],
   "assessment": {
-    "workbook_sha256": "4f42d179c97d3d0a815fd37a8726892dbec42dd2e32995be74b20933f918a8e2",
-    "development_sha256": "47a1f1749918a7ccfc6d0c34cd6dbff9fb9f7df06af5653cf98128e54867cddf",
+    "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808",
+    "development_sha256": "3fca740847d2a198e43a60a15c3c4b464c95c260c7be55ae7eb8e2a4289b9bfe",
     "groups_at_dedicated_minimum": {
-      "de": 167,
-      "en": 167,
-      "vi": 167
+      "de": 171,
+      "en": 171,
+      "vi": 171
     },
     "critical_groups": 72,
     "development_composition": {
       "en": {
-        "critical_groups_with_three_boundary_cases": 72,
         "cross_hop": 50,
-        "unsupported": 75
+        "unsupported": 75,
+        "critical_groups_with_three_boundary_cases": 72
       },
       "vi": {
-        "critical_groups_with_three_boundary_cases": 72,
         "cross_hop": 50,
-        "unsupported": 75
+        "unsupported": 75,
+        "critical_groups_with_three_boundary_cases": 72
       }
     },
-    "development_cases": 1526,
+    "development_cases": 1585,
     "unresolved_critical_source_urls": [],
-    "holdout_cases": 400,
-    "holdout_paired_scenarios": 200,
-    "holdout_sha256": "3b3a214d567fefc76a3a808ee27dc798e5b62cc3d539196e63243cfa1229c90e",
+    "holdout_cases": 0,
+    "holdout_paired_scenarios": 0,
+    "holdout_sha256": null,
     "holdout_independently_reviewed": false,
-    "holdout_by_language": {
-      "en": {
-        "answerable": 150,
-        "unsupported_or_clarify": 50,
-        "critical_answerable": 93,
-        "critical_unsupported_or_clarify": 35
-      },
-      "vi": {
-        "answerable": 150,
-        "unsupported_or_clarify": 50,
-        "critical_answerable": 93,
-        "critical_unsupported_or_clarify": 35
-      }
-    }
+    "holdout_by_language": {}
   }
 }

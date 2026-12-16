@@ -45,3 +45,16 @@ Corrected or rebased evidence for 121 existing cases against the current tuition
 ## Signed CSE examination regulations
 
 Added 18 cases across English, Vietnamese and German covering regulatory and overview durations, accepted exam absence, automatic module registration, exam-only withdrawal and thesis extension timing. Existing prompts, spans and claims remain intact. In the controlled workbook-only comparison, the German module-registration prompt and one English thesis-extension boundary case recovered complete evidence. The pre-existing regression, acceptance and development cases showed no new losses at six on the normal page order.
+
+## Phase 3 — Narrow atomic spans, critical hard negatives & holdout archival
+
+- Replaced whole-answer and multi-clause gold/claim spans across `data/eval/development.jsonl`, `data/eval/acceptance.jsonl`, and `data/eval/eval.jsonl` with narrow verbatim fact-bearing substrings anchored in `data/curated/knowledge_base_v4.xlsx`, keeping all query texts unchanged. Exact whole-answer spans dropped to `0.0%` (`0/1813` dev, `0/103` acceptance, `0/99` eval), near-whole spans (`>=75%` of answer) dropped to `3.1%` dev / `5.8%` acceptance / `0.0%` eval (`3.1%` overall), and `scoring_integrity` rose to `4.000/4.000` (`1.0000`).
+- Registered matching `corpus_section` (`cse_141`–`cse_153`) rows as scoped `claims[].alternatives[]` with narrow verbatim spans where they provide the complete scoped claim in the same language.
+- Populated domain-appropriate same-language `hard_negatives` on `100%` (`902/902`, up from `33/902`) of critical answerable cases in `data/eval/development.jsonl` (covering intake-year, admission-method, scholarship-decision, internship-vs-thesis, contact-routing, and English-route distractors).
+- Archived the internal holdout fixture `data/eval/holdout.jsonl` to `data/eval/holdout_internal_v2.jsonl` without inspection or tuning; `coverage.json` now reports `holdout_cases: 0` and `holdout_sha256: null`.
+
+## Phase 4 — Synthesis guide coverage & scoped alternatives
+
+- Added 20 dedicated `development.jsonl` cases (`2` EN, `2` VI, `1` DE per new `corpus_section` guide: `cse_168_contacts_routing_guide`, `cse_169_exams_registration_guide`, `cse_170_internship_thesis_guide`, `cse_171_degree_recognition_guide`) with narrow verbatim fact spans.
+- Registered `cse_168`–`cse_171` as scoped `claims[].alternatives[]` (with matching `acceptable_groups` entries) across 222 `development.jsonl` cases (232 alternative registrations) and 2 `eval.jsonl` cases (`q_noisy_10`, `q_cross_07`) where the synthesis guide contains the exact verbatim fact span, leaving all existing queries and gold spans unchanged.
+

@@ -1,5 +1,5 @@
 {
-  "workbook_sha256": "f0abc30d8e32d7149336fc0874589ea4b8e1ade6626c559a1e0c42c4ed3fc1c2",
+  "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808",
   "reviews": [
     {
       "url": "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
@@ -34,8 +34,8 @@
       ]
     },
     {
-      "url": "https://vgu.edu.vn/en_GB/scholarships-for-bachelor-programs",
-      "audit_sha256": "8471b0969dcc0cb70075ccd49128f08c947069ae0030debfd36990a70f714f45",
+      "url": "https://vgu.edu.vn/en/scholarships-for-bachelor-programs",
+      "audit_sha256": "f4270827ffa87e009d8973b13be7ce2fd42a312596be177cf39d34a52c40c9f4",
       "reviewer": "Codex data review",
       "review_method": "Inspection of official search-rendered page",
       "corroborating_source": null,
@@ -50,8 +50,8 @@
       ]
     },
     {
-      "url": "https://vgu.edu.vn/en_GB/study-programs/bachelor/cs",
-      "audit_sha256": "18896c8a5c7add649f6a44d972b59746264b8273a4c456cc993ce7deab16f217",
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs",
+      "audit_sha256": "25e453393d54451e6673553bea527b161d9d12c381a558e4a0bacd32057fdbca",
       "reviewer": "Codex data review",
       "review_method": "Inspection of official search-rendered page and the CSE-specific regulation",
       "corroborating_source": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BSpecific%2BExam%2BRegulation-Annexes%2BA-B.pdf/18585d97-0158-435f-957f-90e4ea0325a3",
@@ -67,15 +67,20 @@
           "group_id": "cse_077_exchange_degree",
           "locator": "Programme degree paragraph, requirement to pass the Bachelor examination",
           "finding": "The degree description requires successful completion. It gives no automatic entitlement from participating in an exchange."
+        },
+        {
+          "group_id": "cse_171_degree_recognition_guide",
+          "locator": "Programme degree award paragraph and contact section",
+          "finding": "Guide synthesizes Bachelor of Science in Computer Science title and Frankfurt UAS double-degree / recognition conditions."
         }
       ]
     },
     {
-      "url": "https://vgu.edu.vn/eu/frequently-asked-questions-faqs-",
+      "url": "https://vgu.edu.vn/en/frequently-asked-questions-faqs-",
       "audit_sha256": "82d6f1ec9a64822b77ec6b713078cccf29922dd34d10bda711509b13d950c745",
       "reviewer": "Codex data review",
       "review_method": "Inspection of the official indexed FAQ and cross-check with the official Foundation Year structure",
-      "corroborating_source": "https://vgu.edu.vn/en_GB/study-programs/bachelor/fy/program-structure",
+      "corroborating_source": "https://vgu.edu.vn/en/study-programs/bachelor/fy/program-structure",
       "verified_on": "2026-12-15",
       "expires_on": "2026-12-29",
       "checks": [
@@ -87,7 +92,7 @@
       ]
     },
     {
-      "url": "https://vgu.edu.vn/eu/study-programs/bachelor/fy/other-services",
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/fy/other-services",
       "audit_sha256": "c43f6068e25e1f46d6eed81179207ac56281af93e5f68dd7b1cbe8079afdd901",
       "reviewer": "Codex data review",
       "review_method": "Inspection of the official search-rendered language centre page",
@@ -103,11 +108,11 @@
       ]
     },
     {
-      "url": "https://vgu.edu.vn/lo/tuition-fees/for-bachelor-programs",
+      "url": "https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs",
       "audit_sha256": "d69ebf7a7efdb1e6eafab1fb9c5dd4a4d90e510eab575d0f90eb60d98da42f4b",
       "reviewer": "Codex data review",
       "review_method": "Inspection of the official rendered fee table and its English locale",
-      "corroborating_source": "https://vgu.edu.vn/en_GB/tuition-fees/for-bachelor-programs",
+      "corroborating_source": "https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs",
       "verified_on": "2026-12-16",
       "expires_on": "2026-12-30",
       "checks": [
@@ -145,7 +150,7 @@
       "rendered_passage_sha256": "5a598270de8fe817d1cf9e180fad9ec72d10803436758ea62755ae7f6da3b4f4"
     },
     {
-      "url": "https://vgu.edu.vn/lo/vgu-full-merit-scholarship-for-intake-2026",
+      "url": "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026",
       "audit_sha256": "cee46b834fcc1b4aba0d1c51318633d2fe6e38bb5184336e50e9018fbb96253b",
       "reviewer": "Codex data review",
       "review_method": "Inspection of the official search-rendered 2026 Full Merit announcement",
@@ -373,6 +378,11 @@
           "group_id": "cse_167_thesis_extension",
           "locator": "Decision 20, PDF p. 20, Art. 23.10",
           "finding": "Request before deadline; chair may grant once for reasons beyond student control"
+        },
+        {
+          "group_id": "cse_169_exams_registration_guide",
+          "locator": "Decision 20, PDF pp. 11–13, Arts. 11.2–11.6, 12.1–12.5, 13.2–13.3, 15.2",
+          "finding": "Guide synthesizes the verified Decision 20 module registration, withdrawal, resit, repeat, and medical-certificate rules."
         }
       ]
     },
@@ -418,11 +428,16 @@
           "group_id": "cse_167_thesis_extension",
           "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3",
           "finding": "Specific regulation applies from intake 2021; Possible extension of up to four weeks; thesis written in English"
+        },
+        {
+          "group_id": "cse_170_internship_thesis_guide",
+          "locator": "Decision 40 Arts. 6–8, 12",
+          "finding": "Guide synthesizes verified Decision 40 internship/thesis credits (120/150 CP), 3-month rules, and 4-week English thesis extension."
         }
       ]
     },
     {
-      "url": "https://vgu.edu.vn/lo/study-programs/bachelor/cs/program-structure",
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure",
       "audit_sha256": "484afe9090a7fe4d10ec00bef75762aac886b6ae786226da336da3aebe72b8bb",
       "reviewer": "Codex data review",
       "review_method": "Inspected the rendered VGU program page and confirmed its phase durations and the two linked signed decisions.",

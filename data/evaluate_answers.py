@@ -12,6 +12,24 @@ import httpx
 from validate import DATA, SUITES, WORKBOOK, read_cases
 
 
+FOOTER_RE = re.compile(r"(?is)\*\*(?:Sources|Nguồn)\s*:?\*\*(.+)$")
+URL_RE = re.compile(r'https?://[^\s<>")\]]+')
+
+
+def extract_invalid_citations(answer_text, sources):
+    """Return out-of-range [n] indices and ungrounded **Sources:**/**Nguồn:** URLs."""
+    ids = [int(i) for i in re.findall(r"\[(\d+)\]", answer_text or "")]
+    invalid = [i for i in ids if not 1 <= i <= len(sources)]
+    match = FOOTER_RE.search(answer_text or "")
+    if match:
+        allowed = {s.get("url") for s in sources if isinstance(s, dict) and s.get("url")}
+        for raw_url in URL_RE.findall(match.group(1)):
+            cleaned = raw_url.rstrip(".,;:")
+            if cleaned not in allowed:
+                invalid.append(cleaned)
+    return invalid
+
+
 def capture(url, model, suite):
     cases = [case for case in read_cases(suite) if case["language"] in {"en", "vi"}]
     if not cases:
@@ -32,10 +50,12 @@ def capture(url, model, suite):
                     response = client.post("/chat", json={"message": case["question"]})
                     response.raise_for_status()
                     body = response.json()
-                    ids = [int(i) for i in re.findall(r"\[(\d+)\]", body["answer"])]
-                    record.update(answer=body["answer"], sources=body["sources"],
-                                  actual_language=body["language"], invalid_citations=[
-                                      i for i in ids if not 1 <= i <= len(body["sources"])])
+                    record.update(
+                        answer=body["answer"],
+                        sources=body["sources"],
+                        actual_language=body["language"],
+                        invalid_citations=extract_invalid_citations(body["answer"], body["sources"]),
+                    )
                 except (httpx.HTTPError, ValueError, KeyError, TypeError) as error:
                     record["error"] = type(error).__name__
                 record["duration_ms"] = round(1000*(monotonic()-start))

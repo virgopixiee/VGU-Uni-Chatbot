@@ -106,3 +106,112 @@ class ClaimIntegrityTests(unittest.TestCase):
             "Students on exchange from a German partner university also qualify for the Vietnamese rate. ", ""
         )
         self.assertIn(rid, scoped_claim_issues(rows)["claim_answer_mismatch"])
+
+    def test_domain_claim_mutations_across_five_categories(self):
+        cases = [
+            (
+                "foundation_year",
+                "cse_039_completion_credits_en",
+                {
+                    "claim_id": "fy_completion_credits_80pct",
+                    "claim": "Completion requires 80% of internal Foundation Year credits",
+                    "answer_anchor": "at least 80% of the available internal Foundation Year credit points",
+                    "value": 80,
+                    "unit": "%",
+                },
+                "80%",
+                "70%",
+            ),
+            (
+                "english_requirement",
+                "cse_051_ielts_entry_en",
+                {
+                    "claim_id": "entry_ielts_min_5_0",
+                    "claim": "Entrance English requirement allows IELTS Academic 5.0",
+                    "answer_anchor": "IELTS Academic score of at least 5.0",
+                    "value": 5.0,
+                    "unit": "IELTS",
+                },
+                "5.0",
+                "6.0",
+            ),
+            (
+                "english_requirement",
+                "cse_052_etest_score_en",
+                {
+                    "claim_id": "entry_etest_min_75",
+                    "claim": "Entrance English requirement requires 75 out of 100 on ETEST",
+                    "answer_anchor": "at least 75 out of 100 on ETEST",
+                    "value": 75,
+                    "unit": "points",
+                },
+                "75 out of 100",
+                "80 out of 100",
+            ),
+            (
+                "scholarship",
+                "cse_064_full_coverage_en",
+                {
+                    "claim_id": "full_merit_100_tuition",
+                    "claim": "Full Merit 2026 covers 100% of tuition",
+                    "answer_anchor": "covers 100% of tuition",
+                    "value": 100,
+                    "unit": "%",
+                },
+                "100%",
+                "50%",
+            ),
+            (
+                "degree",
+                "cse_075_award_title_en",
+                {
+                    "claim_id": "cse_degree_title_bsc",
+                    "claim": "Award title is Bachelor of Science in Computer Science",
+                    "answer_anchor": "Bachelor of Science in Computer Science",
+                },
+                "Bachelor of Science",
+                "Bachelor of Engineering",
+            ),
+            (
+                "internship",
+                "cse_086_duration_en",
+                None,
+                "14-week practical training phase",
+                "10-week practical training phase",
+            ),
+            (
+                "degree",
+                "cse_152_graduation_requirements_en",
+                None,
+                "180 specialization ECTS",
+                "120 specialization ECTS",
+            ),
+            (
+                "scholarship",
+                "cse_067_renewal_en",
+                None,
+                "better than 1.70",
+                "at least 1.70",
+            ),
+        ]
+        for category, rid, structured_patch, correct, wrong in cases:
+            with self.subTest(category=category, rid=rid):
+                rows = deepcopy(self.corpus)
+                row = rows[rid]
+                self.assertEqual(row["category"], category)
+                if structured_patch is not None:
+                    claims = json.loads(row.get("claim_evidence") or "[]")
+                    if not any(isinstance(c, dict) and c.get("claim_id") for c in claims):
+                        base = dict(claims[0]) if claims else {
+                            "url": row["source"],
+                            "locator": row.get("source_locator", "Section 1"),
+                        }
+                        base.update(structured_patch)
+                        row["claim_evidence"] = json.dumps([base])
+                baseline = scoped_claim_issues(rows)
+                self.assertNotIn(rid, baseline.get("claim_answer_mismatch", []))
+                self.assertNotIn(rid, baseline.get("claim_numeric_mismatch", []))
+                self.assertIn(correct, row["answer"])
+                row["answer"] = row["answer"].replace(correct, wrong)
+                mutated = scoped_claim_issues(rows)
+                self.assertIn(rid, mutated["claim_answer_mismatch"])

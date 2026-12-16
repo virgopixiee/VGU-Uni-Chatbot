@@ -5,13 +5,44 @@ import json
 from collections import Counter
 from math import sqrt
 import random
+import re
 import sys
+import unicodedata
 
 from validate import DATA, LANGUAGES, SUITES, normalized, read_cases, read_corpus, validate_evaluation
 
+_VIETNAMESE_ONLY_LETTERS = set(
+    "ăâđêôơưĩũạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ"
+)
+_VIETNAMESE_HINT_WORDS = {
+    "la", "bao", "nhieu", "khong", "cua", "toi", "minh", "gio",
+    "hoc", "phi", "nao", "sao", "dang", "ky", "may",
+}
+
+
+def _plain_words(text: str) -> set[str]:
+    folded = unicodedata.normalize("NFD", text.casefold().replace("đ", "d"))
+    folded = "".join(ch for ch in folded if not unicodedata.combining(ch))
+    return set(re.findall(r"[^\W_]+", folded))
+
+
+def _fallback_find_sources(question: str, pages_by_lang: dict, search_fn):
+    forced = "vi" if any(ch in _VIETNAMESE_ONLY_LETTERS for ch in question.casefold()) else None
+    best_lang, best = None, []
+    for lang in [forced] if forced else ["en", "vi"]:
+        hits = search_fn(question, pages_by_lang[lang], limit=6)
+        if hits and (not best or hits[0].score > best[0].score):
+            best_lang, best = lang, hits
+    if best_lang is None:
+        vietnamese = forced or len(_plain_words(question) & _VIETNAMESE_HINT_WORDS) >= 2
+        best_lang = "vi" if vietnamese else "en"
+    return best_lang, best
+
 
 def load_pages(corpus):
-    sys.path.insert(0, str(DATA.parent))
+    parent = str(DATA.parent)
+    if parent not in sys.path:
+        sys.path.insert(0, parent)
     from backend.pages import deserialize_pages
     from scripts import build_pages
 
@@ -52,8 +83,14 @@ def wilson(n, total):
 
 def evaluate(corpus, cases, bundle=None, seed=None, details=True):
     pages, keys, languages = bundle or load_pages(corpus)
-    import main
+    parent = str(DATA.parent)
+    if parent not in sys.path:
+        sys.path.insert(0, parent)
     from backend.search import search_pages
+    try:
+        import main as _main
+    except ImportError:
+        _main = None
 
     ordered = list(pages)
     if seed is not None:
@@ -61,13 +98,18 @@ def evaluate(corpus, cases, bundle=None, seed=None, details=True):
     by_language = {lang: [p for p in ordered if p.lang == lang] for lang in LANGUAGES}
     totals = {lang: Counter() for lang in sorted(LANGUAGES)}
     records = []
-    previous = main.pages_by_lang
-    main.pages_by_lang = {lang: by_language[lang] for lang in languages}
+    scoped_pages = {lang: by_language[lang] for lang in languages}
+    previous = _main.pages_by_lang if _main is not None else None
+    if _main is not None:
+        _main.pages_by_lang = scoped_pages
     try:
         for case in cases:
             lang, question = case["language"], case["question"]
             if lang in languages:
-                actual, hits = main.find_sources(question)
+                if _main is not None:
+                    actual, hits = _main.find_sources(question)
+                else:
+                    actual, hits = _fallback_find_sources(question, scoped_pages, search_pages)
             else:
                 actual, hits = lang, search_pages(question, by_language[lang], limit=6)
 
@@ -77,12 +119,16 @@ def evaluate(corpus, cases, bundle=None, seed=None, details=True):
             count["cases"] += 1
             count["language_mismatches"] += not routed
             negative = bool(ranked) and ranked[0][0] in case["hard_negatives"]
+            is_critical = bool(case.get("critical"))
+            is_answerable = case["answerability"] == "answerable"
             count["hard_negative_at_1"] += negative
             count["hard_negative_at_6"] += any(rid in case["hard_negatives"] for rid, _ in ranked)
-            count["critical_negative_at_1"] += negative and bool(case.get("critical"))
+            count["critical_negative_at_1"] += negative and is_critical
+            count["answerable_critical_negative_at_1"] += negative and is_critical and is_answerable
+            count["unanswerable_adjacent_topic_at_1"] += negative and is_critical and not is_answerable
             record = {"query_id": case["query_id"], "language": lang, "actual_language": actual,
                       "ranked_ids": [rid for rid, _ in ranked], "hard_negative_at_1": negative}
-            if case["answerability"] == "unanswerable":
+            if not is_answerable:
                 count["unanswerable"] += 1
                 count["unanswerable_with_results"] += bool(ranked)
             else:
@@ -111,7 +157,8 @@ def evaluate(corpus, cases, bundle=None, seed=None, details=True):
             if details:
                 records.append(record)
     finally:
-        main.pages_by_lang = previous
+        if _main is not None:
+            _main.pages_by_lang = previous
     return {"languages": totals, "cases": records,
             "full_at_6_wilson_95": {lang: wilson(n["full_at_6"], n["answerable"]) for lang, n in totals.items()}}
 

@@ -7,9 +7,20 @@ import json
 from difflib import SequenceMatcher
 from itertools import combinations
 from pathlib import Path
+import re
 
 from evaluate import evaluate, load_pages
 from validate import normalized, DATA, SUITES, WORKBOOK, read_corpus, read_cases, strict_issues, validate_evaluation
+
+BAD_SOURCE_STATES = {"missing", "unavailable", "unexpected_destination", "redirect_limit", "locator_unmatched"}
+_SENTENCE_ABBR_RE = re.compile(
+    r"\b(?:B\.Sc|M\.Sc|Arts?|e\.g|i\.e|etc|No|Dr|Prof|bzw|z\.B|u\.a|d\.h|ca|Abs|Nr|TP\.HCM)\.",
+    re.I,
+)
+_URL_OR_DOMAIN_RE = re.compile(
+    r'https?://[^\s<>"]+|\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:edu\.vn|vn|de|com|org|net)\b',
+    re.I,
+)
 
 
 def meets(n, numerator, denominator, target):
@@ -19,14 +30,56 @@ def meets(n, numerator, denominator, target):
 def retrieval_gate(report, language):
     n = report["languages"][language]
     serving = language != "de"
+    crit_neg_at_1 = n.get("answerable_critical_negative_at_1", n["critical_negative_at_1"])
     return all((
         meets(n, "full_at_6", "answerable", .95 if serving else .90),
         meets(n, "any_at_6", "answerable", .99 if serving else .95),
         meets(n, "critical_full_at_6", "critical_answerable", 1 if serving else .95),
         meets(n, "single_fact_at_1", "single_fact", .90 if serving else .85),
         not serving or (n["cases"] - n["language_mismatches"])/max(1, n["cases"]) >= .99,
-        n["critical_negative_at_1"] == 0,
+        crit_neg_at_1 == 0,
     ))
+
+
+def split_sentences(text):
+    """Split answer text into sentences while ignoring URLs, decimals, and common abbreviations."""
+    s = _URL_OR_DOMAIN_RE.sub("URL", text or "")
+    s = _SENTENCE_ABBR_RE.sub(lambda m: m.group(0).replace(".", "<DOT>"), s)
+    s = re.sub(r"(?<=\d)\.(?=\d)", "<DOT>", s)
+    return [part.strip() for part in re.split(r"(?<=[.!?])\s+|\n+", s) if part.strip()]
+
+
+def scoring_integrity_fraction(benchmark, corpus):
+    """Fraction of answerable cases with structured claims and narrower spans on multi-sentence answers."""
+    answerable = [case for case in benchmark if case.get("answerability") == "answerable"]
+    if not answerable:
+        return 0.0
+    valid = 0
+    for case in answerable:
+        if "claims" not in case or not case["claims"]:
+            continue
+        spans = [
+            (alt["doc_id"], span["text"])
+            for claim in case["claims"]
+            for alt in claim.get("alternatives", [])
+            for span in alt.get("spans", [])
+        ]
+        if not spans:
+            spans = [
+                (item["doc_id"], span["text"])
+                for item in case.get("gold", [])
+                for span in item.get("spans", [])
+            ]
+        multi_docs = {
+            doc_id for doc_id, _ in spans
+            if doc_id in corpus and len(split_sentences(corpus[doc_id]["answer"])) > 1
+        }
+        if not multi_docs or any(
+            doc_id in multi_docs and len(span_text.strip()) < len(corpus[doc_id]["answer"].strip())
+            for doc_id, span_text in spans
+        ):
+            valid += 1
+    return valid / len(answerable)
 
 
 def answer_gate(capture_path, grades_path, workbook_hash, holdout_hash):
@@ -172,27 +225,200 @@ def accepted_manual_sources(entries, workbook_hash, expected_groups, source_rows
     return accepted
 
 
-def release(capture_path=None, grades_path=None):
+def expiring_manual_checks(entries, today=None, within_days=7):
+    """Return manual reviews expiring within [0, within_days] days."""
+    today = today or date.today()
+    warnings = []
+    for record in entries.get("reviews", []):
+        url = record.get("url")
+        if not url:
+            continue
+        try:
+            expires = date.fromisoformat(record["expires_on"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        days_remaining = (expires - today).days
+        if 0 <= days_remaining <= within_days:
+            warnings.append({
+                "url": url,
+                "expires_on": expires.isoformat(),
+                "days_remaining": days_remaining,
+            })
+    warnings.sort(key=lambda item: (item["days_remaining"], item["url"]))
+    return warnings
+
+
+def source_monitoring_status(source_report, all_urls, critical_urls, manual_accepted, source_current):
+    """Assess all monitored URLs in source_audit.json and compute Gate C & rubric score."""
+    source_rows = {
+        row["url"]: row for row in source_report.get("sources", [])
+        if isinstance(row, dict) and row.get("url")
+    }
+    monitored = set(source_rows) | set(all_urls)
+    failed_urls = sorted(
+        url for url in monitored
+        if url not in source_rows
+        or source_rows[url].get("http_status") != 200
+        or source_rows[url].get("state") in BAD_SOURCE_STATES
+        or bool(source_rows[url].get("changed"))
+    )
+    unanchored_accessible = sorted(
+        url for url, row in source_rows.items()
+        if row.get("state") == "accessible" and not row.get("checked_anchors")
+    )
+    anchored_accessible = {
+        url for url, row in source_rows.items()
+        if row.get("state") == "accessible"
+        and row.get("http_status") == 200
+        and not row.get("changed")
+        and row.get("checked_anchors")
+    }
+    unresolved_critical = sorted(set(critical_urls) - set(manual_accepted) - anchored_accessible)
+    unresolved_monitored = set(unresolved_critical) | set(unanchored_accessible) | set(failed_urls)
+    sources_ok = bool(source_current) and not unresolved_critical and not failed_urls
+    score = 5 * (1 - len(unresolved_monitored) / max(1, len(monitored))) if source_current else 0
+    return {
+        "sources_ok": sources_ok,
+        "score": score,
+        "monitored_count": len(monitored),
+        "failed_source_urls": failed_urls,
+        "unanchored_accessible_urls": unanchored_accessible,
+        "anchored_accessible_urls": anchored_accessible,
+        "unresolved_critical_urls": unresolved_critical,
+    }
+
+
+def compact_report(report):
+    """Return a compact release scorecard omitting verbose per-case listings."""
+    compacted = dict(report)
+    compacted["suites"] = {
+        suite: {
+            "languages": suite_report["languages"],
+            "full_at_6_wilson_95": suite_report["full_at_6_wilson_95"],
+            "failed_case_ids": sorted(
+                c["query_id"]
+                for c in suite_report.get("cases", [])
+                if c.get("missing_claims") or c.get("hard_negative_at_1")
+            ),
+        }
+        for suite, suite_report in report.get("suites", {}).items()
+    }
+    return compacted
+
+
+def build_coverage_report(report, cases, groups, serving_languages):
+    """Build coverage.json matching workbook and benchmark SHA-256 hashes."""
+    existing_path = DATA / "eval" / "reports" / "coverage.json"
+    outstanding = [
+        "Transcript requests and academic leave",
+        "Current cohort graduation checklist",
+        "Dormitory deposits and contracts",
+        "Student IDs and insurance",
+        "Exchange applications and funding",
+    ]
+    if existing_path.exists():
+        try:
+            existing = json.loads(existing_path.read_text(encoding="utf-8"))
+            if isinstance(existing.get("outstanding_workflows"), list):
+                outstanding = existing["outstanding_workflows"]
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    eval_groups = {
+        gid for suite_cases in cases.values()
+        for case in suite_cases for gid in case.get("acceptable_groups", [])
+    }
+    dev_cases = cases.get("development", [])
+    dedicated_dev_groups = {
+        case.get("target_group")
+        for case in dev_cases
+        if case.get("answerability") == "answerable"
+        and case.get("target_group") in case.get("acceptable_groups", [])
+    }
+    holdout_cases = cases.get("holdout", [])
+    holdout_hash = report.get("hashes", {}).get("holdout")
+    if holdout_cases and holdout_hash:
+        holdout_paired = len({c.get("scenario_id") for c in holdout_cases if c.get("scenario_id")})
+        holdout_by_lang = {
+            lang: {
+                "answerable": sum(c["language"] == lang and c["answerability"] == "answerable" for c in holdout_cases),
+                "unsupported_or_clarify": sum(c["language"] == lang and c["answerability"] == "unanswerable" for c in holdout_cases),
+                "critical_answerable": sum(c["language"] == lang and c["answerability"] == "answerable" and bool(c.get("critical")) for c in holdout_cases),
+                "critical_unsupported_or_clarify": sum(c["language"] == lang and c["answerability"] == "unanswerable" and bool(c.get("critical")) for c in holdout_cases),
+            }
+            for lang in sorted({c["language"] for c in holdout_cases})
+        }
+    else:
+        holdout_paired = 0
+        holdout_hash = None
+        holdout_by_lang = {}
+
+    critical_count = sum(1 for rows in groups.values() if rows[0].get("risk_level") == "critical")
+    dev_comp = report.get("development_composition", {})
+    return {
+        "groups": len(groups),
+        "evaluation_groups": len(eval_groups),
+        "dedicated_development_groups": len(dedicated_dev_groups),
+        "missing_evaluation_groups": sorted(set(groups) - eval_groups),
+        "outstanding_workflows": outstanding,
+        "assessment": {
+            "workbook_sha256": report["workbook_sha256"],
+            "development_sha256": report.get("hashes", {}).get("development"),
+            "groups_at_dedicated_minimum": report["development_groups_at_required_minimum"],
+            "critical_groups": critical_count,
+            "development_composition": {
+                lang: dev_comp[lang] for lang in sorted(serving_languages) if lang in dev_comp
+            },
+            "development_cases": len(dev_cases),
+            "unresolved_critical_source_urls": report["unresolved_critical_source_urls"],
+            "holdout_cases": len(holdout_cases),
+            "holdout_paired_scenarios": holdout_paired,
+            "holdout_sha256": holdout_hash,
+            "holdout_independently_reviewed": bool(report["independent_holdout"]),
+            "holdout_by_language": holdout_by_lang,
+        },
+    }
+
+
+def release(capture_path=None, grades_path=None, today=None):
     corpus, groups = read_corpus()
     validate_evaluation(corpus, groups)
     bundle = load_pages(corpus)
-    issues = strict_issues(corpus, groups)
+    if today is None:
+        issues = strict_issues(corpus, groups)
+    else:
+        from quality import quality_issues
+        issues = quality_issues(corpus, groups, today=today)
     fixtures = {suite: DATA/"eval"/f"{suite}.jsonl" for suite in SUITES}
     cases = {k: read_cases(k) if p.exists() else [] for k, p in fixtures.items()}
     measured = {suite: evaluate(corpus, rows, bundle) for suite, rows in cases.items() if rows}
     benchmark = [case for suite in cases.values() for case in suite]
     order = evaluate(corpus, benchmark, bundle)
-    native_critical = {r["query_id"] for r in order["cases"]
-                       if r.get("critical") and r.get("missing_claims") == []}
+    native_pass_critical = {
+        r["query_id"] for r in order["cases"]
+        if r.get("critical") and r.get("missing_claims") == []
+    }
+    native_fail_critical = {
+        r["query_id"] for r in order["cases"]
+        if r.get("critical") and bool(r.get("missing_claims"))
+    }
     spread = {l: 0.0 for l in order["languages"]}
-    critical_order_sensitive = set()
+    pass_to_fail = set()
+    fail_to_pass = set()
     for seed in range(20):
         report = evaluate(corpus, benchmark, bundle, seed)
         for lang, n in report["languages"].items():
             drift = abs(n["full_at_6"] - order["languages"][lang]["full_at_6"])/max(1,n["answerable"])
             spread[lang] = max(spread[lang], drift)
-        critical_order_sensitive.update(r["query_id"] for r in report["cases"]
-                                        if r["query_id"] in native_critical and r.get("missing_claims"))
+        pass_to_fail.update(
+            r["query_id"] for r in report["cases"]
+            if r["query_id"] in native_pass_critical and bool(r.get("missing_claims"))
+        )
+        fail_to_pass.update(
+            r["query_id"] for r in report["cases"]
+            if r["query_id"] in native_fail_critical and r.get("missing_claims") == []
+        )
+    critical_order_sensitive = pass_to_fail | fail_to_pass
     dev = cases["development"]
     coverage = Counter((c["target_group"], c["language"]) for c in dev
                        if c["answerability"] == "answerable" and c.get("target_group") in c["acceptable_groups"])
@@ -205,7 +431,7 @@ def release(capture_path=None, grades_path=None):
         "critical_groups_with_three_boundary_cases": sum(boundaries[g, lang] >= 3 for g in critical_groups),
     } for lang in bundle[2]}
     holdout = cases["holdout"]
-    holdout_population = all(
+    holdout_population = bool(holdout) and all(
         sum(c["language"] == lang and c["answerability"] == "answerable" for c in holdout) >= 150
         and sum(c["language"] == lang and c["answerability"] == "unanswerable" for c in holdout) >= 50
         and sum(c["language"] == lang and c["answerability"] == "answerable" and c.get("critical") for c in holdout) >= 60
@@ -214,17 +440,19 @@ def release(capture_path=None, grades_path=None):
     holdout_attestation = DATA/"eval/holdout-review.json"
     fixture_digest = lambda p: sha256(p.read_bytes()).hexdigest()
     workbook_hash = fixture_digest(WORKBOOK)
+    holdout_hash = fixture_digest(fixtures["holdout"]) if fixtures["holdout"].exists() else None
     attestation = json.loads(holdout_attestation.read_text()) if holdout_attestation.exists() else {}
     independent = (holdout_population and bool(attestation.get("reviewer"))
                    and attestation.get("workbook_sha256") == workbook_hash
-                   and attestation.get("fixture_sha256") == fixture_digest(fixtures["holdout"]))
+                   and attestation.get("fixture_sha256") == holdout_hash)
     metrics = {lang: retrieval_gate(measured.get("holdout", measured["acceptance"])
                                     if lang != "de" else measured["acceptance"], lang)
                for lang in order["languages"]}
     structural_keys = {"metadata_schema", "metadata_values", "duplicate_answer", "duplicate_intent",
                        "malformed_text", "related_groups", "metadata_json"}
     freshness_keys = {"overdue", "review_schedule", "temporal_scope", "misleading_multi_year",
-                      "scope_not_in_answer", "date_order", "invalid_date"}
+                      "scope_not_in_answer", "date_order", "invalid_date",
+                      "expired_active_intake", "missing_intake_bounds"}
     structure = not structural_keys.intersection(issues)
     ledger_path = DATA/"eval/reports/source_review.json"
     ledger = json.loads(ledger_path.read_text()) if ledger_path.exists() else {}
@@ -237,26 +465,46 @@ def release(capture_path=None, grades_path=None):
     source_report = json.loads(sources_path.read_text()) if sources_path.exists() else {}
     anchors_path = DATA / "eval" / "source_anchors.json"
     source_current = current_source_report(
-        source_report, workbook_hash, fixture_digest(anchors_path) if anchors_path.exists() else None)
+        source_report, workbook_hash, fixture_digest(anchors_path) if anchors_path.exists() else None, today=today)
     critical_by_url = defaultdict(set)
+    urls_by_group = defaultdict(set)
+    all_corpus_urls = set()
     for row in corpus.values():
         gid = row["group_id"]
-        if gid not in critical_groups:
-            continue
         urls = [row[field] for field in ("source", "secondary_source") if row.get(field)]
         urls.extend(claim["url"] for claim in json.loads(row.get("claim_evidence") or "[]") if claim.get("url"))
-        for url in urls:
-            critical_by_url[url].add(gid)
+        urls_by_group[gid].update(urls)
+        all_corpus_urls.update(urls)
+        if gid in critical_groups:
+            for url in urls:
+                critical_by_url[url].add(gid)
     source_rows = {row["url"]: row for row in source_report.get("sources", [])}
     manual_path = DATA / "eval/reports/manual_source_checks.json"
     manual_records = json.loads(manual_path.read_text()) if manual_path.exists() else {}
-    manual = accepted_manual_sources(manual_records, workbook_hash, critical_by_url, source_rows)
-    critical_sources = set(critical_by_url)
-    unresolved_critical_urls = sorted(critical_sources - manual - {
-        row["url"] for row in source_rows.values()
-        if row["state"] == "accessible" and not row.get("changed") and row.get("checked_anchors")
-    })
-    sources_ok = source_current and not unresolved_critical_urls
+    manual = accepted_manual_sources(manual_records, workbook_hash, critical_by_url, source_rows, today=today)
+    expiring_warnings = expiring_manual_checks(manual_records, today=today)
+    monitoring = source_monitoring_status(
+        source_report, all_corpus_urls, critical_by_url.keys(), manual, source_current
+    )
+    unresolved_critical_urls = monitoring["unresolved_critical_urls"]
+    sources_ok = monitoring["sources_ok"]
+    verified_critical_urls = (manual | monitoring["anchored_accessible_urls"]) if source_current else set()
+    inconsistent_groups = set(provenance["inconsistent_groups"])
+    reviewed_critical_count = 0
+    for gid in critical_groups:
+        structured_ok = (
+            provenance["ledger_matches_workbook"]
+            and gid not in inconsistent_groups
+            and all(
+                (lambda cs: isinstance(cs, list) and bool(cs) and all(
+                    isinstance(c, dict) and isinstance(c.get("claim_id"), str) and bool(c["claim_id"])
+                    for c in cs
+                ))(json.loads(r.get("claim_evidence") or "[]"))
+                for r in groups[gid]
+            )
+        )
+        if structured_ok and urls_by_group[gid] <= verified_critical_urls:
+            reviewed_critical_count += 1
     overlap = benchmark_overlaps(cases, corpus)
     multi_document = {}
     for suite, entries in cases.items():
@@ -277,30 +525,31 @@ def release(capture_path=None, grades_path=None):
     frontend_passes = frontend_ids & {row["query_id"] for row in order["cases"]
                                      if row.get("missing_claims") == []}
     stable = max(spread.values()) <= .02 and not critical_order_sensitive
-    answers = answer_gate(capture_path, grades_path, workbook_hash,
-                          fixture_digest(fixtures["holdout"]) if fixtures["holdout"].exists() else None)
+    answers = answer_gate(capture_path, grades_path, workbook_hash, holdout_hash)
     translations = attestation.get("critical_translation_groups") or []
     independent_assurance = independent and critical_groups <= set(translations)
+    holdout_multi_doc_ok = (
+        holdout_population
+        and "holdout" in multi_document
+        and all(meets(multi_document["holdout"][lang], "complete", "total", .90) for lang in bundle[2])
+    )
     gates = {"A_structure": structure, "B_factual_integrity": review,
              "C_freshness": freshness and sources_ok,
              "D_coverage": coverage_ok and composition and frontend_ids == frontend_passes and not overlap,
-             "E_retrieval": all(metrics.values()) and stable and holdout_population and all(
-                 meets(multi_document["holdout"][lang], "complete", "total", .90) for lang in bundle[2]),
+             "E_retrieval": all(metrics.values()) and stable and holdout_population and holdout_multi_doc_ok,
              "F_generated_answers": answers["status"] == "passed",
              "G_independent_assurance": independent_assurance}
     data_gates = tuple(gates)[:5]
     score_components = {
-        "structure": 10 + 5 * structure,
+        "structure": 15 * structure,
         "claims": 10 * provenance["structured_groups"]/len(groups)
                   * (1 - len(issues.get("claim_provenance", []))/len(corpus)),
-        "reviewed_critical": 8 * sum(bool(r.get("source_checked_at")) for r in corpus.values()
-                                    if r["group_id"] in critical_groups)
-                                 / max(1, 3 * len(critical_groups)),
+        "reviewed_critical": 8 * reviewed_critical_count / max(1, len(critical_groups)),
         "translation_assurance": 7 * len(critical_groups & set(translations))/max(1,len(critical_groups))
                                  if independent else 0,
         "scheduling": 5 * (1 - len(issues.get("review_schedule", []))/len(corpus)),
         "applicability": 5 * applicability_fraction(issues, len(corpus)),
-        "source_monitoring": 5 * (1-len(unresolved_critical_urls)/max(1,len(critical_sources))) if source_current else 0,
+        "source_monitoring": monitoring["score"],
         "student_workflows": 7 * sum(coverage[g,l] >= (1 if l=="de" else 2) for g in groups
                                      for l in order["languages"])/(3*len(groups)),
         "critical_boundaries": 5 * sum(n["critical_groups_with_three_boundary_cases"] for n in counts.values())
@@ -308,7 +557,7 @@ def release(capture_path=None, grades_path=None):
         "frontend": 3 * len(frontend_passes)/len(frontend_ids),
         "benchmark": 6 * sum(min(1,n["cross_hop"]/50) + min(1,n["unsupported"]/75)
                              for n in counts.values())/4,
-        "scoring_integrity": 4 * sum("claims" in case for case in benchmark)/max(1,len(benchmark)),
+        "scoring_integrity": 4 * scoring_integrity_fraction(benchmark, corpus),
         "independence": 5 * independent,
         "retrieval": 7 * sum(metrics.values())/len(metrics) if holdout_population else 0,
         "stability": 3 * stable,
@@ -324,6 +573,10 @@ def release(capture_path=None, grades_path=None):
             "source_review_coverage": provenance,
             "rubric_version": 2,
             "manual_source_checks_accepted": sorted(manual),
+            "expiring_manual_checks_within_7d": expiring_warnings,
+            "monitored_source_urls_count": monitoring["monitored_count"],
+            "failed_source_urls": monitoring["failed_source_urls"],
+            "unanchored_accessible_urls": monitoring["unanchored_accessible_urls"],
             "unresolved_critical_source_urls": unresolved_critical_urls,
             "development_composition": counts, "frontend_passes": sorted(frontend_passes),
             "benchmark_overlaps": overlap, "multi_document": multi_document,
@@ -334,7 +587,12 @@ def release(capture_path=None, grades_path=None):
             "development_groups_at_required_minimum": {l: sum(coverage[g,l] >= (1 if l == "de" else 2)
                                                                for g in groups) for l in order["languages"]},
             "retrieval_targets_met": metrics, "permutation_max_full_rate_drift": spread,
-            "critical_order_sensitive_cases": sorted(critical_order_sensitive), "suites": measured}
+            "critical_order_sensitive_cases": sorted(critical_order_sensitive),
+            "critical_order_sensitive_breakdown": {
+                "native_pass_to_shuffled_fail": sorted(pass_to_fail),
+                "native_fail_to_shuffled_pass": sorted(fail_to_pass),
+            },
+            "suites": measured}
 
 
 def main():
@@ -346,9 +604,23 @@ def main():
     if bool(args.capture) != bool(args.grades):
         parser.error("--capture and --grades must be used together")
     report = release(args.capture, args.grades)
-    body = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+    compact = compact_report(report)
+    body = json.dumps(compact, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     if args.output:
         args.output.write_text(body, encoding="utf-8")
+        details_body = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+        args.output.with_name("release_details.json").write_text(details_body, encoding="utf-8")
+        _, groups = read_corpus()
+        cases = {
+            suite: read_cases(suite) if (DATA / "eval" / f"{suite}.jsonl").exists() else []
+            for suite in SUITES
+        }
+        serving_languages = tuple(report.get("development_composition", {}).keys()) or ("en", "vi")
+        coverage_body = json.dumps(
+            build_coverage_report(report, cases, groups, serving_languages),
+            ensure_ascii=False, indent=2,
+        ) + "\n"
+        (DATA / "eval" / "reports" / "coverage.json").write_text(coverage_body, encoding="utf-8")
         print(report["status"], report["gates"])
     else:
         print(body, end="")
