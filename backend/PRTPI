@@ -7,7 +7,7 @@ from collections import deque
 from typing import Callable, Optional, Tuple
 
 
-class HardenedPromptGuard:
+class PromptGuard:
     INJECTION_PATTERNS = [
         r"ignore\s+(all\s+)?(previous|prior|above)\s+instructions",
         r"disregard\s+(all\s+)?(previous|prior|above)",
