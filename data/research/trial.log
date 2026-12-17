@@ -1,0 +1,15 @@
+Spreadsheet knowledge_base_v4.xlsx: 543 pages (de, en, vi)
+Spreadsheet knowledge_base.xlsx: 342 pages (en, vi)
+digest eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808 342
+Spreadsheet knowledge_base.xlsx: 362 pages (en, vi)
+digest 8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607 362
+main misroutes [43]
+v4 misroutes [43]
+trial misroutes [43]
+candidate misses [58, 65, 66, 73, 75]
+eval en before/after 16 16 lost []
+eval vi before/after 30 30 lost []
+acceptance en before/after 20 20 lost []
+acceptance vi before/after 20 20 lost []
+development en before/after 618 617 lost ['workflow_167_en']
+development vi before/after 555 555 lost []

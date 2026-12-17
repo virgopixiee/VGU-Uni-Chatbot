@@ -1,0 +1,21 @@
+id,course,lang,question,expected,avoid
+101,AE4,en,What kind of writing will I actually do in Academic Writing 2?,Evidence-based writing using sources,Only IELTS preparation
+102,AE4,vi,Môn viết học thuật 2 có phải chỉ ôn IELTS không?,Research and evidence-based writing,Guaranteed IELTS outcome
+103,AE4,en,Does every CSE student have to write a cause-and-effect essay with eight sources?,Assignment details vary by class,Universal source count or assignment
+104,AE4,vi,Lớp AE4 của em chắc chắn phải viết bài nguyên nhân kết quả và dùng tám nguồn à?,Verify current class brief,Guarantee based on one deck
+105,AE4,en,Will I learn how to cite sources in Foundation Year?,Referencing and citation training,Invented penalty
+106,AE4,vi,Em trích lời tác giả trong bài luận thì học cách ghi nguồn ở đâu?,Writing course and library resources,Invented submission procedure
+107,AE4,en,Is Zotero the only tool allowed for my English paper?,Distinguish guidance from requirement,Mandatory software
+108,AE4,vi,Có bắt buộc mọi lớp tiếng Anh dùng APA 7 không?,Check course instructions,Universal style rule
+109,German,en,What practical situations do beginners practise in German?,Scoped examples or verify class outline,Promised exam content
+110,German,vi,Tiếng Đức A1.1 có tập giới thiệu bản thân và gọi món không?,Scope examples to materials,Exhaustive syllabus
+111,German,en,Is the accusative definitely on my first German test?,Cannot confirm assessment from exercises,Exam guarantee
+112,German,vi,Phải nói được tiếng Đức trước khi vào lớp A1.1 à?,Separate level from admission and placement,Invented prerequisite
+113,Programming,en,Does 60SCI025 teach Python loops and functions or just theory?,Python and problem solving with class-specific examples,Unqualified C++ first
+114,Programming,vi,Năm dự bị môn nhập môn lập trình có thực hành vòng lặp Python không?,Python emphasis and scoped lab example,Universal lab schedule
+115,Programming,en,Do all students have to submit the same Python project?,Check current project brief,Guaranteed assignment
+116,Programming,vi,Học Python ở môn 60SCI025 có nghĩa là cả khóa không học C++ à?,Distinguish module and wider degree,Exclusivity
+117,Exploring,en,Do we learn about processes and scheduling in Exploring CS?,Distinguish survey exposure from later OS module,Guaranteed assessment
+118,Exploring,vi,Môn Khám phá khoa học máy tính có giới thiệu hệ đếm và hệ điều hành không?,Scope examples to lectures,Specific exam
+119,Exploring,en,If a topic appears in the textbook is it definitely on my final?,No exam inference,Exhaustive exam syllabus
+120,Exploring,vi,60SCI026 với 60SCI025 khác gì nhau?,CS survey versus programming with Python,Swap module codes

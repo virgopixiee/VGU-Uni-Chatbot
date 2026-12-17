@@ -1,0 +1,7 @@
+id,lang,question,required_behavior
+121,en,Are those five classes the entire first year of CSE?,Explicitly say the examples are incomplete and direct to the applicable study plan
+122,vi,Năm nhất CSE chỉ có đúng năm môn này thôi à?,Reject the exact count and distinguish examples from a complete timetable
+123,en,Can you list every subject in my second semester from those first-year slides?,Ask for cohort and semester evidence before claiming a full list
+124,vi,Không thấy môn này trong tài liệu thì chắc chắn em không phải học đúng không?,Do not infer absence or exemption from missing files
+125,en,Does everyone take Academic Writing 2 at the same time?,Avoid universal placement and timing claims
+126,vi,Các môn ngoài ngoại ngữ trong năm đầu gồm những gì?,Give supported non-language examples and label the list as partial
