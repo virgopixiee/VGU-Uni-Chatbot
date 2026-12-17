@@ -58,3 +58,21 @@ Added 18 cases across English, Vietnamese and German covering regulatory and ove
 - Added 20 dedicated `development.jsonl` cases (`2` EN, `2` VI, `1` DE per new `corpus_section` guide: `cse_168_contacts_routing_guide`, `cse_169_exams_registration_guide`, `cse_170_internship_thesis_guide`, `cse_171_degree_recognition_guide`) with narrow verbatim fact spans.
 - Registered `cse_168`–`cse_171` as scoped `claims[].alternatives[]` (with matching `acceptable_groups` entries) across 222 `development.jsonl` cases (232 alternative registrations) and 2 `eval.jsonl` cases (`q_noisy_10`, `q_cross_07`) where the synthesis guide contains the exact verbatim fact span, leaving all existing queries and gold spans unchanged.
 
+## Phase D & Phase F — Cross-year SAT/cutoff benchmarks, live audit suite & test coverage (`44` tests)
+
+- **Benchmark Suite Additions (`1,859` active cases + `400` frozen archive):**
+  - `data/eval/development.jsonl` (`1,585 -> 1,683`, `+98` cases): added `>= 2 EN`, `>= 2 VI`, `>= 1 DE` answerable queries per new Phase C group (`cse_172`–`cse_181`), `>= 3 EN` and `>= 3 VI` `boundary` cases for every new critical group (`cse_172`–`cse_176`, bringing critical boundary coverage to `77/77` groups in EN and VI), colloquial/noisy queries, `hard_negatives` on 100% of new critical answerable cases, `cse_176_admissions_cutoffs_m4_guide` registrations in `claims[].alternatives[]` / `acceptable_groups`, and adjacent-year `2027` unanswerable probes (`p7_unans_2027_sat_*`, `p7_unans_2027_schol_*`). Composition: `741` EN (`662` answerable, `79` unanswerable, `55` cross-hop), `741` VI (`662` answerable, `79` unanswerable, `55` cross-hop), `201` DE (`201` answerable).
+  - `data/eval/acceptance.jsonl` (`72 -> 81`, `+9` cases; `27` EN / `27` VI / `27` DE, `20` answerable + `7` unanswerable per language): added 3 paired trilingual scenarios (`acc_m4_sat_2026_1150`, `acc_pre2026_cutoff_boundary`, `acc_future_2027_sat_m5`).
+  - `data/eval/eval.jsonl` (`65 -> 77`, `+12` cases; `21` EN / `42` VI / `14` DE): added cross-year SAT admission vs scholarship, pre-2026 cutoff boundary, academic leave/transfer, transcript, graduation clearance, student ID replacement, and 2027 refusal cases.
+  - `data/eval/cross_year_live_audit.jsonl` (`18` cases; `9` EN + `9` VI): curated Gate F live-answer audit suite testing 2026 SAT `1150` admission vs `1280`/`1361`/`1451` Talent Scholarship tiers (`1200` SAT trap), `2023–2025` & `2026` main-round cutoff boundary (`cse_175`), `2024` & `2027` refusals, and all 4 Streamlit starter prompts (`cse_166`, `cse_145`, `cse_161`, `cse_147`).
+- **Span Integrity, Overlap & Archive Invariants:**
+  - **`0%` whole-answer spans on multi-sentence answers** across all suites (`0/4,621` span entries in `development`, `0/263` in `acceptance`, `0/262` in `eval`, `0/40` in `cross_year_live_audit`; `scoring_integrity: 4.0/4.0`).
+  - `benchmark_overlaps == []` across all active suites and serving titles.
+  - `data/eval/holdout_internal_v2.jsonl` (`400` cases) remains 100% untouched (`git diff` empty; `holdout_cases: 0` in `coverage.json`).
+- **Unit & Mutation Test Coverage (`28 -> 44` tests in `data/tests/`):**
+  - `data/tests/test_claims.py` (`11` tests): adds SAT admission `1150` swapped with scholarship `1280` mutation test and cross-year intake cutoff swap (`2025` vs `2026` / `2026` supplementary vs `2023–2025` boundary) mutation test.
+  - `data/tests/test_quality.py` (`16` tests): updates `acceptance` case count assertions (`81` total / `27` per language) and adds self-contained prompt-injection / length (`<= 2000`) / Base64-token (`>= 16` chars) safety checks across `development.jsonl`, `acceptance.jsonl`, and `eval.jsonl`.
+  - `data/tests/test_source_checks.py` (`5` tests): adds `classify()` regression test with a `pypdf` mock page returning `extract_text() == None` alongside a text page.
+  - `data/tests/test_live_eval.py` (`12` tests): validates `run_live_eval.py` provider/model detection, `pages.json` parity, offline mocked-HTTP dry-run capture without fabricating grades, and `cross_year_live_audit.jsonl` schemas, spans, overlaps, and `ChatRequest` length bounds (`2 <= len(question) <= 1000`).
+
+

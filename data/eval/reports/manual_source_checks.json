@@ -1,5 +1,5 @@
 {
-  "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808",
+  "workbook_sha256": "8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607",
   "reviews": [
     {
       "url": "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
@@ -235,6 +235,11 @@
           "group_id": "cse_147_scholarship_policy",
           "locator": "PDF p. 1, promulgating Art. 2; p. 3, annex Art. 2.1–2.2",
           "finding": "Decision 213 replaces Decision 53 from 2026–2027. The annex lists A/B/C awards of 100%, 50%, and 25% with eligibility by admission route."
+        },
+        {
+          "group_id": "cse_174_m4_sat_scholarship_tiers",
+          "locator": "PDF pp. 3, 5–7, 10, Annex Arts. 3, 6.1, 7.2, 9.2",
+          "finding": "Decision 213 Annex Arts. 3, 6–7, 9 visually confirm M1/M4/M5 Type A/B/C tiers (SAT 1451–1600/1361–1450/1280–1360, ACT 34–36/31–33/27–30, IBD 41–45/38–40/35–37, A-Level/WACE >=90%/85–89.9%/80–84.9%, Paper TestAS 118–130/115–<118/110–<115, Digital TestAS 190–200/175–<190/150–<175, GED 190–200/180–<190, Int'l HS >=93%/89–92.9%/85–88.9%, M5 27.01–30.00/26.01–27.00/24.00–26.00), 2-year validity, Sem 2 retention, and 4-year Full Merit route."
         }
       ]
     },
@@ -343,96 +348,6 @@
           "group_id": "cse_158_tuition_payment_frequency",
           "locator": "PDF p. 10, Art. 10.1–2",
           "finding": "Billed per semester. Pay before February 28 for summer and before August 31 for winter."
-        }
-      ]
-    },
-    {
-      "url": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
-      "audit_sha256": "e02a239d1c495f23db9df4682b6910bd0e2f2b4d39ca2e1f9e136b0d6522908c",
-      "reviewer": "Codex data review",
-      "review_method": "Inspected Decision 20 as linked by the CSE program page and compared articles 11–15 and 23.",
-      "verified_on": "2026-12-16",
-      "expires_on": "2026-12-30",
-      "checks": [
-        {
-          "group_id": "cse_127_module_retakes",
-          "locator": "Decision 20, PDF p. 11, Arts. 12.4–5; Decision 20, PDF p. 11, Art. 12.4; Decision 20, PDF p. 11, Art. 12.5",
-          "finding": "One resit before a module repeat after two failures, followed by up to two attempts; Automatic registration for next available resit; Repeat-module fee depends on credit points"
-        },
-        {
-          "group_id": "cse_128_improve_passed_grade",
-          "locator": "Decision 20, PDF p. 11, Art. 12.1",
-          "finding": "Already passed examination cannot be retaken"
-        },
-        {
-          "group_id": "cse_129_illness_exam",
-          "locator": "Decision 20, PDF p. 12, Art. 13.2; Decision 20, PDF p. 13, Art. 15.2; Decision 20, PDF p. 12, Art. 13.3",
-          "finding": "Prompt written notice to Examination Board via program assistant; Medical certificate due within three days following exam; Promptly tell examiner if unable to continue; Exam not counted if the Examination Board accepts the reason"
-        },
-        {
-          "group_id": "cse_166_module_registration",
-          "locator": "Decision 20, PDF p. 11, Art. 11.2; Decision 20, PDF p. 11, Art. 11.3; Decision 20, PDF p. 11, Art. 11.6",
-          "finding": "Electronic registration includes exam enrollment; register or withdraw within one week; Eligible students are automatically registered for mandatory modules; Written, prompt and justified notice for withdrawal from the exam itself"
-        },
-        {
-          "group_id": "cse_167_thesis_extension",
-          "locator": "Decision 20, PDF p. 20, Art. 23.10",
-          "finding": "Request before deadline; chair may grant once for reasons beyond student control"
-        },
-        {
-          "group_id": "cse_169_exams_registration_guide",
-          "locator": "Decision 20, PDF pp. 11–13, Arts. 11.2–11.6, 12.1–12.5, 13.2–13.3, 15.2",
-          "finding": "Guide synthesizes the verified Decision 20 module registration, withdrawal, resit, repeat, and medical-certificate rules."
-        }
-      ]
-    },
-    {
-      "url": "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
-      "audit_sha256": "e2bfe19cbd42ef106c0eff08ba0633e1e53b6a83582f76495e1af877a301949d",
-      "reviewer": "Codex data review",
-      "review_method": "Inspected the signed Decision 40 linked by the CSE program page, including the scope from intake 2021 and the practical training and thesis rules.",
-      "verified_on": "2026-12-16",
-      "expires_on": "2026-12-30",
-      "checks": [
-        {
-          "group_id": "cse_086_duration",
-          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1",
-          "finding": "Specific regulation applies from intake 2021; Regulatory duration is three months"
-        },
-        {
-          "group_id": "cse_087_thesis_duration",
-          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.1",
-          "finding": "Specific regulation applies from intake 2021; Regulatory duration is three months"
-        },
-        {
-          "group_id": "cse_124_internship_prerequisite",
-          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1",
-          "finding": "Specific regulation applies from intake 2021; Minimum credits before internship application"
-        },
-        {
-          "group_id": "cse_125_thesis_prerequisite",
-          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 7.1",
-          "finding": "Specific regulation applies from intake 2021; Completed coursework credits before starting thesis; Coordinator approval of the internship is also required"
-        },
-        {
-          "group_id": "cse_126_internship_confirmation",
-          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.2",
-          "finding": "Specific regulation applies from intake 2021; Signed confirmation at beginning of placement; Report work to coordinator after placement"
-        },
-        {
-          "group_id": "cse_152_graduation_requirements",
-          "locator": "Decision 40, PDF pp. 5–6, Arts. 3.1 and 5.2; Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 7, Art. 9.1; Decision 40, PDF p. 6, Art. 5.2",
-          "finding": "Four-year degree includes Foundation Year and 180 specialization credits; Specific regulation applies from intake 2021; All compulsory modules and thesis must be passed; 150 CP coursework, 15 CP internship and 15 CP thesis"
-        },
-        {
-          "group_id": "cse_167_thesis_extension",
-          "locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3",
-          "finding": "Specific regulation applies from intake 2021; Possible extension of up to four weeks; thesis written in English"
-        },
-        {
-          "group_id": "cse_170_internship_thesis_guide",
-          "locator": "Decision 40 Arts. 6–8, 12",
-          "finding": "Guide synthesizes verified Decision 40 internship/thesis credits (120/150 CP), 3-month rules, and 4-week English thesis extension."
         }
       ]
     },

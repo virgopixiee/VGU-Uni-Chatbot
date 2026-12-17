@@ -1,6 +1,6 @@
 # VGU CSE knowledge base
 
-The production loader reads [knowledge_base_v4.xlsx](curated/knowledge_base_v4.xlsx), sheet `Sheet1`. The workbook contains 167 knowledge groups with one Vietnamese, English, and German row per group. Production indexes English and Vietnamese. German is evaluated offline. Keep benchmarks and reports outside `curated/`. The generated `data/pages.json` is a disposable index.
+The production loader reads [knowledge_base_v4.xlsx](curated/knowledge_base_v4.xlsx), sheet `Sheet1`. The workbook contains 181 knowledge groups with one Vietnamese, English, and German row per group (543 rows total). Production indexes English and Vietnamese. German is evaluated offline. Keep benchmarks and reports outside `curated/`. The generated `data/pages.json` is a disposable index.
 
 Run from the repository root.
 

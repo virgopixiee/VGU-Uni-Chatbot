@@ -53,6 +53,12 @@
   "https://tuyensinh.vgu.edu.vn/": [
     "tốt nghiệp song bằng ngành Khoa học Máy tính"
   ],
+  "https://tuyensinh.vgu.edu.vn/hocbong": [
+    "1451 - 1600",
+    "1280 - 1360",
+    "Học bổng DAAD loại 2",
+    "1.000 EUR/sinh viên"
+  ],
   "https://tuyensinh.vgu.edu.vn/nhaphoc-1": [
     "40% điểm Bài thi Cơ bản và 60% điểm Bài thi kiến thức khối chuyên ngành",
     "phải đạt ít nhất 50 điểm theo thang điểm TestAS",
@@ -65,12 +71,55 @@
     "TestAS bài thi trên máy tính 75",
     "TestAS bài thi viết 90"
   ],
+  "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026": [
+    "ngày 9 tháng 7 năm 2026",
+    "điểm sàn xét tuyển dao động từ 17 đến 22 điểm"
+  ],
+  "https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4": [
+    "Regulation of services, fees, and payment for the Dormitory and Guest House applied for the Academic year 2024-2025",
+    "Basic Room with Air Conditioner",
+    "Double/ Triple room 800.000",
+    "2.4 Replacement Card Fee",
+    "Student Card VND 100.000/card",
+    "Card Strap VND 50.000/strap"
+  ],
+  "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa": [
+    "61CSE101 Algebra",
+    "61CSE107 Discrete Mathematics",
+    "61CSE216 Databases",
+    "61CSE325 Current Topics in Computer Science"
+  ],
+  "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f": [
+    "61CSE110 Theoretical Computer Science",
+    "61CSE108 Algorithms and Data Structures",
+    "61CSE105 Computer Architecture",
+    "61CSE118 Operating System",
+    "61CSE121 Realtime System",
+    "61CSE122 IT Security"
+  ],
+  "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833": [
+    "Article 12. Taking Effect",
+    "applies to Intake 2021 onwards",
+    "Article 8. Nature and Scope",
+    "Three hard"
+  ],
+  "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12": [
+    "Article 26. Passing the Degree Examination and Graduation Consideration",
+    "Article 27. Temporary Suspension, Withdrawal of Studies and Program Transfer",
+    "for a period of up to four semesters",
+    "Article 29. Degree Certificate, Transcript of Records, Diploma Supplement",
+    "Article 31. Documentation and Inspection of Examination Records"
+  ],
   "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc": [
     "80% of the total credit points available",
     "15th August",
     "August 31st",
     "TOEFL equivalent",
     "German language courses"
+  ],
+  "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d": [
+    "Các tổ hợp môn xét tuyển của ngành CSE/SPE/AIP",
+    "Toán Vật lí Hóa học"
   ],
   "https://vgu.edu.vn/documents/48694/4226731/INTERNSHIP%2BGUIDE.pdf/500d109f-db70-4dd8-b958-8fd1a42f1df0": [
     "Contract-type Internship",

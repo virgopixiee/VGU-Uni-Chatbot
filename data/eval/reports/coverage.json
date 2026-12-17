@@ -1,37 +1,34 @@
 {
-  "groups": 171,
-  "evaluation_groups": 171,
-  "dedicated_development_groups": 171,
+  "groups": 181,
+  "evaluation_groups": 181,
+  "dedicated_development_groups": 181,
   "missing_evaluation_groups": [],
   "outstanding_workflows": [
-    "Transcript requests and academic leave",
-    "Current cohort graduation checklist",
-    "Dormitory deposits and contracts",
-    "Student IDs and insurance",
-    "Exchange applications and funding"
+    "Health insurance enrollment and claims",
+    "Full dormitory contract cancellation (portal-gated)"
   ],
   "assessment": {
-    "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808",
-    "development_sha256": "3fca740847d2a198e43a60a15c3c4b464c95c260c7be55ae7eb8e2a4289b9bfe",
+    "workbook_sha256": "8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607",
+    "development_sha256": "d0d191ca53df8c1eb93a0890310eb11165c9d46536642dfa8295d58cabd9d699",
     "groups_at_dedicated_minimum": {
-      "de": 171,
-      "en": 171,
-      "vi": 171
+      "de": 181,
+      "en": 181,
+      "vi": 181
     },
-    "critical_groups": 72,
+    "critical_groups": 77,
     "development_composition": {
       "en": {
-        "cross_hop": 50,
-        "unsupported": 75,
-        "critical_groups_with_three_boundary_cases": 72
+        "cross_hop": 55,
+        "unsupported": 79,
+        "critical_groups_with_three_boundary_cases": 77
       },
       "vi": {
-        "cross_hop": 50,
-        "unsupported": 75,
-        "critical_groups_with_three_boundary_cases": 72
+        "cross_hop": 55,
+        "unsupported": 79,
+        "critical_groups_with_three_boundary_cases": 77
       }
     },
-    "development_cases": 1585,
+    "development_cases": 1683,
     "unresolved_critical_source_urls": [],
     "holdout_cases": 0,
     "holdout_paired_scenarios": 0,

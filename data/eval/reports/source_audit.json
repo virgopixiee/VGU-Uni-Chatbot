@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-16",
-  "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808",
-  "source_anchors_sha256": "de687c590d97a03c4ec78cc157d7506625e44bd1b34bd491f26d1563077aa0f3",
+  "workbook_sha256": "8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607",
+  "source_anchors_sha256": "f490c92eae591006c829143d7d3bb5611439d54eed3c7993ae207279b68e7c21",
   "sources": [
     {
       "url": "https://dorm.vgu.edu.vn/",
@@ -261,6 +261,23 @@
       ]
     },
     {
+      "url": "https://tuyensinh.vgu.edu.vn/hocbong",
+      "state": "accessible",
+      "destination": "https://tuyensinh.vgu.edu.vn/hocbong",
+      "http_status": 200,
+      "sha256": "b02fd6d671b454e9a834d44a39788a1ad266dfeb1ce5c784c6db1409c1c3abdd",
+      "groups": [
+        "cse_174_m4_sat_scholarship_tiers",
+        "cse_181_exchange_daad_wus_funding"
+      ],
+      "checked_anchors": [
+        "1.000 EUR/sinh viên",
+        "1280 - 1360",
+        "1451 - 1600",
+        "Học bổng DAAD loại 2"
+      ]
+    },
+    {
       "url": "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
       "state": "accessible",
       "destination": "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
@@ -291,7 +308,11 @@
         "cse_163_m2_documents",
         "cse_164_m1_registration",
         "cse_165_m5_previous_results",
-        "cse_168_contacts_routing_guide"
+        "cse_168_contacts_routing_guide",
+        "cse_172_m4_sat_2026_thresholds",
+        "cse_173_m4_scoring_rules_quota_2026",
+        "cse_175_historical_cutoffs_pre2026",
+        "cse_176_admissions_cutoffs_m4_guide"
       ],
       "checked_anchors": [
         "40% điểm Bài thi Cơ bản và 60% điểm Bài thi kiến thức khối chuyên ngành",
@@ -314,13 +335,31 @@
         "cse_050_application_open",
         "cse_142_entry_requirements",
         "cse_146_admission_deadlines_2026",
-        "cse_160_supplement_testas"
+        "cse_160_supplement_testas",
+        "cse_172_m4_sat_2026_thresholds",
+        "cse_175_historical_cutoffs_pre2026",
+        "cse_176_admissions_cutoffs_m4_guide"
       ],
       "checked_anchors": [
         "30/09/2026",
         "Khoa học Máy tính (CSE) 20 8.04",
         "TestAS bài thi trên máy tính 75",
         "TestAS bài thi viết 90"
+      ]
+    },
+    {
+      "url": "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026",
+      "state": "accessible",
+      "destination": "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026",
+      "http_status": 200,
+      "sha256": "abdcea2111d7d8dfebcc6fd4d3dd83267bfedb5d819846c3c204ef998896b1a5",
+      "groups": [
+        "cse_175_historical_cutoffs_pre2026",
+        "cse_176_admissions_cutoffs_m4_guide"
+      ],
+      "checked_anchors": [
+        "ngày 9 tháng 7 năm 2026",
+        "điểm sàn xét tuyển dao động từ 17 đến 22 điểm"
       ]
     },
     {
@@ -339,21 +378,29 @@
     },
     {
       "url": "https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4",
-      "state": "manual_pdf",
+      "state": "accessible",
       "destination": "https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4",
       "http_status": 200,
-      "sha256": "426ae41900d322ad6e79badd9eefc8ba6f6e9bcc4d46da86d1f50872b79785a4",
+      "sha256": "6d32921bdf260516573548c4700c78a7347b11ad8bd401854146a67aba932a1e",
       "groups": [
-        "cse_159_dorm_rates_2024_2025"
+        "cse_159_dorm_rates_2024_2025",
+        "cse_180_student_id_card_replacement"
       ],
-      "checked_anchors": []
+      "checked_anchors": [
+        "2.4 Replacement Card Fee",
+        "Basic Room with Air Conditioner",
+        "Card Strap VND 50.000/strap",
+        "Double/ Triple room 800.000",
+        "Regulation of services, fees, and payment for the Dormitory and Guest House applied for the Academic year 2024-2025",
+        "Student Card VND 100.000/card"
+      ]
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
-      "state": "manual_pdf",
+      "state": "accessible",
       "destination": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
       "http_status": 200,
-      "sha256": "57efed9c6c9e6a47033969db99f093edb7987b55dd7a5706a171d2faf17e64dc",
+      "sha256": "6a7327ec0e294148e5996a7c0078c20a9da1b0a0c111ed6c1ece7972c1fcc60d",
       "groups": [
         "cse_008_math",
         "cse_020_current_topics",
@@ -362,14 +409,19 @@
         "cse_122_os_workload",
         "cse_123_database_semester"
       ],
-      "checked_anchors": []
+      "checked_anchors": [
+        "61CSE101 Algebra",
+        "61CSE107 Discrete Mathematics",
+        "61CSE216 Databases",
+        "61CSE325 Current Topics in Computer Science"
+      ]
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
-      "state": "manual_pdf",
+      "state": "accessible",
       "destination": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
       "http_status": 200,
-      "sha256": "c6ad708dd7f1c188b448c0ea0482eb8d755d9524b59163999970bbb584e50f6c",
+      "sha256": "4d2390b6baa952d250e969046d32a1f15c1c9abd13e7af5931f1852b7c82ad94",
       "groups": [
         "cse_009_theory",
         "cse_010_algorithms",
@@ -378,14 +430,21 @@
         "cse_016_os",
         "cse_017_realtime"
       ],
-      "checked_anchors": []
+      "checked_anchors": [
+        "61CSE105 Computer Architecture",
+        "61CSE108 Algorithms and Data Structures",
+        "61CSE110 Theoretical Computer Science",
+        "61CSE118 Operating System",
+        "61CSE121 Realtime System",
+        "61CSE122 IT Security"
+      ]
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
-      "state": "manual_pdf",
+      "state": "accessible",
       "destination": "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
       "http_status": 200,
-      "sha256": "e2bfe19cbd42ef106c0eff08ba0633e1e53b6a83582f76495e1af877a301949d",
+      "sha256": "df4f2d3affbaf3b369c2076c47c1112960e5b8e1ec6ffb7b92452e9f4fca1e63",
       "groups": [
         "cse_086_duration",
         "cse_087_thesis_duration",
@@ -394,16 +453,22 @@
         "cse_126_internship_confirmation",
         "cse_152_graduation_requirements",
         "cse_167_thesis_extension",
-        "cse_170_internship_thesis_guide"
+        "cse_170_internship_thesis_guide",
+        "cse_179_graduation_clearance_checklist"
       ],
-      "checked_anchors": []
+      "checked_anchors": [
+        "Article 12. Taking Effect",
+        "Article 8. Nature and Scope",
+        "Three hard",
+        "applies to Intake 2021 onwards"
+      ]
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
-      "state": "manual_pdf",
+      "state": "accessible",
       "destination": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
       "http_status": 200,
-      "sha256": "e02a239d1c495f23db9df4682b6910bd0e2f2b4d39ca2e1f9e136b0d6522908c",
+      "sha256": "ba21662f163fd128724973afe4f6f25f9b2644fdc7c218e396700c6ea53ffef0",
       "groups": [
         "cse_127_module_retakes",
         "cse_128_improve_passed_grade",
@@ -411,9 +476,18 @@
         "cse_166_module_registration",
         "cse_167_thesis_extension",
         "cse_169_exams_registration_guide",
-        "cse_170_internship_thesis_guide"
+        "cse_170_internship_thesis_guide",
+        "cse_177_academic_leave_transfer",
+        "cse_178_transcripts_diploma_supplement",
+        "cse_179_graduation_clearance_checklist"
       ],
-      "checked_anchors": []
+      "checked_anchors": [
+        "Article 26. Passing the Degree Examination and Graduation Consideration",
+        "Article 27. Temporary Suspension, Withdrawal of Studies and Program Transfer",
+        "Article 29. Degree Certificate, Transcript of Records, Diploma Supplement",
+        "Article 31. Documentation and Inspection of Examination Records",
+        "for a period of up to four semesters"
+      ]
     },
     {
       "url": "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc",
@@ -467,6 +541,20 @@
       "checked_anchors": []
     },
     {
+      "url": "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d",
+      "state": "accessible",
+      "destination": "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d",
+      "http_status": 200,
+      "sha256": "ab7346052a2276666b5686576b458c6abb9cf7a5165f48843264e07d4b5ff6a9",
+      "groups": [
+        "cse_173_m4_scoring_rules_quota_2026"
+      ],
+      "checked_anchors": [
+        "Các tổ hợp môn xét tuyển của ngành CSE/SPE/AIP",
+        "Toán Vật lí Hóa học"
+      ]
+    },
+    {
       "url": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
       "state": "manual_pdf",
       "destination": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -507,7 +595,9 @@
       "http_status": 200,
       "sha256": "79fea5aa4477351aa4e15de7ca2e13bf5bdddbdb159bf5ac3c232804538b69fb",
       "groups": [
-        "cse_147_scholarship_policy"
+        "cse_147_scholarship_policy",
+        "cse_174_m4_sat_scholarship_tiers",
+        "cse_181_exchange_daad_wus_funding"
       ],
       "checked_anchors": []
     },

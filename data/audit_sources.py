@@ -70,7 +70,7 @@ def classify(body, content_type, status, destination, expected=()):
                 return "manual_pdf", sha256(body).hexdigest()
             try:
                 pages = PdfReader(BytesIO(body)).pages
-                text = "\n".join(page.extract_text() for page in pages)
+                text = "\n".join((page.extract_text() or "") for page in pages)
                 if normalized(text):
                     return fingerprint(text, expected)
             except (PyPdfError, OSError, ValueError, RuntimeError):

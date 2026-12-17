@@ -1,8 +1,62 @@
 # VGU CSE production plan
 
-Decision on 16 December 2026 for revision `33fcf95` (updated for autonomous Phases 0–4 on `codex/data`) — **hold release until Gates A–G pass**. All writes stay strictly inside `data/` on `codex/data`. Keep one canonical serving workbook, `curated/knowledge_base_v4.xlsx` (renamed from `curated/knowledge_base v2.xlsx`, keeping legacy `data/processed/dataset_v4/*` deleted), one `Sheet1`, its 29 columns, stable IDs, and all three translations (`en`, `vi`, `de`). Use the existing loader, router, ranker, and API unchanged. English and Vietnamese are served; German is evaluated offline.
+Decision on 16 December 2026 for `codex/data` Phases A–G (**543 rows / 181 groups**, workbook `sha256`: `8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607`) — **hold release until Gates E–G pass with external holdout, live Gate F capture, and independent assurance**. All writes stay strictly inside `data/` on `codex/data`. Keep one canonical serving workbook, `curated/knowledge_base_v4.xlsx`, one `Sheet1`, its 29 columns, stable IDs, and all three translations (`en`, `vi`, `de`). Use the existing loader, router, ranker, and API unchanged. English and Vietnamese are served (`362` pages, `0` skipped); German is evaluated offline.
 
-## Phased Implementation Roadmap (Phases 0–5)
+## Current Release Gate & Readiness Status (Post-Phase F)
+
+Automated evidence score: **`76.0 / 100`** (`rubric_version: 2`, up from `73.0 / 100` pre-Phase-E).
+
+| Gate / Check | Status | Current Measurement / Blocker |
+|---|---|---|
+| `A_structure` | **PASS** (`true`) | `543` rows / `181` groups, `0` quality issues, `362` EN+VI served pages (`0` skipped). |
+| `B_factual_integrity` | **PASS** (`true`) | `181/181` groups with structured `claim_evidence`, ledger matches workbook, `0` critical anchor/unit mismatches. |
+| `C_freshness` | **PASS** (`true`) | `50/50` URLs OK (`29` anchored `accessible`, `0` `locator_unmatched`, `14` valid manual checks / `13` critical accepted). |
+| `D_coverage` | **PASS** (`true`) | `181/181` groups meet dev minimum (`1,683` dev, `81` acceptance, `77` eval, `18` live audit), `77/77` critical boundary sets, `0%` whole-answer multi-sentence spans, `benchmark_overlaps == []`. |
+| `E_retrieval` | **BLOCKED solely on external holdout** (`false`) | `retrieval_targets_met`: `de: True`, `en: True`, `vi: True`; `stability: PASS (3.0/3.0)` (`de` drift `0.000000`, `en` `0.007143`, `vi` `0.005579`); `critical_order_sensitive_cases: []`; `answerable_critical_negative_at_1 == 0`; `4/4` frontend prompts pass. Gate flag stays `false` (`rubric_components['retrieval']: 0`) solely until an externally authored `data/eval/holdout.jsonl` + independent `data/eval/holdout-review.json` are supplied. |
+| `F_generated_answers` | **BLOCKED (unmeasured)** (`false`) | Workspace has no reachable configured Ollama/Gemini model (`end_to_end.status: "unmeasured"`, `rubric_components['generated_answer_evidence']: 0`). |
+| `G_independent_assurance` | **BLOCKED** (`false`) | Requires external `data/eval/holdout.jsonl`, independent `data/eval/holdout-review.json` (`data/eval/holdout_authoring_guide.md`, `data/eval/holdout_review_template.json`), and independent human grading of live Gate F responses. |
+
+- **Manual Source Renewal (`2026-12-29` / `2026-12-30`):** [manual_source_renewal_checklist.md](eval/reports/manual_source_renewal_checklist.md) covers all **14** expiring manual checks (`13` critical + `1` non-critical; `8` expiring `2026-12-29`, `6` expiring `2026-12-30`) with exact URLs, locators, and copy-paste JSON templates.
+
+## Gate F Live Answer Capture Launch Instructions
+
+Run from the repository root (`c:\Users\chatbot xxx`) strictly using `data/run_live_eval.py`:
+
+- **Check environment & `pages.json` parity without starting a server:**
+  ```powershell
+  python data/run_live_eval.py --check-only
+  ```
+- **Offline dry-run self-test (mocked HTTP transport, zero fabricated grades):**
+  ```powershell
+  python data/run_live_eval.py --dry-run --suite all
+  ```
+- **One-line live launch with Ollama (PowerShell):**
+  ```powershell
+  $env:OLLAMA_MODEL="..."; python data/run_live_eval.py --suite all
+  ```
+- **One-line live launch with Gemini (PowerShell):**
+  ```powershell
+  $env:LLM_PROVIDER="gemini"; $env:GEMINI_MODEL="gemini-2.5-flash"; $env:GEMINI_API_KEY="..."; python data/run_live_eval.py --suite all
+  ```
+
+Append `--capture-output` (defaults to gitignored `data/eval/reports/live_eval_<suite>_<timestamp>.json`) to persist raw captures, or pass `--url http://localhost:8000` to target an already-running local server. Note that `acceptance` + `cross_year_live_audit` capture verifies live grounding and cross-year/SAT boundary behavior, while `check_release.py` `answer_gate()` strictly requires `suite == "holdout"` with independent human grades (`evaluate_answers.py --capture <file> --grades <grades>`).
+
+## Dataset-Only Sync to `main` Runbook
+
+When promoting only the verified serving workbook from `codex/data` to `main` (without bringing offline `data/` scripts/benchmarks or touching backend/frontend code):
+
+```powershell
+git checkout main
+git pull --ff-only origin main
+git checkout codex/data -- data/curated/knowledge_base_v4.xlsx
+python scripts/build_pages.py
+```
+
+Post-sync verification on `main`:
+1. Confirm `python scripts/build_pages.py` builds **`362` EN+VI pages** and **`0` skipped** (`181` groups x `2` serving languages).
+2. Confirm `git status --short` shows **ONLY `data/curated/knowledge_base_v4.xlsx`** modified (plus disposable `data/pages.json` if rebuilt locally and not gitignored).
+
+## Phased Implementation Roadmap (Phases 0–5, Historical Context)
 
 - **Phase 0 (Canonical Rename, Note Hygiene, Locale URL Cleanup & Immediate Fixes):** Rename `curated/knowledge_base v2.xlsx` to `curated/knowledge_base_v4.xlsx`, scrub internal search-index provenance and `"confirm"` leakage from `VERIFIED` notes, populate localized notes on all `needs_confirmation` rows, canonicalize all 42 non-canonical Liferay locale URL groups (`/en_GB/`, `/lo/`, `/eu/`, `/pt/`), strip raw `/lo/` URLs from `answer`s, fix `cse_062_partner_fee_en` (`"EUR 560"`), clear duplicate `secondary_source == source` (`cse_072`, `cse_148`), align `cse_147` titles, and backfill `last_verified` (`cse_161`, `162`, `166`, `167`).
 - **Phase 1 (Validation, Gate & Rubric Hardening, Report Compaction & Evaluator Compatibility):** Add note/URL/temporal/numeric-drift guards to `data/quality.py`; close the 4 rubric loopholes, monitor all 50 URLs in Gate C, split `answerable_critical_negative_at_1` vs `unanswerable_adjacent_topic_at_1`, add bidirectional permutation checks, compact `release.json` (`< 50 KB`), auto-generate `coverage.json`, and gitignore `release_details.json` via `data/.gitignore`; update `evaluate_answers.py` citation parsing and decouple `evaluate.py` from eager `import main`.

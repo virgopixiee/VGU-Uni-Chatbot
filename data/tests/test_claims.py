@@ -215,3 +215,58 @@ class ClaimIntegrityTests(unittest.TestCase):
                 row["answer"] = row["answer"].replace(correct, wrong)
                 mutated = scoped_claim_issues(rows)
                 self.assertIn(rid, mutated["claim_answer_mismatch"])
+
+    def test_sat_admission_1150_vs_scholarship_1280_swap(self):
+        # Swapping 2026 supplementary M4 SAT admission 1150 with Decision 213 SAT scholarship 1280
+        rows_adm = deepcopy(self.corpus)
+        rid_adm = "cse_172_m4_sat_2026_thresholds_en"
+        self.assertIn("SAT 1150", rows_adm[rid_adm]["answer"])
+        rows_adm[rid_adm]["answer"] = rows_adm[rid_adm]["answer"].replace("SAT 1150", "SAT 1280")
+        issues_adm = scoped_claim_issues(rows_adm)
+        self.assertIn(rid_adm, issues_adm["claim_answer_mismatch"])
+
+        rows_schol = deepcopy(self.corpus)
+        rid_schol = "cse_174_m4_sat_scholarship_tiers_en"
+        self.assertIn("1280–1360", rows_schol[rid_schol]["answer"])
+        rows_schol[rid_schol]["answer"] = rows_schol[rid_schol]["answer"].replace("1280–1360", "1150–1360")
+        issues_schol = scoped_claim_issues(rows_schol)
+        self.assertIn(rid_schol, issues_schol["claim_answer_mismatch"])
+
+        rows_conflict = deepcopy(self.corpus)
+        rid_guide = "cse_176_admissions_cutoffs_m4_guide_en"
+        claims = json.loads(rows_conflict[rid_guide]["claim_evidence"])
+        for c in claims:
+            if c.get("claim_id") == "supplement_2026_m4_sat":
+                c["value"] = 1280
+        rows_conflict[rid_guide]["claim_evidence"] = json.dumps(claims)
+        issues_conflict = quality_issues(rows_conflict, self.groups)
+        self.assertIn(rid_guide, issues_conflict["claim_numeric_mismatch"])
+        self.assertIn("supplement_2026_m4_sat", issues_conflict["conflicting_claims"])
+        self.assertIn("cse_176_admissions_cutoffs_m4_guide", issues_conflict["translation_claims"])
+
+    def test_cross_year_intake_cutoff_swap(self):
+        # Swapping 2026 intake year with 2025 or replacing 2023-2025 unpublished boundary with 2026 supp M5 20
+        rows_year = deepcopy(self.corpus)
+        rid_172 = "cse_172_m4_sat_2026_thresholds_en"
+        rows_year[rid_172]["answer"] = rows_year[rid_172]["answer"].replace("2026", "2025")
+        issues_year = quality_issues(rows_year, self.groups)
+        self.assertIn(rid_172, issues_year["scope_not_in_answer"])
+        self.assertIn("cse_172_m4_sat_2026_thresholds", issues_year["cross_language_numeric_drift"])
+
+        rows_hist = deepcopy(self.corpus)
+        rid_175 = "cse_175_historical_cutoffs_pre2026_en"
+        self.assertIn("NOT published in the verified official vgu.edu.vn corpus", rows_hist[rid_175]["answer"])
+        rows_hist[rid_175]["answer"] = rows_hist[rid_175]["answer"].replace(
+            "NOT published in the verified official vgu.edu.vn corpus",
+            "published as M5 20 for 2023–2025",
+        )
+        self.assertIn(rid_175, scoped_claim_issues(rows_hist)["claim_answer_mismatch"])
+
+        rows_intake = deepcopy(self.corpus)
+        rid_176 = "cse_176_admissions_cutoffs_m4_guide_en"
+        claims = json.loads(rows_intake[rid_176]["claim_evidence"])
+        for c in claims:
+            if c.get("claim_id") == "supplement_2026_m5_threshold":
+                c["intake"] = 2025
+        rows_intake[rid_176]["claim_evidence"] = json.dumps(claims)
+        self.assertIn("cse_176_admissions_cutoffs_m4_guide", quality_issues(rows_intake, self.groups)["translation_claims"])

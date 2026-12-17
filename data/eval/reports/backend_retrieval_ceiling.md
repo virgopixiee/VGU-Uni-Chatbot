@@ -1,8 +1,36 @@
-# Backend Retrieval Ceiling & BM25 Upgrade Memo (Phase 4)
+# Backend Retrieval Ceiling & BM25 Upgrade Memo (Phases 4 & E)
 
 **Date:** 2026-12-16  
-**Scope:** Offline retrieval ceiling audit comparing production `backend/search.py` (`main` / `codex/data`) against textbook BM25 (`title*2 + text`, `k1=1.5`, `b=0.75`) on the Phase 4 workbook (`data/curated/knowledge_base_v4.xlsx`, 513 rows / 171 trilingual groups) across `development.jsonl`, `eval.jsonl`, and `acceptance.jsonl`.  
-**Integrity Note:** Zero edits were made outside `data/`, and `data/eval/holdout_internal_v2.jsonl` was never read, inspected, or tuned against. Pre-Phase-4 internal holdout BM25 figures cited in §3 are reproduced strictly with attribution from the audited pre-Phase-4 evaluation (`dataset_evaluation.md` §2.4).
+**Scope:** Offline retrieval ceiling audit comparing production `backend/search.py` (`main` / `codex/data`) across Phase 4 (`513` rows / `171` groups) and Phase E (`543` rows / `181` groups, workbook `sha256`: `8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607`) on `development.jsonl`, `eval.jsonl`, and `acceptance.jsonl`.  
+**Integrity Note:** Zero edits were made outside `data/`, all `513` existing `answer` bodies on `cse_001`–`cse_171` remain 100% byte-for-byte identical to `HEAD`, and `data/eval/holdout_internal_v2.jsonl` was never read, inspected, or tuned against. Pre-Phase-4 internal holdout BM25 figures cited in §3 are reproduced strictly with attribution from the audited pre-Phase-4 evaluation (`dataset_evaluation.md` §2.4).
+
+---
+
+## 0. Phase E Title-Only Retrieval & Stability Gains (`543` Rows / `181` Groups, Unchanged `backend/search.py`)
+
+Applying `32` surgical title-only (`question` cell) edits to existing rows under unchanged `backend/search.py` — with **zero** `answer` body changes — eliminated all `14` `critical_order_sensitive_cases` (`11` pre-Phase-D + `3` Phase-D cases), drove German 20-seed permutation drift to `0.0000`, achieved `retrieval_targets_met == True` for `de`, `en`, and `vi`, and raised `rubric_evidence_score` from `73.0` to `76.0` (`stability: 0.0 -> 3.0`):
+
+| Suite & Metric | Pre-Phase-E (Post-Phase-D) | Post-Phase-E | Delta |
+|---|---:|---:|---:|
+| `acceptance` DE `full@6` (`critical_full@6`) | 17/20 (85.0%) (`10/12`) | **20/20 (100.0%) (`12/12`)** | **+15.0 pp (+2)** |
+| `acceptance` DE `single_fact@1` | 10/14 (71.4%) | **14/14 (100.0%)** | **+28.6 pp (+4)** |
+| `acceptance` EN `full@6` / `single_fact@1` | 20/20 (100.0%) / 13/14 (92.9%) | **20/20 (100.0%) / 13/14 (92.9%)** | Preserved |
+| `acceptance` VI `full@6` / `single_fact@1` | 20/20 (100.0%) / 13/14 (92.9%) | **20/20 (100.0%) / 13/14 (92.9%)** | Preserved |
+| `retrieval_targets_met` (`de` / `en` / `vi`) | `False` / `True` / `True` | **`True` / `True` / `True`** | **`de: True`** |
+| `eval` DE `full@6` / `single_fact@1` | 10/12 (83.3%) / 7/10 (70.0%) | **10/12 (83.3%) / 7/10 (70.0%)** | Preserved |
+| `eval` EN `full@6` / VI `full@6` | 16/18 / 30/35 | **16/18 / 30/35** | Preserved |
+| `development` DE `full@6` (`sf@1`) | 151/201 (75.1%) (`110/193`) | **159/201 (79.1%) (`113/193`)** | **+4.0 pp (+8)** |
+| `development` EN `full@6` (`sf@1`) | 616/662 (93.1%) | **618/662 (93.4%) (`437/593`)** | **+2 cases** |
+| `development` VI `full@6` (`sf@1`) | 551/662 (83.2%) | **555/662 (83.8%) (`362/593`)** | **+4 cases** |
+| `answerable_critical_negative_at_1` (all suites) | 0 (DE, EN, VI) | **0 (DE, EN, VI)** | Preserved |
+| `permutation_max_full_rate_drift` (`de` / `en` / `vi`) | `0.021459` (5/233) / `0.008571` / `0.008368` | **`0.000000` (0/233) / `0.007143` / `0.005579`** | **DE `<= 0.02` (`-0.0215`)** |
+| `critical_order_sensitive_cases` (20-seed bidirectional) | 14 (11 baseline + 3 Phase-D) | **`0` (`[]`)** | **-14 (`[]`)** |
+| Cross-year SAT & cutoff retrieval (`eval` / `acceptance` / `dev cse_172..176`) | 6/6 / 6/6 / 55/55 | **6/6 / 6/6 / 55/55 (100.0%)** | Preserved |
+| 4 Streamlit Starter Prompts (`frontend/src/app.py:12-17`) | 4/4 (`cse_147` `#1`) | **4/4 (`cse_147` `#1`)** | Preserved |
+| `benchmark_overlaps` | `[]` | **`[]`** | Clean |
+| `rubric_components['stability']` / `rubric_evidence_score` | `0.0` / `73.0` | **`3.0` / `76.0`** | **+3.0** |
+
+*Note on remaining lexical ceiling:* While Phase E title alignment eliminates all `critical_order_sensitive_cases` and achieves `100%` DE/EN/VI `acceptance` recall (`20/20`), `development` (`79.1%` DE, `83.8%` VI) and `eval` (`83.3%` DE, `88.9%` EN, `85.7%` VI) remain bounded by the unweighted overlap + missing non-EN stopwords + missing IDF ranker defects in `backend/search.py` documented in §§2–5 below.
 
 ---
 

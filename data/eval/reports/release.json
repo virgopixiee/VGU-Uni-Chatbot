@@ -2,57 +2,32 @@
   "benchmark_overlaps": [],
   "certified_score": null,
   "critical_order_sensitive_breakdown": {
-    "native_fail_to_shuffled_pass": [
-      "coverage_033_de",
-      "p6_boundary_077_2_en",
-      "p6_boundary_088_1_en",
-      "p6_boundary_096_3_en",
-      "p6_boundary_157_1_vi",
-      "workflow_165_de"
-    ],
-    "native_pass_to_shuffled_fail": [
-      "chapter_041_de",
-      "coverage_gap_62_de",
-      "p5_boundary_052_3_en",
-      "p5_combine_19_vi",
-      "p6_boundary_040_3_vi"
-    ]
+    "native_fail_to_shuffled_pass": [],
+    "native_pass_to_shuffled_fail": []
   },
-  "critical_order_sensitive_cases": [
-    "chapter_041_de",
-    "coverage_033_de",
-    "coverage_gap_62_de",
-    "p5_boundary_052_3_en",
-    "p5_combine_19_vi",
-    "p6_boundary_040_3_vi",
-    "p6_boundary_077_2_en",
-    "p6_boundary_088_1_en",
-    "p6_boundary_096_3_en",
-    "p6_boundary_157_1_vi",
-    "workflow_165_de"
-  ],
+  "critical_order_sensitive_cases": [],
   "data_readiness": false,
   "development_composition": {
     "en": {
-      "critical_groups_with_three_boundary_cases": 72,
-      "cross_hop": 50,
-      "unsupported": 75
+      "critical_groups_with_three_boundary_cases": 77,
+      "cross_hop": 55,
+      "unsupported": 79
     },
     "vi": {
-      "critical_groups_with_three_boundary_cases": 72,
-      "cross_hop": 50,
-      "unsupported": 75
+      "critical_groups_with_three_boundary_cases": 77,
+      "cross_hop": 55,
+      "unsupported": 79
     }
   },
   "development_groups_at_required_minimum": {
-    "de": 171,
-    "en": 171,
-    "vi": 171
+    "de": 181,
+    "en": 181,
+    "vi": 181
   },
   "development_groups_by_language": {
-    "de": 171,
-    "en": 171,
-    "vi": 171
+    "de": 181,
+    "en": 181,
+    "vi": 181
   },
   "end_to_end": {
     "status": "unmeasured"
@@ -74,16 +49,14 @@
     "F_generated_answers": false,
     "G_independent_assurance": false
   },
-  "groups": 171,
+  "groups": 181,
   "hashes": {
-    "acceptance": "cae5329ca618acf49b7ffe21f621281be1084af69ba64b446457f3493f5dd0d0",
-    "development": "3fca740847d2a198e43a60a15c3c4b464c95c260c7be55ae7eb8e2a4289b9bfe",
-    "eval": "84acd35e49dffc3372c6ee02a640da3c453b0f329dba2415fe4a5c0f7fc3ee90"
+    "acceptance": "60b2f494b398097a0bbc9778dfb3b186a87593adf707a43bd885cef3658caff7",
+    "development": "d0d191ca53df8c1eb93a0890310eb11165c9d46536642dfa8295d58cabd9d699",
+    "eval": "a78b8f467e5424c9dba3694d9dca85628ee03dde24c85a63922939fdcf67185c"
   },
   "independent_holdout": false,
   "manual_source_checks_accepted": [
-    "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
-    "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
     "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
     "https://vgu.edu.vn/documents/14921/10713048/20250212_53_QD-DHVD_Ve%2Bviec%2Bban%2Bhanh%2BQuy%2Bdinh%2Bve%2Bhoc%2Bbong%2Btai%2Bnang%2Bcac%2Bchuong%2Btrinh%2Bdao%2Btao%2Btrinh%2Bdo%2Bdai%2Bhoc_EN.pdf/c1aedc25-178e-4ef9-9eb3-74f216de5baf#page=3",
     "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -98,11 +71,11 @@
     "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026",
     "https://vgu.edu.vn/vi/gia-han-hoc-phi"
   ],
-  "monitored_source_urls_count": 47,
+  "monitored_source_urls_count": 50,
   "multi_document": {
     "acceptance": {
       "de": {
-        "complete": 5,
+        "complete": 7,
         "total": 7
       },
       "en": {
@@ -120,26 +93,26 @@
         "total": 0
       },
       "en": {
-        "complete": 45,
-        "total": 50
+        "complete": 49,
+        "total": 55
       },
       "vi": {
-        "complete": 35,
-        "total": 50
+        "complete": 37,
+        "total": 55
       }
     },
     "eval": {
       "de": {
-        "complete": 1,
-        "total": 1
-      },
-      "en": {
-        "complete": 0,
+        "complete": 2,
         "total": 2
       },
+      "en": {
+        "complete": 1,
+        "total": 3
+      },
       "vi": {
-        "complete": 2,
-        "total": 4
+        "complete": 3,
+        "total": 5
       }
     },
     "holdout": {
@@ -158,18 +131,18 @@
     }
   },
   "permutation_max_full_rate_drift": {
-    "de": 0.0228310502283105,
-    "en": 0.0061162079510703364,
-    "vi": 0.005961251862891207
+    "de": 0.0,
+    "en": 0.007142857142857143,
+    "vi": 0.005578800557880056
   },
   "quality_issues": {},
   "retrieval_targets_met": {
-    "de": false,
+    "de": true,
     "en": true,
     "vi": true
   },
-  "reviewed_rows": 513,
-  "rows": 513,
+  "reviewed_rows": 543,
+  "rows": 543,
   "rubric_components": {
     "applicability": 5.0,
     "benchmark": 6.0,
@@ -183,122 +156,122 @@
     "scheduling": 5.0,
     "scoring_integrity": 4.0,
     "source_monitoring": 5.0,
-    "stability": 0,
+    "stability": 3,
     "structure": 15,
     "student_workflows": 7.0,
     "translation_assurance": 0
   },
-  "rubric_evidence_score": 73.0,
+  "rubric_evidence_score": 76.0,
   "rubric_version": 2,
   "source_audit_matches_workbook": true,
   "source_review_coverage": {
     "inconsistent_groups": [],
     "ledger_matches_workbook": true,
-    "reviewed_groups": 171,
-    "structured_groups": 171
+    "reviewed_groups": 181,
+    "structured_groups": 181
   },
   "status": "blocked",
   "suites": {
     "acceptance": {
       "failed_case_ids": [
         "acc_available_bed_vi",
-        "acc_digital_parts_de",
-        "acc_english_routes_de",
+        "acc_future_2027_sat_m5_de",
+        "acc_future_2027_sat_m5_en",
+        "acc_future_2027_sat_m5_vi",
         "acc_future_deadline_de",
         "acc_future_deadline_en",
         "acc_future_deadline_vi",
         "acc_future_fees_en",
         "acc_future_fees_vi",
-        "acc_it_routing_de",
         "acc_private_status_de",
         "acc_private_status_en"
       ],
       "full_at_6_wilson_95": {
         "de": [
-          0.60778,
-          0.94163
+          0.83887,
+          1
         ],
         "en": [
-          0.82412,
+          0.83887,
           1
         ],
         "vi": [
-          0.82412,
+          0.83887,
           1
         ]
       },
       "languages": {
         "de": {
-          "all_spans_at_6": 13,
-          "answerable": 18,
+          "all_spans_at_6": 18,
+          "answerable": 20,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 12,
-          "any_at_3": 15,
-          "any_at_6": 16,
-          "any_span_at_6": 15,
-          "cases": 24,
-          "critical_answerable": 11,
-          "critical_full_at_6": 9,
-          "critical_negative_at_1": 2,
-          "full_at_1": 8,
-          "full_at_3": 12,
-          "full_at_6": 15,
+          "any_at_1": 18,
+          "any_at_3": 19,
+          "any_at_6": 20,
+          "any_span_at_6": 19,
+          "cases": 27,
+          "critical_answerable": 12,
+          "critical_full_at_6": 12,
+          "critical_negative_at_1": 3,
+          "full_at_1": 14,
+          "full_at_3": 18,
+          "full_at_6": 20,
           "hard_negative_at_1": 3,
           "hard_negative_at_6": 15,
           "language_mismatches": 0,
-          "single_fact": 12,
-          "single_fact_at_1": 8,
-          "unanswerable": 6,
-          "unanswerable_adjacent_topic_at_1": 2,
-          "unanswerable_with_results": 6
+          "single_fact": 14,
+          "single_fact_at_1": 14,
+          "unanswerable": 7,
+          "unanswerable_adjacent_topic_at_1": 3,
+          "unanswerable_with_results": 7
         },
         "en": {
-          "all_spans_at_6": 17,
-          "answerable": 18,
+          "all_spans_at_6": 20,
+          "answerable": 20,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 18,
-          "any_at_3": 18,
-          "any_at_6": 18,
-          "any_span_at_6": 18,
-          "cases": 24,
-          "critical_answerable": 11,
-          "critical_full_at_6": 11,
-          "critical_negative_at_1": 3,
-          "full_at_1": 12,
-          "full_at_3": 15,
-          "full_at_6": 18,
-          "hard_negative_at_1": 3,
-          "hard_negative_at_6": 13,
+          "any_at_1": 19,
+          "any_at_3": 20,
+          "any_at_6": 20,
+          "any_span_at_6": 20,
+          "cases": 27,
+          "critical_answerable": 12,
+          "critical_full_at_6": 12,
+          "critical_negative_at_1": 4,
+          "full_at_1": 13,
+          "full_at_3": 17,
+          "full_at_6": 20,
+          "hard_negative_at_1": 4,
+          "hard_negative_at_6": 15,
           "language_mismatches": 0,
-          "single_fact": 12,
-          "single_fact_at_1": 12,
-          "unanswerable": 6,
-          "unanswerable_adjacent_topic_at_1": 3,
-          "unanswerable_with_results": 6
+          "single_fact": 14,
+          "single_fact_at_1": 13,
+          "unanswerable": 7,
+          "unanswerable_adjacent_topic_at_1": 4,
+          "unanswerable_with_results": 7
         },
         "vi": {
-          "all_spans_at_6": 16,
-          "answerable": 18,
+          "all_spans_at_6": 18,
+          "answerable": 20,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 16,
-          "any_at_3": 18,
-          "any_at_6": 18,
-          "any_span_at_6": 18,
-          "cases": 24,
-          "critical_answerable": 11,
-          "critical_full_at_6": 11,
-          "critical_negative_at_1": 3,
-          "full_at_1": 12,
-          "full_at_3": 18,
-          "full_at_6": 18,
-          "hard_negative_at_1": 3,
-          "hard_negative_at_6": 12,
+          "any_at_1": 17,
+          "any_at_3": 20,
+          "any_at_6": 20,
+          "any_span_at_6": 20,
+          "cases": 27,
+          "critical_answerable": 12,
+          "critical_full_at_6": 12,
+          "critical_negative_at_1": 4,
+          "full_at_1": 14,
+          "full_at_3": 20,
+          "full_at_6": 20,
+          "hard_negative_at_1": 4,
+          "hard_negative_at_6": 14,
           "language_mismatches": 0,
-          "single_fact": 12,
-          "single_fact_at_1": 11,
-          "unanswerable": 6,
-          "unanswerable_adjacent_topic_at_1": 3,
-          "unanswerable_with_results": 6
+          "single_fact": 14,
+          "single_fact_at_1": 13,
+          "unanswerable": 7,
+          "unanswerable_adjacent_topic_at_1": 4,
+          "unanswerable_with_results": 7
         }
       }
     },
@@ -328,7 +301,6 @@
         "chapter_080_de",
         "chapter_109_de",
         "chapter_111_de",
-        "chapter_138_de",
         "chapter_138_en",
         "chapter_138_vi",
         "chapter_143_vi",
@@ -347,32 +319,29 @@
         "coverage_028_vi",
         "coverage_029_de",
         "coverage_029_vi",
-        "coverage_033_de",
         "coverage_035_de",
         "coverage_035_en",
         "coverage_056_de",
         "coverage_072_vi",
         "coverage_073_de",
         "coverage_075_de",
+        "coverage_083_de",
         "coverage_084_vi",
         "coverage_090_vi",
         "coverage_092_vi",
         "coverage_093_vi",
         "coverage_095_de",
         "coverage_095_en",
-        "coverage_103_de",
         "coverage_107_de",
         "coverage_108_de",
         "coverage_115_de",
         "coverage_131_de",
         "coverage_132_de",
-        "coverage_140_de",
+        "coverage_141_de",
         "coverage_148_en",
         "coverage_148_vi",
         "coverage_149_en",
         "coverage_154_en",
-        "coverage_162_de",
-        "coverage_gap_130_de",
         "dev_120_de",
         "dev_23_vi",
         "dev_69_de",
@@ -392,6 +361,7 @@
         "followup_012_vi",
         "followup_015_vi",
         "followup_016_vi",
+        "followup_019_en",
         "followup_021_vi",
         "followup_023_vi",
         "followup_024_en",
@@ -400,7 +370,6 @@
         "followup_030_vi",
         "followup_031_en",
         "followup_035_vi",
-        "followup_040_vi",
         "followup_045_vi",
         "followup_052_vi",
         "followup_056_en",
@@ -429,23 +398,28 @@
         "followup_149_vi",
         "followup_154_en",
         "p4_combine_03_vi",
+        "p4_combine_06_vi",
         "p4_combine_07_en",
         "p4_combine_07_vi",
         "p4_combine_08_vi",
+        "p4_combine_09_vi",
         "p4_combine_12_vi",
         "p5_boundary_039_3_vi",
+        "p5_boundary_049_3_vi",
         "p5_boundary_052_3_vi",
+        "p5_combine_01_en",
         "p5_combine_01_vi",
         "p5_combine_08_vi",
         "p5_combine_10_vi",
         "p5_combine_12_en",
         "p5_combine_13_vi",
-        "p5_combine_14_vi",
         "p5_combine_16_vi",
+        "p5_combine_19_vi",
         "p5_combine_21_en",
         "p5_combine_22_vi",
         "p5_combine_23_vi",
         "p5_combine_24_vi",
+        "p5_combine_31_vi",
         "p5_combine_35_en",
         "p5_combine_36_en",
         "p5_combine_36_vi",
@@ -454,7 +428,6 @@
         "p6_boundary_033_2_vi",
         "p6_boundary_033_3_vi",
         "p6_boundary_035_1_vi",
-        "p6_boundary_036_3_vi",
         "p6_boundary_037_3_vi",
         "p6_boundary_038_2_vi",
         "p6_boundary_042_2_vi",
@@ -464,6 +437,7 @@
         "p6_boundary_053_1_vi",
         "p6_boundary_056_2_en",
         "p6_boundary_056_2_vi",
+        "p6_boundary_057_3_vi",
         "p6_boundary_058_2_en",
         "p6_boundary_060_2_en",
         "p6_boundary_060_2_vi",
@@ -471,22 +445,23 @@
         "p6_boundary_062_2_vi",
         "p6_boundary_062_3_vi",
         "p6_boundary_064_2_vi",
-        "p6_boundary_077_2_en",
         "p6_boundary_086_3_vi",
         "p6_boundary_087_1_vi",
         "p6_boundary_087_2_vi",
         "p6_boundary_087_3_vi",
-        "p6_boundary_088_1_en",
-        "p6_boundary_096_3_en",
+        "p6_boundary_088_2_en",
         "p6_boundary_097_2_vi",
         "p6_boundary_097_3_vi",
         "p6_boundary_119_3_vi",
         "p6_boundary_142_2_vi",
         "p6_boundary_142_3_vi",
+        "p6_boundary_145_3_vi",
         "p6_boundary_151_1_vi",
         "p6_boundary_151_2_vi",
-        "p6_boundary_157_1_vi",
-        "p6_boundary_157_3_vi",
+        "p7_unans_2027_sat_en",
+        "p7_unans_2027_sat_vi",
+        "p7_unans_2027_schol_en",
+        "p7_unans_2027_schol_vi",
         "policy_2026_dorm_administration_en",
         "policy_2026_dorm_price_vi",
         "stress_02_en",
@@ -495,95 +470,95 @@
         "tuition_239_deadlines_de",
         "tuition_239_existing_debt_de",
         "workflow_161_de",
-        "workflow_165_de",
         "workflow_167_vi",
         "workflow_45_de",
-        "workflow_86_de"
+        "workflow_86_de",
+        "workflow_87_de"
       ],
       "full_at_6_wilson_95": {
         "de": [
-          0.6938,
-          0.81431
+          0.72964,
+          0.84153
         ],
         "en": [
-          0.90637,
-          0.94688
+          0.91195,
+          0.95012
         ],
         "vi": [
-          0.79974,
-          0.85857
+          0.80839,
+          0.86444
         ]
       },
       "languages": {
         "de": {
-          "all_spans_at_6": 143,
-          "answerable": 191,
+          "all_spans_at_6": 158,
+          "answerable": 201,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 101,
-          "any_at_3": 127,
-          "any_at_6": 145,
-          "any_span_at_6": 144,
-          "cases": 191,
-          "critical_answerable": 86,
-          "critical_full_at_6": 73,
+          "any_at_1": 117,
+          "any_at_3": 148,
+          "any_at_6": 159,
+          "any_span_at_6": 159,
+          "cases": 201,
+          "critical_answerable": 91,
+          "critical_full_at_6": 79,
           "critical_negative_at_1": 0,
-          "full_at_1": 101,
-          "full_at_3": 126,
-          "full_at_6": 145,
+          "full_at_1": 117,
+          "full_at_3": 147,
+          "full_at_6": 159,
           "hard_negative_at_1": 0,
-          "hard_negative_at_6": 44,
+          "hard_negative_at_6": 46,
           "language_mismatches": 0,
-          "single_fact": 183,
-          "single_fact_at_1": 97,
+          "single_fact": 193,
+          "single_fact_at_1": 113,
           "unanswerable_adjacent_topic_at_1": 0
         },
         "en": {
-          "all_spans_at_6": 577,
-          "answerable": 622,
+          "all_spans_at_6": 619,
+          "answerable": 662,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 459,
-          "any_at_3": 557,
-          "any_at_6": 583,
-          "any_span_at_6": 586,
-          "cases": 697,
-          "critical_answerable": 408,
-          "critical_full_at_6": 394,
-          "critical_negative_at_1": 0,
-          "full_at_1": 420,
-          "full_at_3": 543,
-          "full_at_6": 578,
-          "hard_negative_at_1": 0,
-          "hard_negative_at_6": 277,
+          "any_at_1": 492,
+          "any_at_3": 595,
+          "any_at_6": 624,
+          "any_span_at_6": 628,
+          "cases": 741,
+          "critical_answerable": 438,
+          "critical_full_at_6": 425,
+          "critical_negative_at_1": 2,
+          "full_at_1": 449,
+          "full_at_3": 580,
+          "full_at_6": 618,
+          "hard_negative_at_1": 2,
+          "hard_negative_at_6": 294,
           "language_mismatches": 0,
-          "single_fact": 558,
-          "single_fact_at_1": 409,
-          "unanswerable": 75,
-          "unanswerable_adjacent_topic_at_1": 0,
-          "unanswerable_with_results": 75
+          "single_fact": 593,
+          "single_fact_at_1": 437,
+          "unanswerable": 79,
+          "unanswerable_adjacent_topic_at_1": 2,
+          "unanswerable_with_results": 79
         },
         "vi": {
-          "all_spans_at_6": 517,
-          "answerable": 622,
+          "all_spans_at_6": 557,
+          "answerable": 662,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 382,
-          "any_at_3": 490,
-          "any_at_6": 529,
-          "any_span_at_6": 534,
-          "cases": 697,
-          "critical_answerable": 408,
-          "critical_full_at_6": 358,
-          "critical_negative_at_1": 0,
-          "full_at_1": 349,
-          "full_at_3": 466,
-          "full_at_6": 517,
-          "hard_negative_at_1": 0,
-          "hard_negative_at_6": 218,
+          "any_at_1": 413,
+          "any_at_3": 529,
+          "any_at_6": 570,
+          "any_span_at_6": 576,
+          "cases": 741,
+          "critical_answerable": 438,
+          "critical_full_at_6": 388,
+          "critical_negative_at_1": 2,
+          "full_at_1": 377,
+          "full_at_3": 505,
+          "full_at_6": 555,
+          "hard_negative_at_1": 2,
+          "hard_negative_at_6": 225,
           "language_mismatches": 0,
-          "single_fact": 558,
-          "single_fact_at_1": 334,
-          "unanswerable": 75,
-          "unanswerable_adjacent_topic_at_1": 0,
-          "unanswerable_with_results": 75
+          "single_fact": 593,
+          "single_fact_at_1": 362,
+          "unanswerable": 79,
+          "unanswerable_adjacent_topic_at_1": 2,
+          "unanswerable_with_results": 79
         }
       }
     },
@@ -599,93 +574,95 @@
         "q_neg_01",
         "q_noisy_03",
         "q_noisy_09",
-        "q_unans_04"
+        "q_unans_04",
+        "q_unans_2027_sat_en",
+        "q_unans_2027_sat_vi"
       ],
       "full_at_6_wilson_95": {
         "de": [
-          0.49016,
-          0.94332
+          0.55197,
+          0.95303
         ],
         "en": [
-          0.60059,
-          0.95991
+          0.672,
+          0.96898
         ],
         "vi": [
-          0.67366,
-          0.92907
+          0.70624,
+          0.9374
         ]
       },
       "languages": {
         "de": {
-          "all_spans_at_6": 7,
-          "answerable": 10,
+          "all_spans_at_6": 9,
+          "answerable": 12,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 8,
-          "any_at_3": 8,
-          "any_at_6": 8,
-          "any_span_at_6": 7,
-          "cases": 12,
+          "any_at_1": 9,
+          "any_at_3": 10,
+          "any_at_6": 10,
+          "any_span_at_6": 9,
+          "cases": 14,
           "critical_negative_at_1": 0,
           "full_at_1": 7,
-          "full_at_3": 8,
-          "full_at_6": 8,
+          "full_at_3": 9,
+          "full_at_6": 10,
           "hard_negative_at_1": 0,
-          "hard_negative_at_6": 0,
+          "hard_negative_at_6": 1,
           "language_mismatches": 0,
-          "single_fact": 9,
+          "single_fact": 10,
           "single_fact_at_1": 7,
           "unanswerable": 2,
           "unanswerable_adjacent_topic_at_1": 0,
           "unanswerable_with_results": 2
         },
         "en": {
-          "all_spans_at_6": 12,
-          "answerable": 14,
+          "all_spans_at_6": 16,
+          "answerable": 18,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 11,
-          "any_at_3": 14,
-          "any_at_6": 14,
-          "any_span_at_6": 14,
-          "cases": 16,
+          "any_at_1": 15,
+          "any_at_3": 18,
+          "any_at_6": 18,
+          "any_span_at_6": 18,
+          "cases": 21,
           "critical_negative_at_1": 0,
-          "full_at_1": 9,
-          "full_at_3": 12,
-          "full_at_6": 12,
-          "hard_negative_at_1": 0,
-          "hard_negative_at_6": 4,
-          "language_mismatches": 0,
-          "single_fact": 11,
-          "single_fact_at_1": 9,
-          "unanswerable": 2,
-          "unanswerable_adjacent_topic_at_1": 0,
-          "unanswerable_with_results": 2
-        },
-        "vi": {
-          "all_spans_at_6": 26,
-          "answerable": 31,
-          "answerable_critical_negative_at_1": 0,
-          "any_at_1": 20,
-          "any_at_3": 27,
-          "any_at_6": 27,
-          "any_span_at_6": 30,
-          "cases": 37,
-          "critical_negative_at_1": 0,
-          "full_at_1": 18,
-          "full_at_3": 24,
-          "full_at_6": 26,
-          "hard_negative_at_1": 2,
+          "full_at_1": 12,
+          "full_at_3": 16,
+          "full_at_6": 16,
+          "hard_negative_at_1": 1,
           "hard_negative_at_6": 7,
           "language_mismatches": 0,
-          "single_fact": 26,
-          "single_fact_at_1": 18,
-          "unanswerable": 6,
+          "single_fact": 14,
+          "single_fact_at_1": 12,
+          "unanswerable": 3,
           "unanswerable_adjacent_topic_at_1": 0,
-          "unanswerable_with_results": 6
+          "unanswerable_with_results": 3
+        },
+        "vi": {
+          "all_spans_at_6": 30,
+          "answerable": 35,
+          "answerable_critical_negative_at_1": 0,
+          "any_at_1": 23,
+          "any_at_3": 30,
+          "any_at_6": 31,
+          "any_span_at_6": 34,
+          "cases": 42,
+          "critical_negative_at_1": 0,
+          "full_at_1": 21,
+          "full_at_3": 26,
+          "full_at_6": 30,
+          "hard_negative_at_1": 3,
+          "hard_negative_at_6": 8,
+          "language_mismatches": 0,
+          "single_fact": 29,
+          "single_fact_at_1": 21,
+          "unanswerable": 7,
+          "unanswerable_adjacent_topic_at_1": 0,
+          "unanswerable_with_results": 7
         }
       }
     }
   },
   "unanchored_accessible_urls": [],
   "unresolved_critical_source_urls": [],
-  "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808"
+  "workbook_sha256": "8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607"
 }

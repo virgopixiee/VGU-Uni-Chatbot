@@ -3,8 +3,10 @@ from datetime import date
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import MagicMock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import audit_sources
 from check_release import (
     accepted_manual_sources,
     current_source_report,
@@ -111,3 +113,33 @@ class ManualSourceChecks(unittest.TestCase):
                 {"url": "https://vgu.edu.vn/due-in-7d.pdf", "expires_on": "2026-12-30", "days_remaining": 7},
             ],
         )
+
+    def test_classify_pdf_handles_none_extract_text_page(self):
+        null_page = MagicMock()
+        null_page.extract_text.return_value = None
+        text_page = MagicMock()
+        text_page.extract_text.return_value = "Article 12. Taking Effect\napplies to Intake 2021 onwards"
+        reader = MagicMock()
+        reader.pages = [null_page, text_page]
+
+        with patch("audit_sources.shutil.which", return_value=None), patch(
+            "pypdf.PdfReader", return_value=reader
+        ):
+            state, digest = audit_sources.classify(
+                b"%PDF-1.4\n%",
+                "application/pdf",
+                200,
+                "https://vgu.edu.vn/doc.pdf",
+                expected=("Article 12. Taking Effect", "applies to Intake 2021 onwards"),
+            )
+            self.assertEqual(state, "accessible")
+            self.assertIsInstance(digest, str)
+
+            unmatched_state, _ = audit_sources.classify(
+                b"%PDF-1.4\n%",
+                "application/pdf",
+                200,
+                "https://vgu.edu.vn/doc.pdf",
+                expected=("Missing anchor",),
+            )
+            self.assertEqual(unmatched_state, "locator_unmatched")

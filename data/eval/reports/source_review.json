@@ -1,8 +1,8 @@
 {
-  "workbook_sha256": "eeb316efd6a02ca813a9fc84a1ac3cef5590ce3631f3de581b38bab31151e808",
+  "workbook_sha256": "8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607",
   "method": "Cumulative official-document and web text review since the comparison baseline. The source_reviewed_in_this_pass category includes the second audit and its continuations. No independent certification.",
   "counts": {
-    "source_reviewed_in_this_pass": 171
+    "source_reviewed_in_this_pass": 181
   },
   "groups": [
     {
@@ -3458,6 +3458,276 @@
         "frankfurt_uas_partner_and_recognition",
         "german_master_not_guaranteed",
         "cse_ects_transfer_receiving_decision"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_172_m4_sat_2026_thresholds",
+      "risk": "critical",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2026 supplementary round; Method 4 (closed)",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026",
+        "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
+      ],
+      "source_locator": "Section 3b, Method 4 supplementary application thresholds (SAT, ACT, IBD, A-Level, WACE/SACE, GED, International HS, TestAS)",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "VGU supplementary admissions notice 2026, Section 3b Method 4 table (SAT 1150, ACT 23, IBD 28, A-Level/WACE/Int'l HS 70%, GED 165, Digital TestAS 75, Paper TestAS 90); round closed 30/09/2026.",
+      "confirmed_claim_ids": [
+        "supplement_2026_m4_sat",
+        "supplement_2026_m4_act",
+        "supplement_2026_m4_ibd",
+        "supplement_2026_m4_alevel",
+        "supplement_2026_m4_wace_sace",
+        "supplement_2026_m4_ged",
+        "supplement_2026_m4_intl_hs",
+        "supplement_2026_m4_digital_testas",
+        "supplement_2026_m4_paper_testas"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_173_m4_scoring_rules_quota_2026",
+      "risk": "critical",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2026 undergraduate admissions cycle (CSE 7480101)",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
+        "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d"
+      ],
+      "source_locator": "M1/M4/M5 scoring rules, quota table (CSE 7480101), test fees, tie-breaker, and tuition reduction policy",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "VGU 2026 admissions instructions (nhaphoc-1) and CSE, SPE, AIP.pdf: CSE 7480101 quota 250, 29 M5 combos, M4 certificate conversion & component floors, 15.00/30 graduation exam floor, TestAS 105 EUR, ETEST 1,000,000 VND, M1 tie-breaker, and 25%/5% reductions.",
+      "confirmed_claim_ids": [
+        "cse_2026_intake_quota",
+        "admissions_m5_cse_29_combos",
+        "m4_alevel_conversion_rules",
+        "m4_testas_component_floor",
+        "m4_ged_component_floor",
+        "admission_2026_grad_exam_floor",
+        "admissions_test_fees_2026",
+        "m1_testas_tiebreaker_2026",
+        "tuition_reduction_25_5"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_174_m4_sat_scholarship_tiers",
+      "risk": "critical",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2026–2027 academic year undergraduate Merit and 4-year Full Merit (Decision 213/QĐ-ĐHVĐ)",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db",
+        "https://tuyensinh.vgu.edu.vn/hocbong"
+      ],
+      "source_locator": "Decision 213 Annex Arts. 3, 6–7, 9 (pp. 3, 5–7, 10) and hocbong Method 4 & 5 tables",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Visually verified signed Decision 213/QĐ-ĐHVĐ (pp. 3–7, 10) against tuyensinh.vgu.edu.vn/hocbong: M4/M5 Type A/B/C tiers, 2-year validity, Sem 2 GPA retention, and 4-year Full Merit route.",
+      "confirmed_claim_ids": [
+        "merit_213_m4_sat_tiers",
+        "merit_213_m4_act_tiers",
+        "merit_213_m4_ibd_tiers",
+        "merit_213_m4_alevel_wace_tiers",
+        "merit_213_m4_testas_tiers",
+        "merit_213_m4_ged_intl_tiers",
+        "merit_213_m5_thpt_tiers",
+        "merit_213_m4_2yr_validity",
+        "merit_213_sem2_retention",
+        "full_merit_2026_m4_route"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_175_historical_cutoffs_pre2026",
+      "risk": "critical",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2023–2025 intakes and 2026 main-round admission cutoff boundary",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026",
+        "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
+        "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026"
+      ],
+      "source_locator": "09/07/2026 main-round floor table (CSE 7480101); 2026 supplementary notice §3 boundary; nhaphoc-1",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Audited tuyensinh.vgu.edu.vn and vgu.edu.vn archives: 2023–2025 final CSE cutoffs and 2026 main-round final cutoffs are unpublished; 09/07/2026 notice publishes 2026 main-round application floors (PT1 75, PT2 7.85, PT5 19, PT4 SAT 1150) only.",
+      "confirmed_claim_ids": [
+        "cse_pre2026_final_cutoff_unpublished",
+        "main_2026_diem_san_floors",
+        "supplement_2026_m5_threshold"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_176_admissions_cutoffs_m4_guide",
+      "risk": "critical",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2026 supplementary thresholds and 2023–2026 cutoff scope comparison",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026",
+        "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
+        "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026"
+      ],
+      "source_locator": "2026 supplementary §3a–b; nhaphoc-1 CSE quota & M4 rules; 09/07/2026 main-round cutoff boundary",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Synthesizes verified 2026 supplementary CSE M2/M4/M5 thresholds, 2026 CSE quota (250) and 15.00/30 graduation exam floor, and 2023–2025 / 2026 main-round cutoff boundary from cse_049, cse_160, cse_172, cse_173, and cse_175 (checked 2026-12-16).",
+      "confirmed_claim_ids": [
+        "supplement_2026_m5_threshold",
+        "supplement_2026_m2_threshold",
+        "supplement_2026_m4_digital_testas",
+        "supplement_2026_m4_paper_testas",
+        "supplement_2026_m4_sat",
+        "supplement_2026_m4_act",
+        "supplement_2026_m4_ibd",
+        "supplement_2026_m4_alevel",
+        "supplement_2026_m4_wace_sace",
+        "supplement_2026_m4_ged",
+        "supplement_2026_m4_intl_hs",
+        "cse_2026_intake_quota",
+        "admission_2026_grad_exam_floor",
+        "cse_pre2026_final_cutoff_unpublished"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_177_academic_leave_transfer",
+      "risk": "standard",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2022 General Examination Regulation (Decision 20/QĐ-ĐHVĐ)",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      ],
+      "source_locator": "PDF pp. 23–24 (doc pp. 22–23), Article 27, Temporary Suspension, Withdrawal of Studies and Program Transfer",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Decision 20/QĐ-ĐHVĐ Art. 27 (PDF pp. 23–24): up to 4 semesters temporary suspension via ASA to Presidential Board, >= 1 week resumption notice, 1 program transfer during standard period, and deregistration clearance.",
+      "confirmed_claim_ids": [
+        "ger_suspension_max_4_semesters",
+        "ger_resumption_notice_1_week",
+        "ger_program_transfer_once",
+        "ger_deregistration_clearance"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_178_transcripts_diploma_supplement",
+      "risk": "standard",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2022 General Examination Regulation (Decision 20/QĐ-ĐHVĐ)",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      ],
+      "source_locator": "PDF pp. 24–26, Articles 29–31, Degree Certificate, Transcript of Records, Diploma Supplement, Loss/Duplicates, Inspection",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Decision 20/QĐ-ĐHVĐ Arts. 29–31 (PDF pp. 24–26): bilingual EN/VI Final Transcript & Diploma Supplement, originals issued once (re-issued only on issuer error), Examination Office duplicates if lost, leaving-without-degree transcript, and 1-year exam inspection.",
+      "confirmed_claim_ids": [
+        "ger_bilingual_transcript_diploma",
+        "ger_originals_issued_once",
+        "ger_lost_duplicates_exam_office",
+        "ger_exam_inspection_1_year"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_179_graduation_clearance_checklist",
+      "risk": "standard",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "Decision 20/QĐ-ĐHVĐ and Decision 40/QĐ-ĐHVĐ (Intake 2021 onwards)",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
+        "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833"
+      ],
+      "source_locator": "Decision 20 PDF pp. 21–22 (Arts. 25.1, 26.6–7); Decision 40 PDF pp. 6–8 (Arts. 8.4–5, 9, 12)",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "Decision 20 Arts. 25.1 & 26.6–7 (PDF pp. 21–22) and Decision 40 Arts. 8.4–5, 9 & 12 (PDF pp. 6–8): 5-unit graduation clearance, colloquium, max 1 thesis repeat, and thesis submission package (3+1 hard-bound + 1 electronic copy).",
+      "confirmed_claim_ids": [
+        "ger_five_unit_clearance",
+        "cse_thesis_submission_package",
+        "cse_thesis_repeat_once"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_180_student_id_card_replacement",
+      "risk": "informational",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "2024–2025 service fee schedule (Decision 141/QĐ-ĐHVĐ-BQLKTX)",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4"
+      ],
+      "source_locator": "PDF p. 6 (doc p. 5), §2.4 Replacement Card Fee (Notice 20/TB-ĐHVĐ)",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "VGU 2024–2025 Dormitory/Service Fee PDF §2.4 (Notice 20/TB-ĐHVĐ): Student Card replacement 100,000 VND/card, Card Strap 50,000 VND/strap, ASA Room 218 contact and hours.",
+      "confirmed_claim_ids": [
+        "student_id_card_replacement_fee",
+        "student_id_card_asa_contact"
+      ],
+      "independent_review": false
+    },
+    {
+      "group_id": "cse_181_exchange_daad_wus_funding",
+      "risk": "standard",
+      "status": "source_reviewed_in_this_pass",
+      "scope": "Published VGU scholarship reference (hocbong) & Decision 213 Art. 10",
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
+      "source_urls": [
+        "https://tuyensinh.vgu.edu.vn/hocbong",
+        "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db"
+      ],
+      "source_locator": "hocbong DAAD Type 2 & WUS tabs; Decision 213 PDF p. 11, Annex Art. 10.1–10.2",
+      "source_checked_at": "2026-12-16",
+      "review_evidence": "tuyensinh.vgu.edu.vn/hocbong DAAD Type 2 (775 EUR airfare, 650 EUR/month, 6-12 months, 20% cap, IELTS 6.0 <= 2 yrs) & WUS (1,000 EUR/student, 18 awards, Years 2-4); Decision 213 Art. 10 (p. 11) stackability with Talent Scholarship.",
+      "confirmed_claim_ids": [
+        "daad_type2_exchange_stipend",
+        "wus_hmwevl_grant_1000",
+        "merit_213_daad_wus_stackability"
       ],
       "independent_review": false
     }
