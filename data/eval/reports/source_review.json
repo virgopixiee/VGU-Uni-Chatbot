@@ -1,5 +1,5 @@
 {
-  "workbook_sha256": "f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a",
+  "workbook_sha256": "66713879b8c393d6ca5791aaa1e78d2339ce5e45769994ad07966b65babc828a",
   "method": "Cumulative official-document and web text review since the comparison baseline. The source_reviewed_in_this_pass category includes the second audit and its continuations. No independent certification.",
   "counts": {
     "source_reviewed_in_this_pass": 188
@@ -570,7 +570,11 @@
       "risk": "critical",
       "status": "source_reviewed_in_this_pass",
       "scope": null,
-      "translations_changed": [],
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc",
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270"
@@ -2745,7 +2749,11 @@
       "risk": "informational",
       "status": "source_reviewed_in_this_pass",
       "scope": null,
-      "translations_changed": [],
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
@@ -2932,7 +2940,11 @@
       "risk": "informational",
       "status": "source_reviewed_in_this_pass",
       "scope": null,
-      "translations_changed": [],
+      "translations_changed": [
+        "en",
+        "vi",
+        "de"
+      ],
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
@@ -3881,5 +3893,21 @@
       "locator": "Guidelines for academic documents registration",
       "finding": "The Examination Office identifies transcript, language letter and academic completion documents and links the Student Form guide. The downstream form article was not available in the text reader. Request steps remain an expansion item."
     }
-  ]
+  ],
+  "scope_amendment": {
+    "previous_workbook_sha256": "f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a",
+    "date": "2026-12-18",
+    "method": "Compared every cell. Only scope guidance appended in nine answers. Existing claim anchors, source checks and dates carried forward unchanged. No new manual verification or independent approval.",
+    "rows": [
+      "cse_033_purpose_vi",
+      "cse_033_purpose_en",
+      "cse_033_purpose_de",
+      "cse_141_curriculum_overview_vi",
+      "cse_141_curriculum_overview_en",
+      "cse_141_curriculum_overview_de",
+      "cse_148_module_directory_vi",
+      "cse_148_module_directory_en",
+      "cse_148_module_directory_de"
+    ]
+  }
 }
