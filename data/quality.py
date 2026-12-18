@@ -3,6 +3,7 @@ from collections import defaultdict
 from datetime import date, timedelta
 from decimal import Decimal, InvalidOperation
 import json
+from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
@@ -407,4 +408,306 @@ def quality_issues(corpus, groups, today=None):
         for pattern in (r"[\w.+-]+@[\w.-]+\.\w+", r"\b\d{2}CSE\d{3}\b"):
             if len({tuple(sorted(set(re.findall(pattern, r["answer"], re.I)))) for r in rows}) > 1:
                 issues["translation_tokens"].append(gid)
+    for kind, entries in formatting_contract_issues(corpus, groups).items():
+        issues[kind].extend(entries)
     return dict(issues)
+
+
+_CONTRACT_SENTENCE_ABBR_RE = re.compile(
+    r"\b(?:B\.Sc|M\.Sc|Arts?|e\.g|i\.e|etc|No|Dr|Prof|bzw|z\.B|u\.a|d\.h|ca|Abs|Nr|TP\.HCM)\.",
+    re.I,
+)
+_CONTRACT_URL_RE = re.compile(r'https?://[^\s<>"]+', re.I)
+_MOJIBAKE_RE = re.compile(
+    r"(?:Ã[\x80-\xbf]|Â[\x80-\xbf]|â€[™œž”•–—]|Ä‘|Æ°|á»[\x80-\xbf]|áº[\x80-\xbf]|[\x00-\x08\x0b\x0c\x0e-\x1f])"
+)
+_STOPWORDS = frozenset({
+    "a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "in", "is", "it",
+    "of", "on", "or", "that", "the", "this", "to", "with",
+    "các", "của", "cho", "có", "được", "là", "một", "này", "trong", "tại", "và", "với",
+    "als", "am", "an", "auf", "bei", "das", "der", "die", "ein", "eine", "für", "im",
+    "in", "ist", "mit", "oder", "sind", "und", "von", "zu", "zum", "zur",
+})
+_UNIT_OR_PERIOD_RE = re.compile(
+    r"(?:VND|VNĐ|đồng|EUR|€|kWh|ECTS|CP|IELTS|TestAS|SAT|ACT|IBD|GED|A4(?:\s*page|\s*-\s*Seite)?|"
+    r"trang\s*A4|\d+\s*[–-]\s*\d+\s*k\b|\d+\s*k\b|"
+    r"semester|semesters|học\s*kỳ|kỳ|month|months|tháng|Monat(?:e|en)?|"
+    r"year|years|năm|Jahr(?:e|en)?|day|days|ngày|Tag(?:e|en)?|"
+    r"week|weeks|tuần|Woche(?:n)?|hour|hours|giờ|Stunde(?:n)?|"
+    r"card|thẻ|Karte|strap|dây|Band|meal|suất|Mahlzeit|%|percent|phần\s*trăm|Prozent)",
+    re.I,
+)
+_TUITION_MENTION_RE = re.compile(r"\b(?:tuition|học\s*phí|studiengebühr\w*)\b", re.I)
+_TUITION_PERIOD_RE = re.compile(
+    r"(?:\b(?:semester|semesters|month|months|course|courses|one-time|"
+    r"học\s*kỳ|kỳ|tháng|một\s*lần|"
+    r"Semester|Monat(?:e|en)?|einmalig)\b|"
+    r"(?:per\s+year|a\s+year|/\s*year|\b\d+\s+years?\b|for\s+(?:the\s+|one\s+)?year\b|"
+    r"mỗi\s+năm|hàng\s+năm|cả\s+năm|/\s*năm|\b\d+\s+năm\b|"
+    r"pro\s+Jahr|\b\d+\s+Jahre\b|für\s+ein\s+Jahr\b)|"
+    r"per\s+student|/\s*sinh\s*viên|pro\s+(?:Person|Studierende\w*|Student\w*))",
+    re.I,
+)
+_CRITICAL_YEAR_RE = re.compile(r"\b(2025|2026|2027)\b")
+_SCOPE_QUALIFIER_RE = re.compile(
+    r"(?:intake|cohort|khóa|năm\s*học|academic\s*year|Jahrgang|Studienjahr|round|đợt|Runde|"
+    r"supplement|bổ\s*sung|Nachrück|closing|deadline|hạn|Frist|until|before|from|từ|trước|ab|bis|"
+    r"202\d[–-]202\d|decision|quyết\s*định|beschluss|notice|thông\s*báo|mitteilung|annex|phụ\s*lục|anhang|"
+    r"regulation|quy\s*chế|ordnung|schedule|biểu\s*phí|tarif|in\s+202\d|năm\s+202\d|für\s+202\d|im\s+Jahr\s+202\d)",
+    re.I,
+)
+_BARE_AFFIRMATIVE_RE = re.compile(r"^(?:Yes\.?|Có\.?|Ja\.?)(?:\s|$)", re.I)
+_VI_EXISTENTIAL_CO_RE = re.compile(
+    r"^Có\s+(?:lộ\s+trình|thể|chương\s+trình|các|những|một|nhiều|sẵn|cơ\s+hội|khả\s+năng|quy\s+định|lựa\s+chọn)\b"
+)
+_GUARANTEE_PHRASE_RE = re.compile(
+    r"(?:100%\s*guaranteed|guaranteed\s+admission|chắc\s*chắn\s*đậu|chắc\s*chắn\s*trúng\s*tuyển|"
+    r"bảo\s*đảm\s*trúng\s*tuyển|garantiert|100%\s*sicher)",
+    re.I,
+)
+_NEGATION_PREFIX_RE = re.compile(
+    r"\b(?:not|never|no|cannot|can't|without|not\s+a|không|không\s+thể|chưa|chẳng|"
+    r"nicht|kein|keine|keinen|keiner|nie|niemals|ohne)\b",
+    re.I,
+)
+_DIRECT_NEG_OBJ_RE = re.compile(r"^\s+(?:kein\w*|no|none|nothing|never)\b", re.I)
+
+
+def _split_contract_sentences(text):
+    s = _CONTRACT_URL_RE.sub("URL", text or "")
+    s = _CONTRACT_SENTENCE_ABBR_RE.sub(lambda m: m.group(0).replace(".", "<DOT>"), s)
+    s = re.sub(r"(?<=\d)\.(?=\d)", "<DOT>", s)
+    return [part.strip() for part in re.split(r"(?<=[.!?])\s+|\n+", s) if part.strip()]
+
+
+def formatting_contract_issues(corpus, groups):
+    """Detect formatting, encoding, link, unit/date, bare-guarantee, and serialization defects."""
+    issues = defaultdict(list)
+    for rid, row in corpus.items():
+        answer = row.get("answer") or ""
+        question = row.get("question") or ""
+        note = row.get("note") or ""
+        scope = row.get("applicable_scope") or ""
+
+        # 1. repeated_sentence
+        parts = _split_contract_sentences(answer)
+        norm_parts = [normalized(p) for p in parts]
+        token_sets = [
+            [tok for tok in np.split() if tok not in _STOPWORDS]
+            for np in norm_parts
+        ]
+        repeated = False
+        for i in range(len(parts)):
+            if len(norm_parts[i].split()) < 4:
+                continue
+            for j in range(i + 1, len(parts)):
+                if len(norm_parts[j].split()) < 4:
+                    continue
+                if norm_parts[i] == norm_parts[j]:
+                    repeated = True
+                    break
+                si, sj = set(token_sets[i]), set(token_sets[j])
+                if si and sj and (len(si & sj) / len(si | sj)) >= 0.90:
+                    repeated = True
+                    break
+            if repeated:
+                break
+        if repeated:
+            issues["repeated_sentence"].append(rid)
+
+        # 2. encoding_defect
+        if any("\ufffd" in txt or _MOJIBAKE_RE.search(txt) for txt in (question, answer, note, scope)):
+            issues["encoding_defect"].append(rid)
+
+        # 3. broken_markdown_or_link
+        broken_link = False
+        for field_val in (row.get("source"), row.get("secondary_source")):
+            if isinstance(field_val, str) and field_val:
+                if field_val.startswith("http://") or NON_CANONICAL_LOCALE_RE.search(field_val):
+                    broken_link = True
+                if re.search(r"[,;:!?]\s*$|\s", field_val):
+                    broken_link = True
+        if "http://" in answer.lower() or NON_CANONICAL_LOCALE_RE.search(answer):
+            broken_link = True
+        if answer.count("[") != answer.count("]") or answer.count("(") != answer.count(")"):
+            broken_link = True
+        if re.search(r"\[[^\]]*\]\(\s*\)|\[[^\]]*\]\([^)\n]*[.,;:!?]\)", answer):
+            broken_link = True
+        try:
+            claims = json.loads(row.get("claim_evidence") or "[]")
+        except (ValueError, TypeError):
+            claims = []
+        if isinstance(claims, list):
+            for c in claims:
+                if isinstance(c, dict) and isinstance(c.get("url"), str) and c["url"]:
+                    cu = c["url"]
+                    if cu.startswith("http://") or NON_CANONICAL_LOCALE_RE.search(cu) or re.search(r"[,;:!?]\s*$|\s", cu):
+                        broken_link = True
+        if broken_link:
+            issues["broken_markdown_or_link"].append(rid)
+
+        # 4. unqualified_date_or_unit
+        has_fee_claim = isinstance(claims, list) and any(
+            isinstance(c, dict) and isinstance(c.get("value"), (int, float))
+            and isinstance(c.get("unit"), str)
+            and any(tok in c["unit"].upper() for tok in ("VND", "EUR", "ĐỒNG"))
+            for c in claims
+        )
+        unqualified = False
+        stripped_ans = _CONTRACT_URL_RE.sub(" ", answer)
+        has_large_amount = bool(
+            re.search(
+                r"(?<![\d.])\d{1,3}(?:[.,]\d{3})+(?!\d)|\b\d+\s*(?:VND|VNĐ|EUR|đồng)\b|(?:VND|VNĐ|EUR)\s*\d+",
+                stripped_ans,
+                re.I,
+            )
+        )
+        if row.get("scope_type") in {"intake", "historical", "academic_year"} or has_fee_claim:
+            if (has_fee_claim or (row.get("category") in {"tuition", "scholarship"} and has_large_amount)) and not _UNIT_OR_PERIOD_RE.search(stripped_ans):
+                unqualified = True
+        if (row.get("category") == "tuition" or row.get("scope_type") == "intake") and _TUITION_MENTION_RE.search(stripped_ans):
+            if (has_fee_claim or has_large_amount) and not _TUITION_PERIOD_RE.search(stripped_ans):
+                unqualified = True
+        if row.get("risk_level") == "critical" and _CRITICAL_YEAR_RE.search(answer):
+            if not scope.strip() and not _SCOPE_QUALIFIER_RE.search(answer):
+                unqualified = True
+        if unqualified:
+            issues["unqualified_date_or_unit"].append(rid)
+
+        # 5. unsupported_guarantee
+        guarantee_hit = False
+        stripped_start = answer.strip()
+        if (
+            row.get("verification_status") == "CONDITIONAL"
+            and _BARE_AFFIRMATIVE_RE.match(stripped_start)
+            and not _VI_EXISTENTIAL_CO_RE.match(stripped_start)
+        ):
+            guarantee_hit = True
+        if not guarantee_hit:
+            for sent in parts:
+                m = _GUARANTEE_PHRASE_RE.search(sent)
+                if m:
+                    clause_prefix = re.split(r"[,;:]", sent[:m.start()])[-1]
+                    if not _NEGATION_PREFIX_RE.search(clause_prefix) and not _DIRECT_NEG_OBJ_RE.match(sent[m.end():]):
+                        guarantee_hit = True
+                        break
+        if guarantee_hit:
+            issues["unsupported_guarantee"].append(rid)
+
+        # 6. serialized_page_loss (serving languages en, vi)
+        if row.get("language") in {"en", "vi"}:
+            lines = [question.strip(), answer.strip(), f"Topic: {(row.get('category') or '').replace('_', ' ')}"]
+            year_val = row.get("year")
+            if year_val:
+                year_str = str(int(year_val)) if isinstance(year_val, float) and year_val.is_integer() else str(year_val).strip()
+                lines.append(f"Applies to: {year_str}")
+            else:
+                year_str = ""
+            status_val = (row.get("status") or "").lower()
+            if status_val == "needs_confirmation" or "confirm" in note.lower():
+                lines.append(f"Note: {note.strip() or 'Not confirmed. Check with VGU.'}")
+            page_text = "\n".join(lines)
+            if not question.strip() or not answer.strip():
+                issues["serialized_page_loss"].append(rid)
+            elif year_str and year_str not in page_text:
+                issues["serialized_page_loss"].append(rid)
+            elif row.get("verification_status") == "CONDITIONAL":
+                if status_val != "needs_confirmation" or not note.strip() or note.strip() not in page_text:
+                    issues["serialized_page_loss"].append(rid)
+
+    return dict(issues)
+
+
+_CLAIM_STATE_REQUIRED_FIELDS = {
+    "claim_key", "dependent_group_ids", "base_claim_key", "language", "languages_present",
+    "subject", "value", "unit", "operator", "intake_or_term", "method", "round",
+    "effective_period", "exception", "evidence_type", "url", "section",
+    "supporting_text_fingerprint", "observed_date", "next_check", "resolution",
+    "derived_claims", "blocking_reasons",
+}
+_VALID_RESOLUTIONS = {"supported", "known_uncertainty", "unavailable"}
+
+
+def validate_claim_state(corpus, claim_state_path):
+    """Validate that claim_state.jsonl maps 1:1 to structured workbook claims and invariants."""
+    path = Path(claim_state_path)
+    if not path.exists():
+        return {"claim_state_mismatch": [f"missing:{path}"]}
+
+    expected_groups = defaultdict(set)
+    expected_langs = defaultdict(set)
+    for row in corpus.values():
+        try:
+            claims = json.loads(row.get("claim_evidence") or "[]")
+        except (ValueError, TypeError):
+            continue
+        if not isinstance(claims, list):
+            continue
+        for claim in claims:
+            if isinstance(claim, dict) and isinstance(claim.get("claim_id"), str) and claim["claim_id"]:
+                cid = claim["claim_id"]
+                expected_groups[cid].add(row["group_id"])
+                expected_langs[cid].add(row["language"])
+
+    records = []
+    mismatches = []
+    try:
+        raw_lines = [line for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+        for idx, line in enumerate(raw_lines, start=1):
+            rec = json.loads(line)
+            if not isinstance(rec, dict):
+                mismatches.append(f"line_{idx}_not_object")
+                continue
+            records.append(rec)
+    except (OSError, ValueError) as exc:
+        return {"claim_state_mismatch": [f"parse_error:{exc}"]}
+
+    keys = [rec.get("claim_key") for rec in records]
+    if any(not isinstance(k, str) or not k for k in keys):
+        mismatches.append("missing_claim_key")
+    if len(set(keys)) != len(keys):
+        mismatches.append("duplicate_claim_keys")
+    if keys != sorted(k for k in keys if isinstance(k, str)):
+        mismatches.append("unsorted_claim_keys")
+
+    by_key = {rec["claim_key"]: rec for rec in records if isinstance(rec.get("claim_key"), str)}
+    missing_from_file = sorted(set(expected_groups) - set(by_key))
+    extra_in_file = sorted(set(by_key) - set(expected_groups))
+    if missing_from_file:
+        mismatches.extend(f"missing_claim:{k}" for k in missing_from_file)
+    if extra_in_file:
+        mismatches.extend(f"extra_claim:{k}" for k in extra_in_file)
+
+    for key, rec in sorted(by_key.items()):
+        if not (_CLAIM_STATE_REQUIRED_FIELDS <= set(rec)):
+            mismatches.append(f"missing_fields:{key}")
+            continue
+        res = rec.get("resolution")
+        reasons = rec.get("blocking_reasons")
+        if res not in _VALID_RESOLUTIONS or not isinstance(reasons, list):
+            mismatches.append(f"invalid_resolution:{key}")
+            continue
+        if res == "unavailable" and not reasons:
+            mismatches.append(f"unavailable_without_blocking_reasons:{key}")
+        if res == "supported" and reasons:
+            mismatches.append(f"supported_with_blocking_reasons:{key}")
+        if key in expected_groups:
+            if sorted(rec.get("dependent_group_ids") or []) != sorted(expected_groups[key]):
+                mismatches.append(f"dependent_groups_mismatch:{key}")
+            if sorted(rec.get("languages_present") or []) != sorted(expected_langs[key]):
+                mismatches.append(f"languages_mismatch:{key}")
+        base_key = rec.get("base_claim_key")
+        if base_key is not None:
+            base_rec = by_key.get(base_key)
+            if base_rec is None:
+                mismatches.append(f"missing_base_claim:{key}:{base_key}")
+            elif base_rec.get("resolution") in {"unavailable", "known_uncertainty"}:
+                if res != "unavailable" or f"base_claim_blocked:{base_key}" not in reasons:
+                    mismatches.append(f"unblocked_derived_claim:{key}:{base_key}")
+        for derived in rec.get("derived_claims") or []:
+            dkey = derived.get("claim_key") if isinstance(derived, dict) else None
+            drec = by_key.get(dkey) if dkey else None
+            if not drec or drec.get("base_claim_key") != key:
+                mismatches.append(f"derived_claim_mismatch:{key}:{dkey}")
+
+    return {"claim_state_mismatch": mismatches} if mismatches else {}

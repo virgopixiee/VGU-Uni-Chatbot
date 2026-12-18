@@ -26,7 +26,9 @@ for _path in (str(REPO_ROOT), str(DATA_DIR)):
 from backend.config import load_settings
 import evaluate_answers
 from scripts import build_pages
-from validate import WORKBOOK, read_cases, read_corpus
+from validate import (
+    WORKBOOK, binary_sha256, canonical_text_sha256, read_cases, read_corpus, write_text_lf,
+)
 
 CROSS_YEAR_AUDIT_PATH = DATA_DIR / "eval" / "cross_year_live_audit.jsonl"
 REPORTS_DIR = DATA_DIR / "eval" / "reports"
@@ -267,8 +269,7 @@ def check_pages_parity(pages_path: Path | None = None, rebuild: bool = False) ->
 
     expected_pages, en_vi_count = _expected_pages_from_workbook()
     if rebuild:
-        pages_path.parent.mkdir(parents=True, exist_ok=True)
-        pages_path.write_text(json.dumps(expected_pages, ensure_ascii=False, indent=2), encoding="utf-8")
+        write_text_lf(pages_path, json.dumps(expected_pages, ensure_ascii=False, indent=2) + "\n")
 
     exists = pages_path.exists()
     actual_pages: list[dict[str, Any]] = []
@@ -380,8 +381,9 @@ def capture_jsonl_suite(
         "suite": suite_name,
         "model": model,
         "server_status": server_status,
-        "corpus_sha256": sha256(WORKBOOK.read_bytes()).hexdigest(),
-        "fixture_sha256": sha256(fixture_path.read_bytes()).hexdigest(),
+        "corpus_sha256": binary_sha256(WORKBOOK),
+        "fixture_sha256": binary_sha256(fixture_path),
+        "canonical_fixture_sha256": canonical_text_sha256(fixture_path),
         "records": records,
     }
 
@@ -563,6 +565,7 @@ def _summarize_capture_counts(report: dict[str, Any]) -> dict[str, Any]:
         "invalid_citations": sum(len(r.get("invalid_citations", [])) for r in records),
         "corpus_sha256": report.get("corpus_sha256"),
         "fixture_sha256": report.get("fixture_sha256"),
+        "canonical_fixture_sha256": report.get("canonical_fixture_sha256"),
         "grades_fabricated": False,
     }
 
@@ -642,11 +645,7 @@ def main(argv: list[str] | None = None) -> int:
                 out_path = resolve_capture_output_path(
                     args.capture_output, suite, len(suites) > 1, timestamp
                 )
-                out_path.parent.mkdir(parents=True, exist_ok=True)
-                out_path.write_text(
-                    json.dumps(report, ensure_ascii=False, indent=2) + "\n",
-                    encoding="utf-8",
-                )
+                write_text_lf(out_path, json.dumps(report, ensure_ascii=False, indent=2) + "\n")
                 saved_paths.append(str(out_path))
         output = {
             "mode": "dry_run",
@@ -688,8 +687,7 @@ def main(argv: list[str] | None = None) -> int:
         for suite in suites:
             report = capture_suite(args.url, resolved_model, suite)
             out_path = resolve_capture_output_path(capture_target, suite, len(suites) > 1, timestamp)
-            out_path.parent.mkdir(parents=True, exist_ok=True)
-            out_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            write_text_lf(out_path, json.dumps(report, ensure_ascii=False, indent=2) + "\n")
             summary = _summarize_capture_counts(report)
             summary["output_path"] = str(out_path)
             saved_summaries.append(summary)
@@ -698,8 +696,7 @@ def main(argv: list[str] | None = None) -> int:
             for suite in suites:
                 report = capture_suite(local_url, resolved_model, suite)
                 out_path = resolve_capture_output_path(capture_target, suite, len(suites) > 1, timestamp)
-                out_path.parent.mkdir(parents=True, exist_ok=True)
-                out_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                write_text_lf(out_path, json.dumps(report, ensure_ascii=False, indent=2) + "\n")
                 summary = _summarize_capture_counts(report)
                 summary["output_path"] = str(out_path)
                 saved_summaries.append(summary)

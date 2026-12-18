@@ -10,7 +10,10 @@ from pathlib import Path
 import re
 
 from evaluate import evaluate, load_pages
-from validate import normalized, DATA, SUITES, WORKBOOK, read_corpus, read_cases, strict_issues, validate_evaluation
+from validate import (
+    DATA, SUITES, WORKBOOK, binary_sha256, canonical_text_sha256, normalized,
+    read_cases, read_corpus, strict_issues, validate_evaluation, write_text_lf,
+)
 
 BAD_SOURCE_STATES = {"missing", "unavailable", "unexpected_destination", "redirect_limit", "locator_unmatched"}
 _SENTENCE_ABBR_RE = re.compile(
@@ -387,8 +390,12 @@ def release(capture_path=None, grades_path=None, today=None):
     if today is None:
         issues = strict_issues(corpus, groups)
     else:
-        from quality import quality_issues
+        from quality import quality_issues, validate_claim_state
         issues = quality_issues(corpus, groups, today=today)
+        claim_state_path = DATA / "eval" / "claim_state.jsonl"
+        if claim_state_path.exists():
+            for kind, entries in validate_claim_state(corpus, claim_state_path).items():
+                issues.setdefault(kind, []).extend(entries)
     fixtures = {suite: DATA/"eval"/f"{suite}.jsonl" for suite in SUITES}
     cases = {k: read_cases(k) if p.exists() else [] for k, p in fixtures.items()}
     measured = {suite: evaluate(corpus, rows, bundle) for suite, rows in cases.items() if rows}
@@ -438,7 +445,7 @@ def release(capture_path=None, grades_path=None, today=None):
         and sum(c["language"] == lang and c["answerability"] == "unanswerable" and c.get("critical") for c in holdout) >= 25
         for lang in bundle[2])
     holdout_attestation = DATA/"eval/holdout-review.json"
-    fixture_digest = lambda p: sha256(p.read_bytes()).hexdigest()
+    fixture_digest = lambda p: binary_sha256(p)
     workbook_hash = fixture_digest(WORKBOOK)
     holdout_hash = fixture_digest(fixtures["holdout"]) if fixtures["holdout"].exists() else None
     attestation = json.loads(holdout_attestation.read_text()) if holdout_attestation.exists() else {}
@@ -565,6 +572,9 @@ def release(capture_path=None, grades_path=None, today=None):
     }
     return {"workbook_sha256": workbook_hash,
             "hashes": {k: fixture_digest(p) for k,p in fixtures.items() if p.exists()},
+            "canonical_hashes": {k: canonical_text_sha256(p) for k,p in fixtures.items() if p.exists()},
+            "source_anchors_sha256": fixture_digest(anchors_path) if anchors_path.exists() else None,
+            "canonical_source_anchors_sha256": canonical_text_sha256(anchors_path) if anchors_path.exists() else None,
             "rows": len(corpus), "groups": len(groups), "reviewed_rows": sum(bool(r["review_evidence"]) for r in corpus.values()),
             "status": "passed" if all(gates.values()) else "blocked", "gates": gates,
             "end_to_end": answers, "independent_holdout": independent,
@@ -600,6 +610,7 @@ def main():
     parser.add_argument("--output", type=Path)
     parser.add_argument("--capture", type=Path)
     parser.add_argument("--grades", type=Path)
+    parser.add_argument("--no-coverage", action="store_true")
     args = parser.parse_args()
     if bool(args.capture) != bool(args.grades):
         parser.error("--capture and --grades must be used together")
@@ -607,20 +618,21 @@ def main():
     compact = compact_report(report)
     body = json.dumps(compact, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     if args.output:
-        args.output.write_text(body, encoding="utf-8")
+        write_text_lf(args.output, body)
         details_body = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
-        args.output.with_name("release_details.json").write_text(details_body, encoding="utf-8")
-        _, groups = read_corpus()
-        cases = {
-            suite: read_cases(suite) if (DATA / "eval" / f"{suite}.jsonl").exists() else []
-            for suite in SUITES
-        }
-        serving_languages = tuple(report.get("development_composition", {}).keys()) or ("en", "vi")
-        coverage_body = json.dumps(
-            build_coverage_report(report, cases, groups, serving_languages),
-            ensure_ascii=False, indent=2,
-        ) + "\n"
-        (DATA / "eval" / "reports" / "coverage.json").write_text(coverage_body, encoding="utf-8")
+        write_text_lf(args.output.with_name("release_details.json"), details_body)
+        if not args.no_coverage:
+            _, groups = read_corpus()
+            cases = {
+                suite: read_cases(suite) if (DATA / "eval" / f"{suite}.jsonl").exists() else []
+                for suite in SUITES
+            }
+            serving_languages = tuple(report.get("development_composition", {}).keys()) or ("en", "vi")
+            coverage_body = json.dumps(
+                build_coverage_report(report, cases, groups, serving_languages),
+                ensure_ascii=False, indent=2,
+            ) + "\n"
+            write_text_lf(DATA / "eval" / "reports" / "coverage.json", coverage_body)
         print(report["status"], report["gates"])
     else:
         print(body, end="")

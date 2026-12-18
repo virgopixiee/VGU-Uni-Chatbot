@@ -17,12 +17,14 @@ from evaluate_answers import extract_invalid_citations, summarize
 from quality import (
     calculation_valid,
     claim_source_allowed,
+    formatting_contract_issues,
     has_numeric_drift,
     is_non_localized_note,
     parse_date,
     quality_issues,
+    validate_claim_state,
 )
-from validate import normalized, read_cases, read_corpus, validate_evaluation, validate_item
+from validate import DATA, has_ambiguous_span_match, normalized, read_cases, read_corpus, validate_evaluation, validate_item
 
 
 def _make_clean_group(gid="cse_999_sample", today=date(2026, 12, 16)):
@@ -450,6 +452,150 @@ class QualityTests(unittest.TestCase):
             for case in read_cases(suite):
                 with self.subTest(suite=suite, query_id=case["query_id"]):
                     self.assertIsNone(is_prompt_guard_flagged(case["question"]))
+
+    def test_formatting_contract_issues_mutations_and_non_blocking_signals(self):
+        today = date(2026, 12, 16)
+        corpus, groups = _make_clean_group(today=today)
+        self.assertEqual(formatting_contract_issues(corpus, groups), {})
+
+        # Real workbook passes formatting_contract_issues cleanly with zero false positives on unit/heading/length rules
+        real_corpus, real_groups = read_corpus()
+        self.assertEqual(formatting_contract_issues(real_corpus, real_groups), {})
+        self.assertIn("cse_180_student_id_card_replacement_en", real_corpus)
+        self.assertIn("cse_139_print_copy_scan_en", real_corpus)
+        self.assertIn("cse_162_canteen_budget_en", real_corpus)
+        self.assertGreater(len(real_corpus["cse_141_curriculum_overview_en"]["answer"]), 900)
+        self.assertIn("#", real_corpus["cse_141_curriculum_overview_en"]["answer"])
+        self.assertIn("#", real_corpus["cse_144_program_partners_overview_en"]["answer"])
+        self.assertGreater(len(real_corpus["cse_066_academic_en"]["question"]), 150)
+
+        # 1. repeated_sentence
+        c_rep, g_rep = _make_clean_group(today=today)
+        c_rep["cse_999_sample_en"]["answer"] = (
+            "For 2026, the sample fee is 43,700,000 VND for two semesters. "
+            "For 2026, the sample fee is 43,700,000 VND for two semesters."
+        )
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_rep, g_rep)["repeated_sentence"])
+
+        # 2. encoding_defect
+        for field in ("question", "answer", "note", "applicable_scope"):
+            with self.subTest(encoding_field=field):
+                c_enc, g_enc = _make_clean_group(today=today)
+                c_enc["cse_999_sample_en"][field] = "Broken \ufffd text"
+                self.assertIn("cse_999_sample_en", formatting_contract_issues(c_enc, g_enc)["encoding_defect"])
+        c_moj, g_moj = _make_clean_group(today=today)
+        c_moj["cse_999_sample_en"]["answer"] += " Ã©"
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_moj, g_moj)["encoding_defect"])
+
+        # 3. broken_markdown_or_link
+        c_http, g_http = _make_clean_group(today=today)
+        c_http["cse_999_sample_en"]["answer"] += " See http://vgu.edu.vn/en/sample-page"
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_http, g_http)["broken_markdown_or_link"])
+
+        c_brk, g_brk = _make_clean_group(today=today)
+        c_brk["cse_999_sample_en"]["answer"] += " [unclosed(link"
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_brk, g_brk)["broken_markdown_or_link"])
+
+        # 4. unqualified_date_or_unit
+        c_unit, g_unit = _make_clean_group(today=today)
+        c_unit["cse_999_sample_en"]["answer"] = "The sample fee is 43,700,000."
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_unit, g_unit)["unqualified_date_or_unit"])
+
+        c_year, g_year = _make_clean_group(today=today)
+        c_year["cse_999_sample_en"]["risk_level"] = "critical"
+        c_year["cse_999_sample_en"]["applicable_scope"] = ""
+        c_year["cse_999_sample_en"]["answer"] = "Fee is 43,700,000 VND for two semesters (2026)."
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_year, g_year)["unqualified_date_or_unit"])
+
+        # 5. unsupported_guarantee (bare affirmative when CONDITIONAL, blanket guarantee outside negation)
+        for lang, prefix in (("en", "Yes. "), ("vi", "Có. "), ("de", "Ja. ")):
+            with self.subTest(bare_affirmative=lang):
+                c_guar, g_guar = _make_clean_group(today=today)
+                rid = f"cse_999_sample_{lang}"
+                c_guar[rid]["verification_status"] = "CONDITIONAL"
+                c_guar[rid]["status"] = "needs_confirmation"
+                c_guar[rid]["note"] = "Check VGU."
+                c_guar[rid]["answer"] = prefix + c_guar[rid]["answer"]
+                self.assertIn(rid, formatting_contract_issues(c_guar, g_guar)["unsupported_guarantee"])
+
+        c_blanket, g_blanket = _make_clean_group(today=today)
+        c_blanket["cse_999_sample_en"]["answer"] += " Admission is 100% guaranteed."
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_blanket, g_blanket)["unsupported_guarantee"])
+
+        c_neg, g_neg = _make_clean_group(today=today)
+        c_neg["cse_999_sample_en"]["answer"] += " Admission is not 100% guaranteed."
+        self.assertNotIn("unsupported_guarantee", formatting_contract_issues(c_neg, g_neg))
+
+        # Repaired contract edge cases:
+        # (a) "Có, trừ trường hợp..." passes while bare "Có." fails on CONDITIONAL
+        c_vi_ok, g_vi_ok = _make_clean_group(today=today)
+        c_vi_ok["cse_999_sample_vi"]["verification_status"] = "CONDITIONAL"
+        c_vi_ok["cse_999_sample_vi"]["status"] = "needs_confirmation"
+        c_vi_ok["cse_999_sample_vi"]["note"] = "Kiểm tra điều kiện tại VGU."
+        c_vi_ok["cse_999_sample_vi"]["answer"] = "Có, trừ trường hợp có quy định khác cho học kỳ này (43.700.000 VND)."
+        self.assertNotIn("unsupported_guarantee", formatting_contract_issues(c_vi_ok, g_vi_ok))
+
+        # (b) Tuition fee mention missing billing period ("The tuition fee for intake 2026 is 43,700,000 VND.")
+        c_tuit, g_tuit = _make_clean_group(today=today)
+        c_tuit["cse_999_sample_en"]["answer"] = "The tuition fee for intake 2026 is 43,700,000 VND."
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_tuit, g_tuit)["unqualified_date_or_unit"])
+
+        # (c) Trailing-clause negation ("This is 100% guaranteed, do not worry") still fails unsupported_guarantee
+        c_trail, g_trail = _make_clean_group(today=today)
+        c_trail["cse_999_sample_en"]["answer"] += " This is 100% guaranteed, do not worry."
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_trail, g_trail)["unsupported_guarantee"])
+
+        # 6. serialized_page_loss
+        c_loss, g_loss = _make_clean_group(today=today)
+        c_loss["cse_999_sample_en"]["verification_status"] = "CONDITIONAL"
+        c_loss["cse_999_sample_en"]["status"] = "verified"  # loses Note: prefix in build_pages
+        c_loss["cse_999_sample_en"]["note"] = "Confirm fee schedule."
+        self.assertIn("cse_999_sample_en", formatting_contract_issues(c_loss, g_loss)["serialized_page_loss"])
+
+    def test_validate_claim_state_real_and_mutations(self):
+        real_corpus, _ = read_corpus()
+        claim_state_path = DATA / "eval" / "claim_state.jsonl"
+        self.assertEqual(validate_claim_state(real_corpus, claim_state_path), {})
+
+        base_lines = [json.loads(line) for line in claim_state_path.read_text(encoding="utf-8").splitlines() if line.strip()]
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp) / "claim_state.jsonl"
+
+            # Missing claim
+            tmp_path.write_text("\n".join(json.dumps(r) for r in base_lines[1:]) + "\n", encoding="utf-8")
+            missing_res = validate_claim_state(real_corpus, tmp_path)["claim_state_mismatch"]
+            self.assertTrue(any(m.startswith("missing_claim:") for m in missing_res))
+
+            # Unsorted keys + extra claim
+            unsorted = list(reversed(base_lines)) + [dict(base_lines[0], claim_key="zzz_synthetic_extra")]
+            tmp_path.write_text("\n".join(json.dumps(r) for r in unsorted) + "\n", encoding="utf-8")
+            extra_res = validate_claim_state(real_corpus, tmp_path)["claim_state_mismatch"]
+            self.assertIn("unsorted_claim_keys", extra_res)
+            self.assertIn("extra_claim:zzz_synthetic_extra", extra_res)
+
+            # Unblocked derived claim when base claim is unavailable
+            mutated = [dict(r) for r in base_lines]
+            for r in mutated:
+                if r["claim_key"] == "cse_domestic_2026":
+                    r["resolution"] = "unavailable"
+                    r["blocking_reasons"] = ["source_missing_from_audit"]
+                elif r["claim_key"] == "cse_domestic_two_semesters":
+                    r["resolution"] = "supported"
+                    r["blocking_reasons"] = []
+            tmp_path.write_text("\n".join(json.dumps(r) for r in mutated) + "\n", encoding="utf-8")
+            cascade_res = validate_claim_state(real_corpus, tmp_path)["claim_state_mismatch"]
+            self.assertIn("unblocked_derived_claim:cse_domestic_two_semesters:cse_domestic_2026", cascade_res)
+
+    def test_has_ambiguous_span_match_rejects_duplicates_and_allows_unique(self):
+        answer = "Apply with code 7480101 in Phase 1; use code 7480101 on the portal."
+        self.assertTrue(has_ambiguous_span_match(answer, {"start": 16, "end": 23, "text": "7480101"}))
+        self.assertFalse(has_ambiguous_span_match(answer, {"start": 27, "end": 34, "text": "Phase 1"}))
+        self.assertFalse(
+            has_ambiguous_span_match(
+                answer,
+                {"start": 16, "end": 23, "text": "7480101", "prefix": "code ", "suffix": " in Phase 1"},
+            )
+        )
 
 
 if __name__ == "__main__":

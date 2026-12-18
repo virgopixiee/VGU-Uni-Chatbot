@@ -1,11 +1,12 @@
 """Check the serving workbook and its evaluation fixture without a model."""
 
 import argparse
-import json
-import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
+from hashlib import sha256
+import json
 from pathlib import Path
+import unicodedata
 from urllib.parse import urlsplit
 
 from openpyxl import load_workbook
@@ -17,6 +18,25 @@ LANGUAGES = {"vi", "en", "de"}
 CORE_FIELDS = {"id", "category", "language", "question", "answer", "source"}
 STATUSES = {"VERIFIED", "CONDITIONAL", "ESTIMATED"}
 SUITES = ("eval", "acceptance", "development", "holdout")
+
+
+def binary_sha256(path: Path) -> str:
+    """Return lowercase SHA-256 hex digest of raw file bytes."""
+    return sha256(Path(path).read_bytes()).hexdigest()
+
+
+def canonical_text_sha256(path: Path) -> str:
+    """Return lowercase SHA-256 hex digest of UTF-8 text normalized to LF line endings."""
+    text = Path(path).read_text(encoding="utf-8").replace("\r\n", "\n").replace("\r", "\n")
+    return sha256(text.encode("utf-8")).hexdigest()
+
+
+def write_text_lf(path: Path, text: str) -> None:
+    """Write UTF-8 text with explicit LF newlines."""
+    target = Path(path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with target.open("w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text.replace("\r\n", "\n").replace("\r", "\n"))
 
 
 def require(condition, message):
@@ -171,6 +191,67 @@ def validate_evaluation(corpus, groups):
     return counts
 
 
+def find_span_occurrences(answer: str, text: str) -> list[tuple[int, int]]:
+    """Return all exact (start, end) occurrences of text within answer."""
+    if not text or not answer:
+        return []
+    occurrences: list[tuple[int, int]] = []
+    pos = 0
+    while True:
+        idx = answer.find(text, pos)
+        if idx == -1:
+            break
+        occurrences.append((idx, idx + len(text)))
+        pos = idx + 1
+    return occurrences
+
+
+def has_ambiguous_span_match(answer: str, span: dict) -> bool:
+    """Return True if span['text'] occurs >1 time in answer without unique disambiguation."""
+    text = span.get("text", "")
+    occurrences = find_span_occurrences(answer, text)
+    if len(occurrences) <= 1:
+        return False
+    if span.get("disambiguated") is True:
+        return False
+    prefix = span.get("prefix") or ""
+    suffix = span.get("suffix") or ""
+    if prefix or suffix:
+        start = span.get("start")
+        end = span.get("end")
+        bounded = [
+            (s, e)
+            for s, e in occurrences
+            if (not prefix or answer[max(0, s - len(prefix)):s] == prefix)
+            and (not suffix or answer[e:e + len(suffix)] == suffix)
+        ]
+        if len(bounded) == 1 and bounded[0] == (start, end):
+            return False
+    return True
+
+
+def find_ambiguous_spans(corpus, suites=("eval", "acceptance", "development", "cross_year_live_audit", "holdout")):
+    """Collect spans in evaluation fixtures whose text matches >1 location in the row answer."""
+    ambiguous = []
+    for suite in suites:
+        path = DATA / "eval" / f"{suite}.jsonl"
+        if not path.exists():
+            continue
+        for case in read_cases(suite):
+            qid = case["query_id"]
+            items = list(case.get("gold", []))
+            for claim in case.get("claims", []):
+                items.extend(claim.get("alternatives", []))
+            for evidence in items:
+                row = corpus.get(evidence.get("doc_id"))
+                if not row:
+                    continue
+                for span in evidence.get("spans", []):
+                    if has_ambiguous_span_match(row["answer"], span):
+                        ambiguous.append(f"{suite}:{qid}:{row['id']}:{span['text']}")
+    return ambiguous
+
+
 def validate_item(evidence, corpus, case):
     row = corpus.get(evidence["doc_id"])
     qid = case["query_id"]
@@ -185,13 +266,18 @@ def validate_item(evidence, corpus, case):
 
 
 def strict_issues(rows, groups):
-    from quality import quality_issues
-    return quality_issues(rows, groups)
+    from quality import quality_issues, validate_claim_state
+    issues = quality_issues(rows, groups)
+    claim_issues = validate_claim_state(rows, DATA / "eval" / "claim_state.jsonl")
+    for kind, entries in claim_issues.items():
+        issues.setdefault(kind, []).extend(entries)
+    return issues
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--strict", action="store_true")
+    parser.add_argument("--check-ambiguous-spans", action="store_true")
     args = parser.parse_args()
     rows, translation_groups = read_corpus()
     counts = validate_evaluation(rows, translation_groups)
@@ -203,4 +289,7 @@ if __name__ == "__main__":
     issues = strict_issues(rows, translation_groups)
     for outcome, records in sorted(issues.items()):
         print(f"{outcome}: {len(records)} ({', '.join(records[:4])})")
-    raise SystemExit(int(args.strict and bool(issues)))
+    ambiguous = find_ambiguous_spans(rows) if args.check_ambiguous_spans else []
+    if args.check_ambiguous_spans:
+        print(f"ambiguous_span_match: {len(ambiguous)} ({', '.join(ambiguous[:4])})")
+    raise SystemExit(int((args.strict and bool(issues)) or (args.check_ambiguous_spans and bool(ambiguous))))

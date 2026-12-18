@@ -50,6 +50,16 @@
     "Link for Room Registration: https://library.vgu.edu.vn/booking/",
     "The policy is 2 hours per group per day"
   ],
+  "https://moodle.vgu.edu.vn/course/index.php?categoryid=270": [
+    "60SCI025/Introduction to Programming – FINAL EXAM",
+    "60SCI026/Exploring Computer Science - FINAL EXAM",
+    "60SCI025-Intro to Programming",
+    "60SCI026-Exploring Computer Science",
+    "60SCI003-Applied Math for Computer Science",
+    "60EAP004-Academic English 4 (Academic Writing 2)",
+    "60IEL001-IELTS 1",
+    "60GER001-German 1"
+  ],
   "https://tuyensinh.vgu.edu.vn/": [
     "tốt nghiệp song bằng ngành Khoa học Máy tính"
   ],
@@ -115,7 +125,13 @@
     "15th August",
     "August 31st",
     "TOEFL equivalent",
-    "German language courses"
+    "German language courses",
+    "evidence-based writing, through completing an extended research and academic task",
+    "appropriate referencing and citation techniques during the Foundation Year",
+    "emphasizing the Python Programming language",
+    "comprehensive survey of computer science",
+    "Engineering Mathematics 2: This course introduces students to the idea of randomness",
+    "German 1: A1.1 (Elementary 1)"
   ],
   "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d": [
     "Các tổ hợp môn xét tuyển của ngành CSE/SPE/AIP",

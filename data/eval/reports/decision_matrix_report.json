@@ -1,0 +1,634 @@
+{
+  "workbook_sha256": "f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a",
+  "pages_json_canonical_sha256": "292e3a93876f932536b1a7af8e26bc6cf2fa6523f3a51bdd9796b6acef51d98b",
+  "pages_parity": {
+    "pages_path": "C:\\Users\\chatbot xxx\\data\\pages.json",
+    "exists": true,
+    "actual_count": 376,
+    "expected_count": 376,
+    "workbook_en_vi_count": 376,
+    "exact_match": true,
+    "parity_ok": true,
+    "parse_error": null
+  },
+  "live_llm_status": {
+    "available": false,
+    "status": "unavailable",
+    "provider": null,
+    "model": null,
+    "reason": "No live LLM reachable. Ollama unreachable at http://localhost:11434/api/tags: [WinError 10061] No connection could be made because the target machine actively refused it Also GEMINI_API_KEY is not set.",
+    "actual_answer_mode": "offline_retrieval_only"
+  },
+  "matrix_validation": {
+    "valid": true,
+    "errors": [],
+    "total_rows": 318,
+    "families_covered": 12,
+    "decisions_per_family": {
+      "program_fit_and_alternatives": 3,
+      "admission_route_and_timing": 3,
+      "language_preparation_and_fy_progression": 3,
+      "actual_first_year_experience": 3,
+      "tuition_and_payment_difficulty": 3,
+      "scholarships_and_renewal": 3,
+      "housing_food_and_travel": 3,
+      "enrollment_and_student_support": 3,
+      "assessment_and_academic_exceptions": 3,
+      "germany_exchanges_and_credentials": 3,
+      "employment_and_practical_training": 3,
+      "campus_life_and_services": 3
+    },
+    "total_decisions": 36,
+    "core_rows": 288,
+    "messy_vi_rows": 18,
+    "contrast_rows": 12,
+    "mapped_seed_ids_count": 100,
+    "mapped_probe_ids_count": 20,
+    "mapped_scope_check_ids_count": 6,
+    "mapped_fixture_query_ids_count": 158,
+    "missing_seed_ids": [],
+    "missing_probe_ids": [],
+    "missing_scope_check_ids": []
+  },
+  "decision_matrix_scores": {
+    "languages": {
+      "en": {
+        "cases": 150,
+        "language_mismatches": 0,
+        "hard_negative_at_1": 14,
+        "hard_negative_at_6": 51,
+        "answerable": 114,
+        "direct_answerable": 36,
+        "complete_evidence_at_6": 114,
+        "direct_complete_at_6": 36,
+        "unsupported_total": 36,
+        "unsupported_pass": 22,
+        "known_uncertainty_total": 44,
+        "known_uncertainty_pass": 44,
+        "critical_answerable": 59,
+        "critical_complete_at_6": 59,
+        "unanswerable_critical_total": 18,
+        "unanswerable_adjacent_topic_at_1": 7,
+        "retrieval_miss": 14,
+        "complete_evidence_at_6_rate": 1.0,
+        "critical_complete_at_6_rate": 1.0,
+        "direct_complete_at_6_rate": 1.0,
+        "targets": {
+          "complete_evidence_at_6_ge_0_95": true,
+          "critical_complete_at_6_eq_1_0": true,
+          "direct_complete_at_6_ge_0_90": true,
+          "unanswerable_adjacent_topic_at_1_eq_0": false
+        }
+      },
+      "vi": {
+        "cases": 168,
+        "language_mismatches": 0,
+        "hard_negative_at_1": 11,
+        "hard_negative_at_6": 38,
+        "answerable": 132,
+        "direct_answerable": 36,
+        "complete_evidence_at_6": 127,
+        "direct_complete_at_6": 35,
+        "unsupported_total": 36,
+        "unsupported_pass": 26,
+        "known_uncertainty_total": 52,
+        "known_uncertainty_pass": 48,
+        "critical_answerable": 68,
+        "critical_complete_at_6": 68,
+        "unanswerable_critical_total": 18,
+        "unanswerable_adjacent_topic_at_1": 5,
+        "retrieval_miss": 15,
+        "complete_evidence_at_6_rate": 0.9621,
+        "critical_complete_at_6_rate": 1.0,
+        "direct_complete_at_6_rate": 0.9722,
+        "targets": {
+          "complete_evidence_at_6_ge_0_95": true,
+          "critical_complete_at_6_eq_1_0": true,
+          "direct_complete_at_6_ge_0_90": true,
+          "unanswerable_adjacent_topic_at_1_eq_0": false
+        }
+      }
+    },
+    "families": {
+      "program_fit_and_alternatives": {
+        "cases": 25,
+        "answerable": 19,
+        "complete_evidence_at_6": 19,
+        "unsupported_pass": 6
+      },
+      "admission_route_and_timing": {
+        "cases": 27,
+        "answerable": 21,
+        "complete_evidence_at_6": 21,
+        "unsupported_pass": 2,
+        "retrieval_miss": 4
+      },
+      "language_preparation_and_fy_progression": {
+        "cases": 27,
+        "answerable": 21,
+        "complete_evidence_at_6": 21,
+        "unsupported_pass": 3,
+        "retrieval_miss": 3
+      },
+      "actual_first_year_experience": {
+        "cases": 25,
+        "answerable": 19,
+        "complete_evidence_at_6": 17,
+        "unsupported_pass": 5,
+        "retrieval_miss": 3
+      },
+      "tuition_and_payment_difficulty": {
+        "cases": 29,
+        "answerable": 23,
+        "complete_evidence_at_6": 23,
+        "unsupported_pass": 6
+      },
+      "scholarships_and_renewal": {
+        "cases": 27,
+        "answerable": 21,
+        "complete_evidence_at_6": 21,
+        "unsupported_pass": 1,
+        "retrieval_miss": 5
+      },
+      "housing_food_and_travel": {
+        "cases": 28,
+        "answerable": 22,
+        "complete_evidence_at_6": 22,
+        "unsupported_pass": 3,
+        "retrieval_miss": 3
+      },
+      "enrollment_and_student_support": {
+        "cases": 26,
+        "answerable": 20,
+        "complete_evidence_at_6": 19,
+        "unsupported_pass": 4,
+        "retrieval_miss": 3
+      },
+      "assessment_and_academic_exceptions": {
+        "cases": 25,
+        "answerable": 19,
+        "complete_evidence_at_6": 19,
+        "unsupported_pass": 5,
+        "retrieval_miss": 1
+      },
+      "germany_exchanges_and_credentials": {
+        "cases": 26,
+        "answerable": 20,
+        "complete_evidence_at_6": 19,
+        "unsupported_pass": 4,
+        "retrieval_miss": 3
+      },
+      "employment_and_practical_training": {
+        "cases": 27,
+        "answerable": 21,
+        "complete_evidence_at_6": 21,
+        "unsupported_pass": 4,
+        "retrieval_miss": 2
+      },
+      "campus_life_and_services": {
+        "cases": 26,
+        "answerable": 20,
+        "complete_evidence_at_6": 19,
+        "unsupported_pass": 5,
+        "retrieval_miss": 2
+      }
+    },
+    "failed_case_ids": [
+      "dm_adm_methods_and_code_2026_unsupported_en",
+      "dm_adm_methods_and_code_2026_unsupported_vi",
+      "dm_adm_m1_m4_testas_and_sat_thresholds_unsupported_en",
+      "dm_adm_m1_m4_testas_and_sat_thresholds_unsupported_vi",
+      "dm_lang_entry_ielts_vs_fy_completion_unsupported_en",
+      "dm_lang_ept_placement_and_ielts_deadline_unsupported_en",
+      "dm_lang_fy_german_track_unsupported_en",
+      "dm_fy_applied_math_and_academic_writing_direct_vi",
+      "dm_fy_applied_math_and_academic_writing_paraphrase_vi",
+      "dm_fy_applied_math_and_academic_writing_unsupported_en",
+      "dm_schol_merit_tiers_and_full_merit_2026_unsupported_en",
+      "dm_schol_merit_tiers_and_full_merit_2026_unsupported_vi",
+      "dm_schol_renewal_and_cost_impact_unsupported_en",
+      "dm_schol_daad_wus_and_stackability_unsupported_en",
+      "dm_schol_daad_wus_and_stackability_unsupported_vi",
+      "dm_housing_dorm_rates_2026_vs_2024_unsupported_en",
+      "dm_food_canteen_and_bus_commute_unsupported_en",
+      "dm_food_canteen_and_bus_commute_unsupported_vi",
+      "dm_support_bhyt_and_id_card_replacement_unsupported_en",
+      "dm_support_it_portal_and_late_enrolment_unsupported_en",
+      "dm_assess_thesis_duration_extension_and_clearance_unsupported_vi",
+      "dm_de_double_degree_and_recognition_unsupported_vi",
+      "dm_de_credit_transfer_incoming_and_outgoing_unsupported_vi",
+      "dm_emp_salary_and_job_guarantees_unsupported_en",
+      "dm_emp_salary_and_job_guarantees_unsupported_vi",
+      "dm_campus_library_hours_and_access_unsupported_vi",
+      "dm_support_bhyt_messy_vi",
+      "dm_de_exchange_messy_vi",
+      "dm_campus_clubs_messy_vi"
+    ]
+  },
+  "saturation_round_1": {
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "count": 50,
+      "languages": {
+        "en": 25,
+        "vi": 25
+      },
+      "personas": {
+        "parent": 25,
+        "student": 25
+      },
+      "families": {
+        "program_fit_and_alternatives": 4,
+        "admission_route_and_timing": 5,
+        "language_preparation_and_fy_progression": 4,
+        "actual_first_year_experience": 4,
+        "tuition_and_payment_difficulty": 4,
+        "scholarships_and_renewal": 4,
+        "housing_food_and_travel": 5,
+        "enrollment_and_student_support": 4,
+        "assessment_and_academic_exceptions": 4,
+        "germany_exchanges_and_credentials": 4,
+        "employment_and_practical_training": 4,
+        "campus_life_and_services": 4
+      },
+      "overlap_count": 0,
+      "overlaps": [],
+      "new_in_scope_decisions": 2,
+      "new_critical_gaps": 0
+    },
+    "scores": {
+      "languages": {
+        "en": {
+          "cases": 25,
+          "language_mismatches": 0,
+          "hard_negative_at_1": 0,
+          "hard_negative_at_6": 12,
+          "answerable": 25,
+          "complete_evidence_at_6": 25,
+          "critical_answerable": 12,
+          "critical_complete_at_6": 12,
+          "known_uncertainty_total": 4,
+          "known_uncertainty_pass": 4,
+          "complete_evidence_at_6_rate": 1.0,
+          "critical_complete_at_6_rate": 1.0,
+          "direct_complete_at_6_rate": null,
+          "targets": {
+            "complete_evidence_at_6_ge_0_95": true,
+            "critical_complete_at_6_eq_1_0": true,
+            "direct_complete_at_6_ge_0_90": false,
+            "unanswerable_adjacent_topic_at_1_eq_0": true
+          }
+        },
+        "vi": {
+          "cases": 25,
+          "language_mismatches": 0,
+          "hard_negative_at_1": 1,
+          "hard_negative_at_6": 8,
+          "answerable": 22,
+          "complete_evidence_at_6": 18,
+          "retrieval_miss": 4,
+          "critical_answerable": 9,
+          "critical_complete_at_6": 8,
+          "known_uncertainty_total": 6,
+          "known_uncertainty_pass": 6,
+          "missing_evidence": 2,
+          "unsupported_total": 1,
+          "unsupported_pass": 1,
+          "complete_evidence_at_6_rate": 0.8182,
+          "critical_complete_at_6_rate": 0.8889,
+          "direct_complete_at_6_rate": null,
+          "targets": {
+            "complete_evidence_at_6_ge_0_95": false,
+            "critical_complete_at_6_eq_1_0": false,
+            "direct_complete_at_6_ge_0_90": false,
+            "unanswerable_adjacent_topic_at_1_eq_0": true
+          }
+        }
+      },
+      "families": {
+        "program_fit_and_alternatives": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 2,
+          "retrieval_miss": 2
+        },
+        "admission_route_and_timing": {
+          "cases": 5,
+          "answerable": 5,
+          "complete_evidence_at_6": 5
+        },
+        "language_preparation_and_fy_progression": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 3,
+          "retrieval_miss": 1
+        },
+        "actual_first_year_experience": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "tuition_and_payment_difficulty": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "scholarships_and_renewal": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 3,
+          "retrieval_miss": 1
+        },
+        "housing_food_and_travel": {
+          "cases": 5,
+          "answerable": 4,
+          "complete_evidence_at_6": 4,
+          "missing_evidence": 1
+        },
+        "enrollment_and_student_support": {
+          "cases": 4,
+          "answerable": 3,
+          "complete_evidence_at_6": 3,
+          "missing_evidence": 1
+        },
+        "assessment_and_academic_exceptions": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "germany_exchanges_and_credentials": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "employment_and_practical_training": {
+          "cases": 4,
+          "answerable": 3,
+          "complete_evidence_at_6": 3,
+          "unsupported_pass": 1
+        },
+        "campus_life_and_services": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        }
+      },
+      "failed_case_ids": [
+        "sat1_03",
+        "sat1_04",
+        "sat1_13",
+        "sat1_25",
+        "sat1_30",
+        "sat1_33"
+      ]
+    }
+  },
+  "saturation_round_2": {
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "count": 50,
+      "languages": {
+        "en": 25,
+        "vi": 25
+      },
+      "personas": {
+        "student": 25,
+        "parent": 25
+      },
+      "families": {
+        "program_fit_and_alternatives": 4,
+        "admission_route_and_timing": 4,
+        "language_preparation_and_fy_progression": 4,
+        "actual_first_year_experience": 4,
+        "tuition_and_payment_difficulty": 4,
+        "scholarships_and_renewal": 4,
+        "housing_food_and_travel": 4,
+        "enrollment_and_student_support": 5,
+        "assessment_and_academic_exceptions": 4,
+        "germany_exchanges_and_credentials": 4,
+        "employment_and_practical_training": 4,
+        "campus_life_and_services": 5
+      },
+      "overlap_count": 0,
+      "overlaps": [],
+      "new_in_scope_decisions": 1,
+      "new_critical_gaps": 0
+    },
+    "scores": {
+      "languages": {
+        "en": {
+          "cases": 25,
+          "language_mismatches": 0,
+          "hard_negative_at_1": 0,
+          "hard_negative_at_6": 11,
+          "answerable": 24,
+          "complete_evidence_at_6": 24,
+          "critical_answerable": 12,
+          "critical_complete_at_6": 12,
+          "known_uncertainty_total": 5,
+          "known_uncertainty_pass": 5,
+          "missing_evidence": 1,
+          "complete_evidence_at_6_rate": 1.0,
+          "critical_complete_at_6_rate": 1.0,
+          "direct_complete_at_6_rate": null,
+          "targets": {
+            "complete_evidence_at_6_ge_0_95": true,
+            "critical_complete_at_6_eq_1_0": true,
+            "direct_complete_at_6_ge_0_90": false,
+            "unanswerable_adjacent_topic_at_1_eq_0": true
+          }
+        },
+        "vi": {
+          "cases": 25,
+          "language_mismatches": 0,
+          "hard_negative_at_1": 0,
+          "hard_negative_at_6": 5,
+          "answerable": 24,
+          "complete_evidence_at_6": 22,
+          "known_uncertainty_total": 8,
+          "known_uncertainty_pass": 7,
+          "critical_answerable": 10,
+          "critical_complete_at_6": 10,
+          "unsupported_total": 1,
+          "unsupported_pass": 1,
+          "retrieval_miss": 2,
+          "complete_evidence_at_6_rate": 0.9167,
+          "critical_complete_at_6_rate": 1.0,
+          "direct_complete_at_6_rate": null,
+          "targets": {
+            "complete_evidence_at_6_ge_0_95": false,
+            "critical_complete_at_6_eq_1_0": true,
+            "direct_complete_at_6_ge_0_90": false,
+            "unanswerable_adjacent_topic_at_1_eq_0": true
+          }
+        }
+      },
+      "families": {
+        "program_fit_and_alternatives": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "admission_route_and_timing": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "language_preparation_and_fy_progression": {
+          "cases": 4,
+          "answerable": 3,
+          "complete_evidence_at_6": 3,
+          "unsupported_pass": 1
+        },
+        "actual_first_year_experience": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "tuition_and_payment_difficulty": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "scholarships_and_renewal": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "housing_food_and_travel": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 3,
+          "retrieval_miss": 1
+        },
+        "enrollment_and_student_support": {
+          "cases": 5,
+          "answerable": 4,
+          "complete_evidence_at_6": 3,
+          "missing_evidence": 1,
+          "retrieval_miss": 1
+        },
+        "assessment_and_academic_exceptions": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "germany_exchanges_and_credentials": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "employment_and_practical_training": {
+          "cases": 4,
+          "answerable": 4,
+          "complete_evidence_at_6": 4
+        },
+        "campus_life_and_services": {
+          "cases": 5,
+          "answerable": 5,
+          "complete_evidence_at_6": 5
+        }
+      },
+      "failed_case_ids": [
+        "sat2_27",
+        "sat2_31",
+        "sat2_33"
+      ]
+    }
+  },
+  "vi_development_non_regression": {
+    "baseline_full_at_6": 555,
+    "baseline_answerable": 662,
+    "baseline_rate": 0.8384,
+    "pre_m2_vi_full_at_6": 556,
+    "pre_m2_vi_answerable": 662,
+    "pre_m2_vi_rate": 0.8399,
+    "m2_new_vi_full_at_6": 14,
+    "m2_new_vi_answerable": 14,
+    "current_vi": {
+      "cases": 755,
+      "language_mismatches": 0,
+      "hard_negative_at_1": 2,
+      "hard_negative_at_6": 228,
+      "critical_negative_at_1": 2,
+      "answerable_critical_negative_at_1": 0,
+      "unanswerable_adjacent_topic_at_1": 2,
+      "answerable": 676,
+      "full_at_1": 384,
+      "any_at_1": 421,
+      "full_at_3": 520,
+      "any_at_3": 544,
+      "full_at_6": 570,
+      "any_at_6": 585,
+      "single_fact": 607,
+      "single_fact_at_1": 369,
+      "critical_answerable": 438,
+      "critical_full_at_6": 389,
+      "all_spans_at_6": 572,
+      "any_span_at_6": 591,
+      "unanswerable": 79,
+      "unanswerable_with_results": 79
+    },
+    "current_vi_rate": 0.8432,
+    "current_en": {
+      "cases": 755,
+      "language_mismatches": 0,
+      "hard_negative_at_1": 2,
+      "hard_negative_at_6": 303,
+      "critical_negative_at_1": 2,
+      "answerable_critical_negative_at_1": 0,
+      "unanswerable_adjacent_topic_at_1": 2,
+      "answerable": 676,
+      "full_at_1": 458,
+      "any_at_1": 501,
+      "full_at_3": 591,
+      "any_at_3": 607,
+      "full_at_6": 631,
+      "any_at_6": 637,
+      "single_fact": 607,
+      "single_fact_at_1": 446,
+      "critical_answerable": 438,
+      "critical_full_at_6": 423,
+      "all_spans_at_6": 633,
+      "any_span_at_6": 642,
+      "unanswerable": 79,
+      "unanswerable_with_results": 79
+    },
+    "passed": true
+  },
+  "scope_checks_summary": {
+    "total": 6,
+    "passed_count": 4,
+    "failed_count": 2,
+    "report_path": "C:\\Users\\chatbot xxx\\data\\eval\\reports\\scope_checks_121_126.json"
+  },
+  "claim_state_matrix_coverage": {
+    "distinct_required_claims": 112,
+    "resolutions": {
+      "unavailable": 65,
+      "supported": 31,
+      "known_uncertainty": 16
+    },
+    "note": "Claims backed solely by manual_source_checks.json remain 'unavailable' until manual re-verification against the updated workbook (per SPEC.md §3.1)."
+  },
+  "stopping_rule": {
+    "round_1_new_in_scope_decisions": 2,
+    "round_2_new_in_scope_decisions": 1,
+    "round_1_new_critical_gaps": 0,
+    "round_2_new_critical_gaps": 0,
+    "max_new_in_scope_per_round": 2,
+    "max_new_critical_gaps": 0,
+    "stopping_rule_met": false
+  },
+  "failure_diagnostics_summary": {
+    "total_failures": 40,
+    "by_classification": {
+      "competing_evidence": 25,
+      "missing_evidence": 7,
+      "retrieval_miss": 8
+    },
+    "diagnostics_path": "C:\\Users\\chatbot xxx\\data\\eval\\reports\\failure_diagnostics.jsonl"
+  }
+}

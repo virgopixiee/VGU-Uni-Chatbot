@@ -9,7 +9,7 @@ from time import monotonic
 
 import httpx
 
-from validate import DATA, SUITES, WORKBOOK, read_cases
+from validate import DATA, SUITES, WORKBOOK, binary_sha256, canonical_text_sha256, read_cases, write_text_lf
 
 
 FOOTER_RE = re.compile(r"(?is)\*\*(?:Sources|Nguồn)\s*:?\*\*(.+)$")
@@ -60,9 +60,11 @@ def capture(url, model, suite):
                     record["error"] = type(error).__name__
                 record["duration_ms"] = round(1000*(monotonic()-start))
                 records.append(record)
+    fixture_path = DATA / "eval" / f"{suite}.jsonl"
     return {"suite": suite, "model": model, "server_status": status.json(),
-            "corpus_sha256": sha256(WORKBOOK.read_bytes()).hexdigest(),
-            "fixture_sha256": sha256((DATA/"eval"/f"{suite}.jsonl").read_bytes()).hexdigest(),
+            "corpus_sha256": binary_sha256(WORKBOOK),
+            "fixture_sha256": binary_sha256(fixture_path),
+            "canonical_fixture_sha256": canonical_text_sha256(fixture_path),
             "records": records}
 
 
@@ -129,7 +131,7 @@ def main():
             parser.exit(1, f"Answer evaluation unavailable: {error}\n")
     report = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
     if args.output:
-        args.output.write_text(report, encoding="utf-8")
+        write_text_lf(args.output, report)
     else:
         print(report, end="")
 

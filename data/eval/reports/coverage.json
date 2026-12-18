@@ -1,19 +1,20 @@
 {
-  "groups": 181,
-  "evaluation_groups": 181,
-  "dedicated_development_groups": 181,
+  "groups": 188,
+  "evaluation_groups": 188,
+  "dedicated_development_groups": 188,
   "missing_evaluation_groups": [],
   "outstanding_workflows": [
-    "Health insurance enrollment and claims",
-    "Full dormitory contract cancellation (portal-gated)"
+    "Live campus bus timetables, seat availability, and daily fares (official links and routing covered in cse_186_bus_service)",
+    "Current BHYT insurance fee amounts, registration deadlines, and claim reimbursement steps (ASA/portal-gated; official routing covered in cse_187_health_insurance_enrollment)",
+    "Individual dormitory contract early-cancellation terms and deposit refund/deduction outcomes (portal/contract-gated; portal routing covered in cse_188_dorm_cancellation_deposit)"
   ],
   "assessment": {
-    "workbook_sha256": "8e00c36b72238d84b9104452efb01d9cd0b1a852972a5b101b3b945d5aa4b607",
-    "development_sha256": "d0d191ca53df8c1eb93a0890310eb11165c9d46536642dfa8295d58cabd9d699",
+    "workbook_sha256": "f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a",
+    "development_sha256": "0537a9b3d932e11cbfab455df827bd4c19b8c21d799db25f31be2581b7d05202",
     "groups_at_dedicated_minimum": {
-      "de": 181,
-      "en": 181,
-      "vi": 181
+      "de": 188,
+      "en": 188,
+      "vi": 188
     },
     "critical_groups": 77,
     "development_composition": {
@@ -28,8 +29,27 @@
         "critical_groups_with_three_boundary_cases": 77
       }
     },
-    "development_cases": 1683,
-    "unresolved_critical_source_urls": [],
+    "development_cases": 1718,
+    "unresolved_critical_source_urls": [
+      "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
+      "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
+      "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc",
+      "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
+      "https://vgu.edu.vn/documents/14921/10713048/20250212_53_QD-DHVD_Ve%2Bviec%2Bban%2Bhanh%2BQuy%2Bdinh%2Bve%2Bhoc%2Bbong%2Btai%2Bnang%2Bcac%2Bchuong%2Btrinh%2Bdao%2Btao%2Btrinh%2Bdo%2Bdai%2Bhoc_EN.pdf/c1aedc25-178e-4ef9-9eb3-74f216de5baf#page=3",
+      "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d",
+      "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
+      "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63",
+      "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db",
+      "https://vgu.edu.vn/documents/48694/4226731/INTERNSHIP%2BGUIDE.pdf/500d109f-db70-4dd8-b958-8fd1a42f1df0",
+      "https://vgu.edu.vn/en/frequently-asked-questions-faqs-",
+      "https://vgu.edu.vn/en/scholarships-for-bachelor-programs",
+      "https://vgu.edu.vn/en/study-programs/bachelor/cs",
+      "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure",
+      "https://vgu.edu.vn/en/study-programs/bachelor/fy/other-services",
+      "https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs",
+      "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026",
+      "https://vgu.edu.vn/vi/gia-han-hoc-phi"
+    ],
     "holdout_cases": 0,
     "holdout_paired_scenarios": 0,
     "holdout_sha256": null,

@@ -270,3 +270,46 @@ class ClaimIntegrityTests(unittest.TestCase):
                 c["intake"] = 2025
         rows_intake[rid_176]["claim_evidence"] = json.dumps(claims)
         self.assertIn("cse_176_admissions_cutoffs_m4_guide", quality_issues(rows_intake, self.groups)["translation_claims"])
+
+    def test_p0_p2_and_fy_claim_mutations(self):
+        # FY course code, subject emphasis, and scope anchor mutations across cse_182..185 & cse_059
+        fy_mutations = [
+            ("cse_182_fy_academic_writing_2_en", "60EAP004", "60EAP001"),
+            ("cse_182_fy_academic_writing_2_en", "referencing and citation techniques", "oral presentation techniques"),
+            ("cse_183_fy_intro_programming_en", "Python", "Ruby"),
+            ("cse_183_fy_intro_programming_en", "60SCI025", "60SCI099"),
+            ("cse_184_fy_exploring_cs_en", "computer networks, and artificial intelligence", "quantum hardware and biology"),
+            ("cse_184_fy_exploring_cs_en", "60SCI026", "60SCI099"),
+            ("cse_185_fy_applied_math_en", "60SCI003-Applied Math for Computer Science", "60SCI003-Calculus 1"),
+            ("cse_185_fy_applied_math_en", "Engineering Mathematics 2", "Engineering Mathematics 1"),
+            ("cse_059_fixed_en", "2025 CSE intake", "2027 CSE intake"),
+        ]
+        for rid, correct, wrong in fy_mutations:
+            with self.subTest(rid=rid, wrong=wrong):
+                rows = deepcopy(self.corpus)
+                self.assertIn(correct, rows[rid]["answer"])
+                rows[rid]["answer"] = rows[rid]["answer"].replace(correct, wrong)
+                self.assertIn(rid, scoped_claim_issues(rows)["claim_answer_mismatch"])
+
+        # cse_061_full_program: unit/scope/calculation/operand mutations
+        rows_ans = deepcopy(self.corpus)
+        rid_61 = "cse_061_full_program_en"
+        rows_ans[rid_61]["answer"] = rows_ans[rid_61]["answer"].replace("349,600,000", "340,000,000")
+        ans_issues = scoped_claim_issues(rows_ans)
+        self.assertIn(rid_61, ans_issues["claim_answer_mismatch"])
+        self.assertIn(rid_61, ans_issues["calculation_answer_mismatch"])
+
+        rows_scope = deepcopy(self.corpus)
+        rows_scope[rid_61]["answer"] = rows_scope[rid_61]["answer"].replace("2026", "2027")
+        scope_issues = quality_issues(rows_scope, self.groups)
+        self.assertIn(rid_61, scope_issues["scope_not_in_answer"])
+        self.assertIn("cse_061_full_program", scope_issues["cross_language_numeric_drift"])
+
+        rows_calc = deepcopy(self.corpus)
+        calc = json.loads(rows_calc[rid_61]["calculation"])
+        calc["operands"] = [42600000, 8]
+        calc["result"] = 340800000
+        rows_calc[rid_61]["calculation"] = json.dumps(calc)
+        calc_issues = scoped_claim_issues(rows_calc)
+        self.assertIn(rid_61, calc_issues["calculation_operand_mismatch"])
+        self.assertIn(rid_61, calc_issues["calculation_answer_mismatch"])

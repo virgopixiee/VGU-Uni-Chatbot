@@ -1,7 +1,9 @@
 """Release source review requires current, pinned and complete evidence."""
 from datetime import date
+import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 from unittest.mock import MagicMock, patch
 
@@ -13,6 +15,7 @@ from check_release import (
     expiring_manual_checks,
     source_monitoring_status,
 )
+from validate import DATA, binary_sha256, canonical_text_sha256, read_corpus
 
 
 class ManualSourceChecks(unittest.TestCase):
@@ -143,3 +146,209 @@ class ManualSourceChecks(unittest.TestCase):
                 expected=("Missing anchor",),
             )
             self.assertEqual(unmatched_state, "locator_unmatched")
+
+    def test_canonical_text_sha256_normalizes_crlf_while_binary_differs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            lf_path = Path(tmp) / "lf.json"
+            crlf_path = Path(tmp) / "crlf.json"
+            lf_path.write_bytes(b'{\n  "key": "value"\n}\n')
+            crlf_path.write_bytes(b'{\r\n  "key": "value"\r\n}\r\n')
+            self.assertEqual(canonical_text_sha256(lf_path), canonical_text_sha256(crlf_path))
+            self.assertNotEqual(binary_sha256(lf_path), binary_sha256(crlf_path))
+
+    def test_evaluate_claim_state_expiry_hash_mismatch_alt_source_and_cascade(self):
+        corpus, groups = read_corpus()
+        manual_records = json.loads((DATA / "eval" / "reports" / "manual_source_checks.json").read_text(encoding="utf-8"))
+        pinned_wb_hash = manual_records["workbook_sha256"]
+
+        # Deterministic offline source_report matching manual_source_checks.json (immune to live HTTP 502s)
+        manual_by_url = {rec["url"]: rec for rec in manual_records["reviews"]}
+        all_urls = {
+            row[field]
+            for row in corpus.values()
+            for field in ("source", "secondary_source")
+            if row.get(field)
+        } | {
+            c["url"]
+            for row in corpus.values()
+            for c in json.loads(row.get("claim_evidence") or "[]")
+            if isinstance(c, dict) and c.get("url")
+        }
+        source_rows = []
+        for url in sorted(all_urls):
+            if url in manual_by_url:
+                rec = manual_by_url[url]
+                source_rows.append({
+                    "url": url,
+                    "state": "manual_pdf" if ".pdf" in url.lower() else "manual_render",
+                    "http_status": 200,
+                    "sha256": rec["audit_sha256"],
+                    "changed": False,
+                })
+            else:
+                source_rows.append({
+                    "url": url,
+                    "state": "accessible",
+                    "http_status": 200,
+                    "sha256": "synthetic-sha256",
+                    "changed": False,
+                    "checked_anchors": ["anchor"],
+                })
+        source_report = {"checked_at": "2026-12-18", "sources": source_rows}
+
+        # On 2026-12-30: 2026-12-29 reviews expire, while 2026-12-30 reviews (e.g., cse_domestic_2026) remain supported
+        dec30 = {
+            r["claim_key"]: r
+            for r in audit_sources.evaluate_claim_state(
+                corpus, groups, source_report, manual_records,
+                today=date(2026, 12, 30), workbook_sha256=pinned_wb_hash,
+            )
+        }
+        self.assertTrue(
+            any("manual_check_expired:2026-12-29" in r["blocking_reasons"] for r in dec30.values())
+        )
+        self.assertEqual(dec30["cse_domestic_2026"]["resolution"], "supported")
+        self.assertEqual(dec30["cse_domestic_two_semesters"]["resolution"], "supported")
+        self.assertEqual(dec30["cse_domestic_eight_semesters"]["resolution"], "supported")
+
+        # On 2026-12-31: 2026-12-30 manual check expires and cascades block to derived claims
+        dec31 = {
+            r["claim_key"]: r
+            for r in audit_sources.evaluate_claim_state(
+                corpus, groups, source_report, manual_records,
+                today=date(2026, 12, 31), workbook_sha256=pinned_wb_hash,
+            )
+        }
+        self.assertEqual(dec31["cse_domestic_2026"]["resolution"], "unavailable")
+        self.assertEqual(dec31["cse_domestic_2026"]["blocking_reasons"], ["manual_check_expired:2026-12-30"])
+        for derived_key in ("cse_domestic_two_semesters", "cse_domestic_eight_semesters"):
+            self.assertEqual(dec31[derived_key]["resolution"], "unavailable")
+            self.assertIn("base_claim_blocked:cse_domestic_2026", dec31[derived_key]["blocking_reasons"])
+
+        # Workbook hash mismatch blocks manual-only claims and cascades to derived claims
+        mismatch = {
+            r["claim_key"]: r
+            for r in audit_sources.evaluate_claim_state(
+                corpus, groups, source_report, manual_records,
+                today=date(2026, 12, 18), workbook_sha256="stale-workbook-hash",
+            )
+        }
+        self.assertEqual(mismatch["cse_domestic_2026"]["resolution"], "unavailable")
+        self.assertIn("manual_check_workbook_hash_mismatch", mismatch["cse_domestic_2026"]["blocking_reasons"])
+        self.assertEqual(mismatch["cse_domestic_two_semesters"]["resolution"], "unavailable")
+        self.assertIn("base_claim_blocked:cse_domestic_2026", mismatch["cse_domestic_two_semesters"]["blocking_reasons"])
+
+        # Alternative exact accessible anchored source takes precedence over expired manual check
+        alt_url = "https://vgu.edu.vn/en/accessible-alt"
+        pdf_url = "https://vgu.edu.vn/manual-only.pdf"
+        syn_claims = [{
+            "claim_id": "alt_claim",
+            "claim": "Sample fee is 43,700,000 VND",
+            "answer_anchor": "43,700,000 VND",
+            "value": 43700000,
+            "unit": "VND",
+            "url": pdf_url,
+            "locator": "Page 1",
+        }]
+        syn_corpus = {}
+        syn_rows = []
+        for lang in ("en", "vi", "de"):
+            rid = f"cse_998_alt_{lang}"
+            row = {
+                "id": rid, "category": "tuition", "language": lang,
+                "question": f"Q ({lang})?", "answer": "Tuition is 43,700,000 VND per semester in 2026.",
+                "source": pdf_url, "secondary_source": alt_url, "year": "2026", "note": "",
+                "group_id": "cse_998_alt", "record_type": "kb_faq", "verification_status": "VERIFIED",
+                "status": "verified", "review_due": "2027-06-14", "source_locator": "Page 1",
+                "applicable_scope": "2026 intake", "risk_level": "critical",
+                "claim_evidence": json.dumps(syn_claims), "calculation": "",
+            }
+            syn_corpus[rid] = row
+            syn_rows.append(row)
+        syn_report = {
+            "checked_at": "2026-12-18",
+            "sources": [
+                {"url": pdf_url, "state": "manual_pdf", "http_status": 200, "sha256": "pdfsha", "changed": False},
+                {"url": alt_url, "state": "accessible", "http_status": 200, "sha256": "altsha", "changed": False,
+                 "checked_anchors": ["43,700,000 VND per semester"]},
+            ],
+        }
+        syn_manual = {
+            "workbook_sha256": "wb",
+            "reviews": [{
+                "url": pdf_url, "audit_sha256": "pdfsha", "verified_on": "2026-12-01", "expires_on": "2026-12-15",
+                "checks": [{"group_id": "cse_998_alt", "locator": "Page 1", "finding": "43.7m"}],
+            }],
+        }
+        syn_res = audit_sources.evaluate_claim_state(
+            syn_corpus, {"cse_998_alt": syn_rows}, syn_report, syn_manual,
+            today=date(2026, 12, 18), workbook_sha256="wb",
+        )
+        self.assertEqual(len(syn_res), 1)
+        self.assertEqual(syn_res[0]["resolution"], "supported")
+        self.assertEqual(syn_res[0]["evidence_type"], "accessible")
+        self.assertEqual(syn_res[0]["url"], alt_url)
+        self.assertEqual(syn_res[0]["blocking_reasons"], [])
+
+    def test_alt_source_rejects_unrelated_or_partial_anchors(self):
+        corpus, groups = read_corpus()
+        alt_url = "https://vgu.edu.vn/en/unrelated-alt"
+
+        # 1. Bare number without unit/subject context ("Học bổng DAAD loại 2" vs value=2, unit="years")
+        sr_bare_num = {
+            "url": alt_url, "state": "accessible", "http_status": 200,
+            "sha256": "alt1", "changed": False, "checked_anchors": ["Học bổng DAAD loại 2"],
+        }
+        claim_2yr = {
+            "claim_id": "merit_213_m4_2yr_validity",
+            "claim": "Method 4 certificates must be issued within 2 years",
+            "answer_anchor": "within 2 years up to the application date",
+            "value": 2,
+            "unit": "years",
+        }
+        self.assertFalse(
+            audit_sources._alt_source_establishes_claim(sr_bare_num, [claim_2yr], corpus["cse_174_m4_sat_scholarship_tiers_en"])
+        )
+
+        # 2. Single-claim non-numeric groups (cse_032_separate_degree, cse_088_paid) reject unrelated "DAAD scholarship"
+        sr_daad = {
+            "url": alt_url, "state": "accessible", "http_status": 200,
+            "sha256": "alt2", "changed": False, "checked_anchors": ["DAAD scholarship"],
+        }
+        for rid in ("cse_032_separate_degree_en", "cse_088_paid_en"):
+            with self.subTest(rid=rid):
+                row = corpus[rid]
+                occ_claims = json.loads(row["claim_evidence"])
+                self.assertFalse(audit_sources._alt_source_establishes_claim(sr_daad, occ_claims, row))
+
+                # End-to-end evaluate_claim_state must NOT rescue when primary URL fails
+                gid = row["group_id"]
+                syn_corpus = {r["id"]: dict(r, secondary_source=alt_url) for r in groups[gid]}
+                syn_groups = {gid: [syn_corpus[r["id"]] for r in groups[gid]]}
+                primary_url = row["source"]
+                syn_report = {
+                    "checked_at": "2026-12-18",
+                    "sources": [
+                        {"url": primary_url, "state": "unavailable", "http_status": 502, "changed": False},
+                        sr_daad,
+                    ],
+                }
+                res = audit_sources.evaluate_claim_state(
+                    syn_corpus, syn_groups, syn_report, {"workbook_sha256": "wb", "reviews": []},
+                    today=date(2026, 12, 18), workbook_sha256="wb",
+                )
+                self.assertEqual(len(res), 1)
+                self.assertEqual(res[0]["resolution"], "unavailable")
+                self.assertNotEqual(res[0]["url"], alt_url)
+
+        # 3. Partial SAT anchor "1280 - 1360" without "1361"/"1450"/"SAT" does NOT rescue merit_213_m4_sat_tiers
+        sr_partial_sat = {
+            "url": alt_url, "state": "accessible", "http_status": 200,
+            "sha256": "alt3", "changed": False, "checked_anchors": ["1280 - 1360"],
+        }
+        sat_row = corpus["cse_174_m4_sat_scholarship_tiers_en"]
+        sat_claim = next(
+            c for c in json.loads(sat_row["claim_evidence"])
+            if c["claim_id"] == "merit_213_m4_sat_tiers"
+        )
+        self.assertFalse(audit_sources._alt_source_establishes_claim(sr_partial_sat, [sat_claim], sat_row))
