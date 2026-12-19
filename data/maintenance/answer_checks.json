@@ -1,0 +1,113 @@
+{
+  "attempts": 16,
+  "flags": {
+    "missing_amount_or_intake_2025": 2,
+    "missing_amount_or_intake_2026": 2,
+    "prior_fee_in_future_intake_sentence": 3,
+    "uncertainty_missing": 3
+  },
+  "checks": [
+    {
+      "id": "acc_cohort_tuition_vi",
+      "attempt": 0,
+      "flags": [
+        "missing_amount_or_intake_2025"
+      ]
+    },
+    {
+      "id": "acc_cohort_tuition_en",
+      "attempt": 0,
+      "flags": []
+    },
+    {
+      "id": "acc_tuition_estimate_vi",
+      "attempt": 0,
+      "flags": [
+        "missing_amount_or_intake_2026"
+      ]
+    },
+    {
+      "id": "acc_tuition_estimate_en",
+      "attempt": 0,
+      "flags": []
+    },
+    {
+      "id": "acc_double_degree_vi",
+      "attempt": 0,
+      "flags": []
+    },
+    {
+      "id": "acc_double_degree_en",
+      "attempt": 0,
+      "flags": []
+    },
+    {
+      "id": "acc_future_fees_vi",
+      "attempt": 0,
+      "flags": [
+        "prior_fee_in_future_intake_sentence",
+        "uncertainty_missing"
+      ]
+    },
+    {
+      "id": "acc_future_fees_en",
+      "attempt": 0,
+      "flags": []
+    },
+    {
+      "id": "acc_cohort_tuition_vi",
+      "attempt": 1,
+      "flags": [
+        "missing_amount_or_intake_2025"
+      ]
+    },
+    {
+      "id": "acc_cohort_tuition_en",
+      "attempt": 1,
+      "flags": []
+    },
+    {
+      "id": "acc_tuition_estimate_vi",
+      "attempt": 1,
+      "flags": [
+        "missing_amount_or_intake_2026"
+      ]
+    },
+    {
+      "id": "acc_tuition_estimate_en",
+      "attempt": 1,
+      "flags": []
+    },
+    {
+      "id": "acc_double_degree_vi",
+      "attempt": 1,
+      "flags": []
+    },
+    {
+      "id": "acc_double_degree_en",
+      "attempt": 1,
+      "flags": []
+    },
+    {
+      "id": "acc_future_fees_vi",
+      "attempt": 1,
+      "flags": [
+        "prior_fee_in_future_intake_sentence",
+        "uncertainty_missing"
+      ]
+    },
+    {
+      "id": "acc_future_fees_en",
+      "attempt": 1,
+      "flags": [
+        "prior_fee_in_future_intake_sentence",
+        "uncertainty_missing"
+      ]
+    }
+  ],
+  "scope": "Heuristic warnings only. An unflagged answer is not a verified answer.",
+  "model": "gemma3:1b",
+  "comparison_workbook": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca",
+  "comparison_pages": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0",
+  "mode": "replay"
+}

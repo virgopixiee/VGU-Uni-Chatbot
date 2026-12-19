@@ -1,5 +1,13 @@
 # Data change log
 
+## December 19, 2026 — Unattended data maintenance
+
+- Added a versioned source workbook, evidence fingerprints, fallback text, automated quarantine and restoration. The data command builds and checks a candidate before applying changes.
+- Clarified tuition periods, exchange conditions, first-year boundaries and Vietnamese topic headings. The student-provided chart remains an undated illustration.
+- Replaced the hardcoded failure for scope case 124 with a check on retrieved evidence. Kept the existing question sets and added outage, recovery and negative-control tests.
+- Split the original 40 diagnostics into 29 decision-matrix failures, 6 first-round failures, 3 second-round failures and 2 scope failures. Use [the current report](maintenance/report.json) for the latest counts.
+- The public local model sample returned historical rates for a future intake in three of four attempts. Runtime controls and independent approval remain outside the dataset changes.
+
 ## December 18, 2026 — Milestones 3 & 4 (`M3`/`M4`): Synchronized audit, decision matrix, saturation, and release snapshot
 
 - **Live Source Audit & Claim State (`2026-12-18`):** Refreshed `data/eval/reports/source_audit.json` (**53 monitored official URLs**: `22 accessible`, `2 manual_render`, `29 unavailable` due to `vgu.edu.vn` 502/ReadTimeout responses; `0` unanchored accessible URLs) and synchronized `295` records in `data/eval/claim_state.jsonl` (`108 supported`, `20 known_uncertainty`, `167 unavailable`). Re-bound `data/eval/reports/baseline_snapshot.json` (`376` EN+VI served pages in `data/pages.json`, `snapshot_parity_ok: true`, live LLM `unavailable` / `offline_retrieval_only`).

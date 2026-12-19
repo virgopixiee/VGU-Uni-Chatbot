@@ -280,6 +280,7 @@ def evaluate_claim_state(
     manual_records: dict,
     today: date | None = None,
     workbook_sha256: str | None = None,
+    passage_checks: dict | None = None,
 ) -> list[dict]:
     """Evaluate claim-level evidence state deterministically from workbook, audit, and manual checks."""
     today = today or date.today()
@@ -414,7 +415,19 @@ def evaluate_claim_state(
             ((u, loc) for u, anchor, loc in cited_urls if _is_accessible_anchored(source_rows.get(u), anchor)),
             None,
         )
-        if acc_cited is not None:
+        if passage_checks is not None:
+            # The maintenance projection supplies per-claim observations, never
+            # URL-level approvals. Keep all date, calculation and cascade checks.
+            match = passage_checks.get(claim_key)
+            if not match or not match.get("passage") or match.get("reason"):
+                blocking_reasons.append("no_verified_passage")
+            else:
+                selected_url = match["url"]
+                selected_section = next((loc for u, _, loc in cited_urls if u == selected_url),
+                                        "Verified alternate programme table")
+                fingerprint = match["passage"]
+                evidence_type = "automated_passage_check"
+        elif acc_cited is not None:
             selected_url, acc_loc = acc_cited
             if acc_loc:
                 selected_section = acc_loc

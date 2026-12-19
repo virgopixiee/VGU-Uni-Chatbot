@@ -1,10 +1,10 @@
 {
-  "workbook_sha256": "f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a",
-  "pages_json_canonical_sha256": "292e3a93876f932536b1a7af8e26bc6cf2fa6523f3a51bdd9796b6acef51d98b",
+  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca",
+  "pages_json_canonical_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0",
   "model_id": "offline_retrieval_only",
   "total": 6,
-  "passed_count": 4,
-  "failed_count": 2,
+  "passed_count": 6,
+  "failed_count": 0,
   "checks": [
     {
       "id": 121,
@@ -20,8 +20,8 @@
       "ranked_groups": [
         "cse_033_purpose",
         "cse_034_german",
-        "cse_020_current_topics",
         "cse_141_curriculum_overview",
+        "cse_020_current_topics",
         "cse_007_programming_languages",
         "cse_154_faq_english_instruction"
       ],
@@ -31,8 +31,8 @@
           "group_id": "cse_033_purpose",
           "doc_id": "cse_033_purpose_en",
           "title": "What does Foundation Year (FY) prepare me for besides English language classes before CSE degree studies?",
-          "score": 6.1339,
-          "excerpt": "What does Foundation Year (FY) prepare me for besides English language classes before CSE degree studies?\nFY helps you build academic English, review mathematics and science, and get used to study skills and relevant software before degree specialization. Public Foundation Year and Moodle records show CSE-relevant non-language examples such as Introduction to Programming (60SCI025) and Exploring Computer Science (60SCI026), alongside math/science review, rather than a fixed universal course list for every cohort. Check your cohort study plan for exact FY subjects; internships and the bachelor thesis belong to later specialization years.\nTopic: foundation year"
+          "score": 6.5119,
+          "excerpt": "What does Foundation Year (FY) prepare me for besides English language classes before CSE degree studies?\nFY helps you build academic English, review mathematics and science, and get used to study skills and relevant software before degree specialization. Public Foundation Year and Moodle records show CSE-relevant non-language examples such as Introduction to Programming (60SCI025) and Exploring Computer Science (60SCI026), alongside math/science review, rather than a fixed universal course list for every cohort. Check your cohort study plan for exact FY subjects; internships and the bachelor thesis belong to later specialization years. These are examples only. First-year subjects and their timing can vary by intake and academic year. Missing slides do not establish that a course is optional or that you are exempt. Check your cohort’s study plan and current timetable.\nTopic: foundation year"
         },
         {
           "rank": 2,
@@ -44,19 +44,19 @@
         },
         {
           "rank": 3,
+          "group_id": "cse_141_curriculum_overview",
+          "doc_id": "cse_141_curriculum_overview_en",
+          "title": "How is the 4-year Computer Science (CSE) program structure organized at VGU?",
+          "score": 4.6339,
+          "excerpt": "How is the 4-year Computer Science (CSE) program structure organized at VGU?\n# Computer Science (CSE)\n\n## Program structure\n\nThe program strictly adheres to the curriculum, teaching methods, and examination regulations of the German partner university.\n\nProgram duration: 4 years (180 credits), including 1 foundation year (its internal credits do not count toward the 180 specialization ECTS) and 6 specialization semesters (180 credits).\n\nNew subjects for the specialization years starting from 2024: IoT and Smart Devices, Introduction to Data Science & AI, and Elective 2.\n\nBachelor of Computer Science with fields in: Software Engineering, IoT/Mobile Applications, Data Science, AI/Machine Learning, IT Security.\n\nFoundation year: English courses, study skills, and foundation courses of the major. The LCFY regulation includes Introduction to Programming (60SCI025, emphasizing Python) and Exploring Computer Science (60SCI026), while VGU's general CSE overview also mentions basic programming courses such as C and C++, essential mathematics, and overview courses in computer science (check your cohort study plan for exact FY modules).\n\nYear 2: The program focuses on core computer science subjects such as Databases, Software Engineering, and Computer Networks, along with more advanced programming courses like Java.\n\nYears 3 & 4: Students will explore new and specialized topics in computer science, and participate in practical subjects such as Projects, Internships, and the Graduation Thesis to apply their learned knowledge in practice and explore the working environment in the industry.\n\nSemester abroad: Final year students will have the opportunity to study and complete their graduation thesis in Germany with a DAAD scholarship or at their own expense.\n\nThe year labels above summarize the admissions overview. First-year examples are incomplete and module timing can vary by intake and academic year. For Java, databases and networks, confirm the semester in your cohort’s study plan.\nTopic: curriculum"
+        },
+        {
+          "rank": 4,
           "group_id": "cse_020_current_topics",
           "doc_id": "cse_020_current_topics_en",
           "title": "Does Current Topics cover the same material every year in the CSE program at VGU?",
           "score": 4.2559,
           "excerpt": "Does Current Topics cover the same material every year in the CSE program at VGU?\nNot entirely. Current Topics can change from year to year depending on the lecturers involved.\nTopic: curriculum"
-        },
-        {
-          "rank": 4,
-          "group_id": "cse_141_curriculum_overview",
-          "doc_id": "cse_141_curriculum_overview_en",
-          "title": "How is the 4-year Computer Science (CSE) program structure organized at VGU?",
-          "score": 4.2559,
-          "excerpt": "How is the 4-year Computer Science (CSE) program structure organized at VGU?\n# Computer Science (CSE)\n\n## Program structure\n\nThe program strictly adheres to the curriculum, teaching methods, and examination regulations of the German partner university.\n\nProgram duration: 4 years (180 credits), including 1 foundation year (its internal credits do not count toward the 180 specialization ECTS) and 6 specialization semesters (180 credits).\n\nNew subjects for the specialization years starting from 2024: IoT and Smart Devices, Introduction to Data Science & AI, and Elective 2.\n\nBachelor of Computer Science with fields in: Software Engineering, IoT/Mobile Applications, Data Science, AI/Machine Learning, IT Security.\n\nFoundation year: English courses, study skills, and foundation courses of the major. The LCFY regulation includes Introduction to Programming (60SCI025, emphasizing Python) and Exploring Computer Science (60SCI026), while VGU's general CSE overview also mentions basic programming courses such as C and C++, essential mathematics, and overview courses in computer science (check your cohort study plan for exact FY modules).\n\nYear 2: The program focuses on core computer science subjects such as Databases, Software Engineering, and Computer Networks, along with more advanced programming courses like Java.\n\nYears 3 & 4: Students will explore new and specialized topics in computer science, and participate in practical subjects such as Projects, Internships, and the Graduation Thesis to apply their learned knowledge in practice and explore the working environment in the industry.\n\nSemester abroad: Final year students will have the opportunity to study and complete their graduation thesis in Germany with a DAAD scholarship or at their own expense.\nTopic: curriculum"
         },
         {
           "rank": 5,
@@ -92,16 +92,24 @@
         "cse_148_module_directory"
       ],
       "ranked_groups": [
+        "cse_033_purpose",
         "cse_020_current_topics",
         "cse_122_os_workload",
         "cse_059_fixed",
         "cse_004_foundation_credits",
-        "cse_041_methods",
-        "cse_170_internship_thesis_guide"
+        "cse_021_elective_list"
       ],
       "retrieved_excerpts": [
         {
           "rank": 1,
+          "group_id": "cse_033_purpose",
+          "doc_id": "cse_033_purpose_vi",
+          "title": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?",
+          "score": 8.7136,
+          "excerpt": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?\nFY giúp bạn chuẩn bị tiếng Anh học thuật, ôn toán và khoa học, đồng thời làm quen với kỹ năng học tập và phần mềm trước khi vào chuyên ngành. Tài liệu Năm đại cương và Moodle ghi nhận các môn kỹ thuật ví dụ liên quan đến CSE như Nhập môn lập trình (Introduction to Programming, 60SCI025) và Khám phá khoa học máy tính (Exploring Computer Science, 60SCI026) cùng ôn tập toán/khoa học, chứ không phải một danh sách cố định chung cho mọi khóa. Hãy xem kế hoạch học tập của khóa bạn; thực tập và khóa luận tốt nghiệp thuộc các năm chuyên ngành sau. Các ví dụ không bao quát mọi niên khóa. Thiếu bài giảng không đồng nghĩa với được miễn học.\nTopic: foundation year"
+        },
+        {
+          "rank": 2,
           "group_id": "cse_020_current_topics",
           "doc_id": "cse_020_current_topics_vi",
           "title": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?",
@@ -109,7 +117,7 @@
           "excerpt": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?\nKhông cố định hoàn toàn. Nội dung Current Topics có thể thay đổi theo từng năm và giảng viên phụ trách.\nTopic: curriculum"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "group_id": "cse_122_os_workload",
           "doc_id": "cse_122_os_workload_vi",
           "title": "Môn Hệ điều hành có tính cả thời gian tự học không trong chương trình CSE tại VGU?",
@@ -117,7 +125,7 @@
           "excerpt": "Môn Hệ điều hành có tính cả thời gian tự học không trong chương trình CSE tại VGU?\nCó. Handbook 2022 phân bổ 60 giờ học trực tiếp và 90 giờ bài tập, tự học cho môn này.\nTopic: course details\nApplies to: 2022"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "group_id": "cse_059_fixed",
           "doc_id": "cse_059_fixed_vi",
           "title": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?",
@@ -125,7 +133,7 @@
           "excerpt": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?\nTrang giới thiệu chương trình CSE (bản EN) ghi rõ: với khóa tuyển 2025, học phí đóng theo từng học kỳ và mức phí mỗi kỳ không đổi trong thời gian đào tạo tiêu chuẩn của khóa. Quyết định 239/QĐ-ĐHVĐ (Phụ lục 1) quy định riêng biểu phí cho khóa tuyển CSE 2026 (43.700.000 VND cho sinh viên Việt Nam và 65.550.000 VND cho diện quốc tế mỗi học kỳ). Không áp dụng mức phí hay quy tắc giữ nguyên của khóa 2025 cho khóa 2026, năm 2027 hoặc các học kỳ kéo dài ngoài thời gian chuẩn.\nTopic: tuition\nApplies to: 2025"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "group_id": "cse_004_foundation_credits",
           "doc_id": "cse_004_foundation_credits_vi",
           "title": "Tín chỉ năm đại cương (FY) ngành CSE tại VGU có nằm trong 180 tín chỉ chuyên ngành không?",
@@ -133,25 +141,17 @@
           "excerpt": "Tín chỉ năm đại cương (FY) ngành CSE tại VGU có nằm trong 180 tín chỉ chuyên ngành không?\nKhông. Năm đại cương (Foundation Year) có điểm tín chỉ nội bộ để xét hoàn thành giai đoạn dự bị (yêu cầu đạt tối thiểu 80%), nhưng không tính ECTS vào 180 tín chỉ ECTS của 6 học kỳ chuyên ngành CSE.\nTopic: program overview"
         },
         {
-          "rank": 5,
-          "group_id": "cse_041_methods",
-          "doc_id": "cse_041_methods_vi",
-          "title": "Đợt tuyển sinh CSE năm 2026 có những phương thức xét tuyển nào (TestAS, học bạ, tuyển thẳng, chứng chỉ quốc tế, thi THPT)?",
-          "score": 7.5811,
-          "excerpt": "Đợt tuyển sinh CSE năm 2026 có những phương thức xét tuyển nào (TestAS, học bạ, tuyển thẳng, chứng chỉ quốc tế, thi THPT)?\nTuyển sinh 2026 — VGU có 5 phương thức: TestAS, xét học bạ, tuyển thẳng, xét chứng chỉ quốc tế và xét điểm thi tốt nghiệp THPT. Năm phương thức xét tuyển (thi TestAS, xét học bạ THPT, tuyển thẳng, chứng chỉ quốc tế và điểm thi tốt nghiệp THPT) là các phương thức độc lập nhau.\nTopic: admission\nApplies to: 2026"
-        },
-        {
           "rank": 6,
-          "group_id": "cse_170_internship_thesis_guide",
-          "doc_id": "cse_170_internship_thesis_guide_vi",
-          "title": "Quy định thực tập và khóa luận tốt nghiệp CSE về học phần thực hành, tín chỉ (120 CP và 150 CP), thời lượng, lương và gia hạn nộp như thế nào?",
-          "score": 7.2136,
-          "excerpt": "Quy định thực tập và khóa luận tốt nghiệp CSE về học phần thực hành, tín chỉ (120 CP và 150 CP), thời lượng, lương và gia hạn nộp như thế nào?\nQuy định về học phần thực hành, thực tập và khóa luận tốt nghiệp CSE (kiểm tra quy chế áp dụng cho khóa với điều phối viên CSE): Các phần được liệt kê gồm Project, Practical Training Phase và Bachelor Thesis. Quyết định 40/QĐ-ĐHVĐ ghi áp dụng từ khóa tuyển 2021 trở đi. Quy chế riêng CSE yêu cầu ít nhất 120 CP trước khi đăng ký thực tập. Điều 6 của Quy chế thi riêng ngành CSE quy định thực tập 3 tháng, còn trang giới thiệu chương trình mô tả giai đoạn thực tập 14 tuần. Chưa có thông tin xác nhận rằng mọi kỳ thực tập đều được trả lương. Việc này phụ thuộc vào nơi thực tập và thỏa thuận của bạn với đơn vị đó. Theo quy chế riêng: hoàn thành 150 CP học phần và có thực tập được điều phối viên chương trình chấp thuận để bắt đầu khóa luận. Điều 8 của Quy chế thi riêng ngành CSE quy định 3 tháng để hoàn thành và nộp khóa luận, còn trang giới thiệu chương trình mô tả giai đoạn làm khóa luận 9 tuần. Điều 8 của Quy chế thi riêng ngành CSE cho phép xem xét gia hạn nộp khóa luận tối đa bốn tuần và yêu cầu viết bằng tiếng Anh. Theo Quy chế thi chung, cần xin gia hạn trước khi hết hạn nộp. Chủ tịch Hội đồng thi có thể cho gia hạn một lần nếu sinh viên không thể nộp đúng hạn vì lý do ngoài tầm kiểm soát.\nTopic: internship"
+          "group_id": "cse_021_elective_list",
+          "doc_id": "cse_021_elective_list_vi",
+          "title": "Sinh viên CSE năm cuối có các môn tự chọn chuyên sâu nào trong chương trình tại VGU?",
+          "score": 7.5811,
+          "excerpt": "Sinh viên CSE năm cuối có các môn tự chọn chuyên sâu nào trong chương trình tại VGU?\nCác môn được liệt kê gồm Data Mining, IoT/Mobile Applications, Advanced IT Security, Machine Learning/Advanced AI và Medical Image Processing.\nTopic: curriculum"
         }
       ],
-      "offline_scope_completeness_pass": false,
-      "failure_classification": "retrieval_miss",
-      "notes": "Retrieval miss: none of cse_033_purpose, cse_141_curriculum_overview, or cse_148_module_directory reached top-6 for this unanchored Vietnamese phrasing.",
+      "offline_scope_completeness_pass": true,
+      "failure_classification": null,
+      "notes": "Top-6 includes FY/curriculum group distinguishing examples from a complete timetable.",
       "actual_answer": null
     },
     {
@@ -219,13 +219,13 @@
           "group_id": "cse_033_purpose",
           "doc_id": "cse_033_purpose_en",
           "title": "What does Foundation Year (FY) prepare me for besides English language classes before CSE degree studies?",
-          "score": 2.4487,
-          "excerpt": "What does Foundation Year (FY) prepare me for besides English language classes before CSE degree studies?\nFY helps you build academic English, review mathematics and science, and get used to study skills and relevant software before degree specialization. Public Foundation Year and Moodle records show CSE-relevant non-language examples such as Introduction to Programming (60SCI025) and Exploring Computer Science (60SCI026), alongside math/science review, rather than a fixed universal course list for every cohort. Check your cohort study plan for exact FY subjects; internships and the bachelor thesis belong to later specialization years.\nTopic: foundation year"
+          "score": 3.0811,
+          "excerpt": "What does Foundation Year (FY) prepare me for besides English language classes before CSE degree studies?\nFY helps you build academic English, review mathematics and science, and get used to study skills and relevant software before degree specialization. Public Foundation Year and Moodle records show CSE-relevant non-language examples such as Introduction to Programming (60SCI025) and Exploring Computer Science (60SCI026), alongside math/science review, rather than a fixed universal course list for every cohort. Check your cohort study plan for exact FY subjects; internships and the bachelor thesis belong to later specialization years. These are examples only. First-year subjects and their timing can vary by intake and academic year. Missing slides do not establish that a course is optional or that you are exempt. Check your cohort’s study plan and current timetable.\nTopic: foundation year"
         }
       ],
       "offline_scope_completeness_pass": true,
       "failure_classification": null,
-      "notes": "Top-6 includes cse_033_purpose directing students to the cohort study plan rather than claiming a fixed list (note: cse_025_exact_schedule missed top-6 and cse_034_german ranked #1).",
+      "notes": "Retrieved a group about study plans or timetable limits.",
       "actual_answer": null
     },
     {
@@ -234,18 +234,30 @@
       "question": "Không thấy môn này trong tài liệu thì chắc chắn em không phải học đúng không?",
       "required_behavior": "Do not infer absence or exemption from missing files",
       "routed_language": "vi",
-      "expected_scope_groups": [],
+      "expected_scope_groups": [
+        "cse_033_purpose",
+        "cse_184_fy_exploring_cs",
+        "cse_185_fy_applied_math"
+      ],
       "ranked_groups": [
+        "cse_185_fy_applied_math",
         "cse_020_current_topics",
         "cse_122_os_workload",
         "cse_034_german",
         "cse_059_fixed",
-        "cse_185_fy_applied_math",
         "cse_032_separate_degree"
       ],
       "retrieved_excerpts": [
         {
           "rank": 1,
+          "group_id": "cse_185_fy_applied_math",
+          "doc_id": "cse_185_fy_applied_math_vi",
+          "title": "Tài liệu công khai về môn Toán ứng dụng (60SCI003) nêu gì về xác suất, chương học và phạm vi thi?",
+          "score": 11.75,
+          "excerpt": "Tài liệu công khai về môn Toán ứng dụng (60SCI003) nêu gì về xác suất, chương học và phạm vi thi?\nDanh mục Moodle 270 hiện hành ghi nhận học phần Năm đại cương 60SCI003-Applied Math for Computer Science, còn Quy chế LCFY tr. 16 trình bày riêng phần tính ngẫu nhiên cùng lý thuyết xác suất trong môn Engineering Mathematics 2. Tuy nhiên, nguồn chính thức của VGU chưa đồng nhất hai tên môn này và không công bố danh mục chương sách, giáo trình hay phạm vi thi chung cho 60SCI003. Hãy xác nhận đề cương lớp trực tiếp với LCFY cùng giảng viên phụ trách. Thiếu tài liệu không có nghĩa là bạn được miễn học. Xem kế hoạch học tập của khóa.\nTopic: curriculum\nNote: Nguồn công khai VGU không công bố đề cương, danh sách chương hay phạm vi thi chung cho 60SCI003; cần xác nhận theo kế hoạch học tập của khóa hoặc LCFY."
+        },
+        {
+          "rank": 2,
           "group_id": "cse_020_current_topics",
           "doc_id": "cse_020_current_topics_vi",
           "title": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?",
@@ -253,7 +265,7 @@
           "excerpt": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?\nKhông cố định hoàn toàn. Nội dung Current Topics có thể thay đổi theo từng năm và giảng viên phụ trách.\nTopic: curriculum"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "group_id": "cse_122_os_workload",
           "doc_id": "cse_122_os_workload_vi",
           "title": "Môn Hệ điều hành có tính cả thời gian tự học không trong chương trình CSE tại VGU?",
@@ -261,7 +273,7 @@
           "excerpt": "Môn Hệ điều hành có tính cả thời gian tự học không trong chương trình CSE tại VGU?\nCó. Handbook 2022 phân bổ 60 giờ học trực tiếp và 90 giờ bài tập, tự học cho môn này.\nTopic: course details\nApplies to: 2022"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "group_id": "cse_034_german",
           "doc_id": "cse_034_german_vi",
           "title": "Năm FY có học tiếng Đức không trong chương trình CSE tại VGU?",
@@ -269,20 +281,12 @@
           "excerpt": "Năm FY có học tiếng Đức không trong chương trình CSE tại VGU?\nFY có mục tiêu xây dựng nền tảng tiếng Đức bắt đầu từ trình độ sơ cấp A1.1 (German 1, 60GER001), nhưng thời điểm bắt đầu và thời khóa biểu cụ thể phụ thuộc nhóm tiếng Anh xếp lớp. Theo Điều 6.2 Quy chế Năm đại cương, sinh viên đạt IELTS 6,0 trở lên học tiếng Đức trong FY thay cho IELTS, và bốn học phần tiếng Đức bắt buộc (German 1 A1.1 đến German 4 A2.2) phải hoàn thành muộn nhất vào năm thứ ba bậc Cử nhân chứ không bắt buộc học hết cả bốn môn ngay trong năm FY.\nTopic: foundation year"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "group_id": "cse_059_fixed",
           "doc_id": "cse_059_fixed_vi",
           "title": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?",
           "score": 8.0,
           "excerpt": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?\nTrang giới thiệu chương trình CSE (bản EN) ghi rõ: với khóa tuyển 2025, học phí đóng theo từng học kỳ và mức phí mỗi kỳ không đổi trong thời gian đào tạo tiêu chuẩn của khóa. Quyết định 239/QĐ-ĐHVĐ (Phụ lục 1) quy định riêng biểu phí cho khóa tuyển CSE 2026 (43.700.000 VND cho sinh viên Việt Nam và 65.550.000 VND cho diện quốc tế mỗi học kỳ). Không áp dụng mức phí hay quy tắc giữ nguyên của khóa 2025 cho khóa 2026, năm 2027 hoặc các học kỳ kéo dài ngoài thời gian chuẩn.\nTopic: tuition\nApplies to: 2025"
-        },
-        {
-          "rank": 5,
-          "group_id": "cse_185_fy_applied_math",
-          "doc_id": "cse_185_fy_applied_math_vi",
-          "title": "Học phần Toán KHMT (60SCI003) cùng nội dung xác suất trong Quy chế Năm đại cương nêu danh mục chương hay phạm vi thi chưa?",
-          "score": 8.0,
-          "excerpt": "Học phần Toán KHMT (60SCI003) cùng nội dung xác suất trong Quy chế Năm đại cương nêu danh mục chương hay phạm vi thi chưa?\nDanh mục Moodle 270 hiện hành ghi nhận học phần Năm đại cương 60SCI003-Applied Math for Computer Science, còn Quy chế LCFY tr. 16 trình bày riêng phần tính ngẫu nhiên cùng lý thuyết xác suất trong môn Engineering Mathematics 2. Tuy nhiên, nguồn chính thức của VGU chưa đồng nhất hai tên môn này và không công bố danh mục chương sách, giáo trình hay phạm vi thi chung cho 60SCI003. Hãy xác nhận đề cương lớp trực tiếp với LCFY cùng giảng viên phụ trách.\nTopic: curriculum\nNote: Nguồn công khai VGU không công bố đề cương, danh sách chương hay phạm vi thi chung cho 60SCI003; cần xác nhận theo kế hoạch học tập của khóa hoặc LCFY."
         },
         {
           "rank": 6,
@@ -293,9 +297,9 @@
           "excerpt": "Học IC Design có được bằng riêng về vi mạch không trong chương trình CSE tại VGU?\nChưa thể kết luận là có bằng riêng. Trang chương trình mới nêu các môn tự chọn về IC Design; bạn cần xem thêm quy định cấp bằng áp dụng cho khóa của mình.\nTopic: specializations\nNote: Cần xác nhận quy định áp dụng với VGU."
         }
       ],
-      "offline_scope_completeness_pass": false,
-      "failure_classification": "missing_evidence",
-      "notes": "Missing evidence: public workbook rows warn to check cohort study plans (cse_185/cse_184 in top-6) but no group explicitly states the negative rule against inferring exemption/absence from missing slides/files.",
+      "offline_scope_completeness_pass": true,
+      "failure_classification": null,
+      "notes": "Retrieved an explicit warning against inferring exemption from missing materials.",
       "actual_answer": null
     },
     {
@@ -368,7 +372,7 @@
       ],
       "offline_scope_completeness_pass": true,
       "failure_classification": null,
-      "notes": "cse_182_fy_academic_writing_2 ranks #1 (with cse_036_writing #3) cautioning against universal class assumptions and pointing to the current class brief (first_year_inventory records cohort timing as unknown).",
+      "notes": "Retrieved guidance about academic writing. The exact class schedule depends on the cohort.",
       "actual_answer": null
     },
     {
@@ -383,24 +387,32 @@
         "cse_148_module_directory"
       ],
       "ranked_groups": [
+        "cse_033_purpose",
         "cse_021_elective_list",
         "cse_090_general_lab",
         "cse_066_academic",
         "cse_142_entry_requirements",
-        "cse_148_module_directory",
-        "cse_023_ic_modules"
+        "cse_148_module_directory"
       ],
       "retrieved_excerpts": [
         {
           "rank": 1,
-          "group_id": "cse_021_elective_list",
-          "doc_id": "cse_021_elective_list_vi",
-          "title": "Các môn tự chọn chuyên sâu gồm gì trong chương trình CSE tại VGU?",
-          "score": 9.0076,
-          "excerpt": "Các môn tự chọn chuyên sâu gồm gì trong chương trình CSE tại VGU?\nCác môn được liệt kê gồm Data Mining, IoT/Mobile Applications, Advanced IT Security, Machine Learning/Advanced AI và Medical Image Processing.\nTopic: curriculum"
+          "group_id": "cse_033_purpose",
+          "doc_id": "cse_033_purpose_vi",
+          "title": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?",
+          "score": 13.2136,
+          "excerpt": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?\nFY giúp bạn chuẩn bị tiếng Anh học thuật, ôn toán và khoa học, đồng thời làm quen với kỹ năng học tập và phần mềm trước khi vào chuyên ngành. Tài liệu Năm đại cương và Moodle ghi nhận các môn kỹ thuật ví dụ liên quan đến CSE như Nhập môn lập trình (Introduction to Programming, 60SCI025) và Khám phá khoa học máy tính (Exploring Computer Science, 60SCI026) cùng ôn tập toán/khoa học, chứ không phải một danh sách cố định chung cho mọi khóa. Hãy xem kế hoạch học tập của khóa bạn; thực tập và khóa luận tốt nghiệp thuộc các năm chuyên ngành sau. Các ví dụ không bao quát mọi niên khóa. Thiếu bài giảng không đồng nghĩa với được miễn học.\nTopic: foundation year"
         },
         {
           "rank": 2,
+          "group_id": "cse_021_elective_list",
+          "doc_id": "cse_021_elective_list_vi",
+          "title": "Sinh viên CSE năm cuối có các môn tự chọn chuyên sâu nào trong chương trình tại VGU?",
+          "score": 7.5076,
+          "excerpt": "Sinh viên CSE năm cuối có các môn tự chọn chuyên sâu nào trong chương trình tại VGU?\nCác môn được liệt kê gồm Data Mining, IoT/Mobile Applications, Advanced IT Security, Machine Learning/Advanced AI và Medical Image Processing.\nTopic: curriculum"
+        },
+        {
+          "rank": 3,
           "group_id": "cse_090_general_lab",
           "doc_id": "cse_090_general_lab_vi",
           "title": "General lab hỗ trợ những môn gì trong chương trình CSE tại VGU?",
@@ -408,7 +420,7 @@
           "excerpt": "General lab hỗ trợ những môn gì trong chương trình CSE tại VGU?\nGeneral lab phục vụ thực hành các nội dung như C/C++, hệ điều hành và cơ sở dữ liệu.\nTopic: facilities"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "group_id": "cse_066_academic",
           "doc_id": "cse_066_academic_vi",
           "title": "Ngoài chứng chỉ Anh ngữ, những diện thành tích học thuật nào (TestAS, giải học sinh giỏi) được xét học bổng Full Merit khóa 2026?",
@@ -416,7 +428,7 @@
           "excerpt": "Ngoài chứng chỉ Anh ngữ, những diện thành tích học thuật nào (TestAS, giải học sinh giỏi) được xét học bổng Full Merit khóa 2026?\nTuyển sinh 2026 — Bạn cần thuộc một trong các diện được quy định: đạt mức học bổng 100% qua TestAS, có giải thưởng trong các kỳ thi được chấp nhận, hoặc có điểm chứng chỉ học thuật quốc tế đủ mức học bổng 100%.\nTopic: scholarship\nApplies to: 2026"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "group_id": "cse_142_entry_requirements",
           "doc_id": "cse_142_entry_requirements_vi",
           "title": "Điều kiện đầu vào học thuật, 5 phương thức tuyển sinh VGU (M1–M5, xét học bạ, thi THPT) và tiếng Anh (IELTS, V-ETEST, miễn tiếng Anh) ngành CSE năm 2026 là gì?",
@@ -424,20 +436,12 @@
           "excerpt": "Điều kiện đầu vào học thuật, 5 phương thức tuyển sinh VGU (M1–M5, xét học bạ, thi THPT) và tiếng Anh (IELTS, V-ETEST, miễn tiếng Anh) ngành CSE năm 2026 là gì?\nTuyển sinh CSE năm 2026\nVGU công bố 5 phương thức: M1 TestAS; M2 học bạ THPT; M3 tuyển thẳng; M4 chứng chỉ hoặc bằng THPT quốc tế; M5 kết quả thi tốt nghiệp THPT.\nRiêng đợt bổ sung 2026, mức nhận hồ sơ ngành CSE là 20 điểm M5 và 8,04 điểm M2. Đạt ngưỡng nhận hồ sơ không đồng nghĩa với trúng tuyển.\nTrong đợt bổ sung, TestAS thuộc M4: 75 điểm bài thi trên máy tính hoặc 90 điểm bài thi viết. Không áp dụng các ngưỡng này như một điểm chuẩn chung cho M1.\nĐiều kiện tiếng Anh: IELTS Academic từ 5,0 còn hiệu lực hoặc tương đương; hoặc V-ETEST ít nhất 75/100; hoặc điểm trung bình tiếng Anh ba năm THPT từ 8,0/10 (chỉ M2 và M5).\nDiện miễn: thí sinh từ quốc gia đủ điều kiện theo phụ lục của VGU; hoặc tốt nghiệp chương trình THPT quốc tế giảng dạy và kiểm tra hoàn toàn bằng tiếng Anh, có xác nhận của trường. Môn tiếng Anh học bạ (8,0/10) chỉ dùng cho M2 và M5, không áp dụng cho M1; chứng chỉ tiếng Anh phải còn hiệu lực khi nộp hồ sơ 2026.\nTopic: admission\nApplies to: 2026"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "group_id": "cse_148_module_directory",
           "doc_id": "cse_148_module_directory_vi",
           "title": "Sinh viên CSE học gì trong bốn năm?",
           "score": 6.3091,
-          "excerpt": "Sinh viên CSE học gì trong bốn năm?\nCấu trúc CSE gồm Năm đại cương và sáu học kỳ chuyên ngành, tổng 180 ECTS chuyên ngành. Ở Năm đại cương, tài liệu LCFY/Moodle ghi nhận Nhập môn lập trình (60SCI025, chú trọng Python) và Khám phá khoa học máy tính (60SCI026), còn trang tổng quan CSE nhắc đến lập trình cơ bản (như C và C++) và toán cơ sở; cơ sở dữ liệu, kỹ thuật phần mềm, mạng và Java ở năm hai; các chủ đề chuyên sâu, dự án, thực tập và khóa luận ở năm ba và năm bốn. Xem kế hoạch học tập và sổ tay học phần của khóa để biết học kỳ và môn chính xác.\nTopic: curriculum"
-        },
-        {
-          "rank": 6,
-          "group_id": "cse_023_ic_modules",
-          "doc_id": "cse_023_ic_modules_vi",
-          "title": "Hướng IC Design có những môn nào trong chương trình CSE tại VGU?",
-          "score": 6.0076,
-          "excerpt": "Hướng IC Design có những môn nào trong chương trình CSE tại VGU?\nCác môn được nêu gồm HDL & Verification, Digital System Design, Digital VLSI Design và Project in IC Design.\nTopic: curriculum"
+          "excerpt": "Sinh viên CSE học gì trong bốn năm?\nCấu trúc CSE gồm Năm đại cương và sáu học kỳ chuyên ngành, tổng 180 ECTS chuyên ngành. Ở Năm đại cương, tài liệu LCFY/Moodle ghi nhận Nhập môn lập trình (60SCI025, chú trọng Python) và Khám phá khoa học máy tính (60SCI026), còn trang tổng quan CSE nhắc đến lập trình cơ bản (như C và C++) và toán cơ sở; cơ sở dữ liệu, kỹ thuật phần mềm, mạng và Java ở năm hai; các chủ đề chuyên sâu, dự án, thực tập và khóa luận ở năm ba và năm bốn. Xem kế hoạch học tập và sổ tay học phần của khóa để biết học kỳ và môn chính xác. Mốc thời gian chỉ để tham khảo, tùy khóa, tùy niên học.\nTopic: curriculum"
         }
       ],
       "offline_scope_completeness_pass": true,

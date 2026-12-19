@@ -19,41 +19,15 @@ Seven new trilingual `standard`-risk groups (21 rows) plus 15 targeted P0–P2 g
 
 ## Source audit and provenance
 
-All **564 rows** (`188/188` groups) carry structured `claim_evidence` identifiers, review notes, provenance fields, and review dates synchronized with the [source review ledger](eval/reports/source_review.json) (`workbook_sha256`: `f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a`).
+The complete [source workbook](maintenance/master/source.xlsx) has 564 rows across 188 topics. Each topic has English, Vietnamese and German versions. Maintenance compares 295 structured claims across 53 official sources, including public HTML, browser-rendered pages and PDF documents. The [evidence manifest](maintenance/evidence.json) binds the workbook to the stored fingerprints. It contains no full document copies.
 
-The synchronized `2026-12-18` live source audit ([source_audit.json](eval/reports/source_audit.json)) monitors **53 official URLs** (`*.vgu.edu.vn` and `*.frankfurt-university.de`):
-- **22 `accessible` URLs**, **2 `manual_render` URLs** (`vgu.edu.vn/en/bus`, `vgu.edu.vn/vi/bus`), and **29 `unavailable` URLs** (transient `vgu.edu.vn` HTTP `502` / `ReadTimeout` errors during the `2026-12-18` audit pass), with **0 `unanchored_accessible_urls`**.
-- **29 anchored `accessible` URLs** in `data/eval/source_anchors.json` (`0` unmatched in `data/validate.py --strict`), expanded with Moodle category 270 course codes (`60EAP004`, `60SCI025`, `60SCI026`, `60SCI003`, `60GER001`–`60GER004`) and LCFY Regulation EN anchors (`Art. 1.3`, `6.1–6.2`, `9.3`, `pp. 10–18`).
-- **295 `claim_state` records** in `data/eval/claim_state.jsonl`: **`108` `supported`**, **`20` `known_uncertainty`**, and **`167` `unavailable`**.
-- **14 manual source checks** in `data/eval/reports/manual_source_checks.json` remain unbound (`manual_source_checks_accepted: []`, `unresolved_critical_source_urls: 18`) until manual re-verification against the updated `workbook_sha256`.
+The [serving workbook](curated/knowledge_base_v4.xlsx) may contain fewer supported facts. A withdrawn claim stays in the source workbook for recovery. See the [current decision](maintenance/current.json), [claim states](eval/claim_state.jsonl) and [source report](eval/reports/source_audit.json). A machine comparison detects changes to previously recorded evidence. It cannot prove that every sentence was correct at the outset or that a newer policy does not exist elsewhere.
 
 ## Measurement and limitations
 
-| Acceptance evidence at six results (`20` answerable / `27` total per language) | `full@6` | `critical_full@6` | `single_fact@1` | `multi_document` |
-|---|---:|---:|---:|---:|
-| English | 20/20 (100.0%) | 12/12 | 13/14 (92.9%) | 7/7 |
-| Vietnamese | 20/20 (100.0%) | 12/12 | 13/14 (92.9%) | 7/7 |
-| German, offline | 20/20 (100.0%) | 12/12 | 14/14 (100.0%) | 7/7 |
+Use the [maintenance report](maintenance/report.json) for current counts. Each score gives the number of questions with all required evidence among the first six results and the total answerable questions. The [baseline](maintenance/baseline.json) keeps the original question counts and missed IDs. The 318 decision cases, the two supplemental rounds and the six first-year checks have separate failure counts. A retrieval match does not establish the accuracy of the generated reply.
 
-Current benchmark, inventory, and evaluation suite counts total **2,312 active benchmark/matrix queries** plus **400 frozen internal holdout cases** (and **51 unit/pytest tests** in `data/tests/`):
-- **`development.jsonl` (`1,718` cases):** `755` EN (`676` answerable, `79` unanswerable), `755` VI (`676` answerable, `79` unanswerable), and `208` DE (`208` answerable). Every group (`188/188`) meets the `>= 2 EN / >= 2 VI / >= 1 DE` minimum, all `77` critical groups have `>= 3` boundary cases in EN and VI, and EN/VI each include `55` cross-hop and `79` unsupported cases (`35/35` new `dev_182`–`dev_188` cases pass at `full@6`).
-- **`acceptance.jsonl` (`81` cases):** `27` EN, `27` VI, and `27` DE (`20` answerable and `7` unanswerable per language).
-- **`eval.jsonl` (`77` general regression cases):** `21` EN (`18` answerable), `42` VI (`35` answerable), and `14` DE (`12` answerable).
-- **`cross_year_live_audit.jsonl` (`18` cases):** **`7` EN and `11` VI** live-answer audit probes targeting 2026 SAT admission (`1150`) vs scholarship (`1280`/`1361`/`1451`), pre-2026 & 2026 main-round cutoff boundaries, 2027 future-year refusals, and the 4 Streamlit starter prompts.
-- **`first_year_inventory.jsonl` (`56` records):** Audited Foundation Year course inventory and public LCFY/Moodle coverage records.
-- **`decision_matrix.jsonl` (`318` cases) & `saturation_round_1/2.jsonl` (`50+50` cases):** Matrix across `12` families / `36` student/parent decisions (`150` EN, `168` VI; `EN 114/114 = 100.0%`, `VI 127/132 = 96.2%`, `critical 100.0%` in both EN and VI; `4/6` `scope_checks_121_126.json` passed; `112` distinct matrix-required claims: `31` `supported`, `16` `known_uncertainty`, `65` `unavailable`; `failure_diagnostics.jsonl`: `40` failures — `25` `competing_evidence`, `7` `missing_evidence`, `8` `retrieval_miss`), plus saturation rounds (`EN 25/25` & `24/24`; `VI 18/22 = 81.8% -> 22/24 = 91.7%`; `2 -> 1` new in-scope decisions, `0` new critical gaps). See [decision_matrix_report.json](eval/reports/decision_matrix_report.json).
-- **`holdout_internal_v2.jsonl` (`400` archived cases):** `200` paired EN/VI scenarios (`150` answerable, `50` unanswerable per language), frozen and untouched (`holdout_cases: 0` in `coverage.json`).
-
-| Complete evidence at six results (`release.json`) | English | Vietnamese | German offline |
-|---|---:|---:|---:|
-| Acceptance (`20` answerable / lang) | 20/20 (100.0%) | 20/20 (100.0%) | 20/20 (100.0%) |
-| General regression (`eval`, `18`/`35`/`12` answerable) | 16/18 (88.9%) | 30/35 (85.7%) | 10/12 (83.3%) |
-| Development (`676`/`676`/`208` answerable) | 631/676 (93.3%) | 570/676 (84.3%) | 165/208 (79.3%) |
-| Development multi-document (`cross_hop`) | 49/55 (89.1%) | 37/55 (67.3%) | — |
-
-All 4 Streamlit frontend starter prompts (`workflow_145_vi`, `workflow_147_vi`, `workflow_161_vi`, `workflow_166_vi`) pass (`cse_147` ranks `#1`), and `workflow_167_en` passes (`cse_167_thesis_extension_en` at rank `#6`, `missing_claims: []`). Original pre-M2 Vietnamese development cases hold `556/662` (`84.0%` vs `555/662` baseline, no decline). Twenty-seed bidirectional page-order permutations yield **0 `critical_order_sensitive_cases`** (`[]`), **`answerable_critical_negative_at_1 == 0`** across all suites, **`language_mismatches == 0`** across `eval`, `acceptance`, and `development`, and maximum full-rate drift of **0.004167 in DE**, **0.007003 in EN**, and **0.006840 in VI**. Retrieval targets (`retrieval_targets_met`) are **`True` for `de`, `en`, and `vi`**, and `benchmark_overlaps` is `[]`. First-year probes (`data/research/first-year-candidate.csv`) recover `cse_182`, `cse_183`, `cse_184`, and `cse_185` at ranks 1–3 on FY writing, citation, programming (`60SCI025`), CS survey (`60SCI026`), and applied math (`60SCI003`) probes (e.g., 101, 105, 106, 113, 114, 116, 117, 118, 119, 120).
-
-Release gate status in [release.json](eval/reports/release.json) (`2026-12-18`, `status: "blocked"`, `rubric_evidence_score: 68.48`, `baseline_snapshot.json` `snapshot_parity_ok: true` with `376` EN+VI pages and live LLM `unavailable`): Gates `A_structure`, `B_factual_integrity`, and `D_coverage` pass (`True`), and `stability` passes (`3.0/3.0`). `C_freshness` is `False` due to unbound `manual_source_checks.json` (`0` accepted) and `29` `unavailable` `vgu.edu.vn` URLs (`502` / `ReadTimeout`), while `E_retrieval`, `F_generated_answers`, and `G_independent_assurance` remain `False` until `holdout.jsonl`, `holdout-review.json`, and live LLM Gate F capture are completed. [Current release report](eval/reports/release.json) · [Coverage report](eval/reports/coverage.json) · [Source audit](eval/reports/source_audit.json) · [Decision matrix report](eval/reports/decision_matrix_report.json)
+The [release check](eval/reports/release.json) remains separate from local maintenance. Existing independent review and generated-answer requirements remain in force. Automatic source checks do not supply human approvals.
 
 ## Open coverage gaps
 

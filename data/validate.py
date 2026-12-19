@@ -49,14 +49,15 @@ def normalized(text):
     return " ".join("".join(ch if ch.isalnum() else " " for ch in text).split())
 
 
-def read_corpus():
+def read_corpus(path=None):
+    book = path or WORKBOOK
     supported = {".xlsx", ".csv", ".md", ".txt"}
     inputs = [
-        p for p in WORKBOOK.parent.rglob("*")
+        p for p in book.parent.rglob("*")
         if p.is_file() and p.suffix.lower() in supported and not p.name.startswith("~$")
     ]
-    require(inputs == [WORKBOOK], "Expected one serving dataset in data/curated.")
-    workbook = load_workbook(WORKBOOK, read_only=True)
+    require(inputs == [book], "Expected one serving dataset in data/curated.")
+    workbook = load_workbook(book, read_only=True)
     try:
         require(workbook.sheetnames == ["Sheet1"], "Expected one serving sheet named Sheet1.")
         cells = iter(workbook["Sheet1"].iter_rows())
@@ -127,6 +128,14 @@ def read_cases(suite):
 
 
 def validate_evaluation(corpus, groups):
+    # Quarantined evidence still counts in the original evaluation denominator.
+    # Validate its original exact offsets only after verifying the entire projection.
+    # Retrieval itself always reads the actual served rows.
+    reference = corpus
+    manifest = DATA / "maintenance" / "current.json"
+    if manifest.exists():
+        from quarantine import projected_reference
+        reference = projected_reference(corpus, json.loads(manifest.read_text(encoding="utf-8")))
     serving_questions = {normalized(row["question"]) for row in corpus.values()}
     seen_queries = set()
     seen_questions = set()
@@ -171,7 +180,7 @@ def validate_evaluation(corpus, groups):
                 require(corpus[negative]["group_id"] not in case["acceptable_groups"],
                         f"Hard negative {negative} belongs to an acceptable group for {query_id}.")
             for evidence in case["gold"]:
-                validate_item(evidence, corpus, case)
+                validate_item(evidence, reference, case)
                 span_count += len(evidence["spans"])
             if "claims" in case:
                 require(bool(case["claims"]) == answerable, f"Invalid claim count in {query_id}.")
@@ -180,7 +189,7 @@ def validate_evaluation(corpus, groups):
                 for claim in case["claims"]:
                     require(bool(claim["alternatives"]), f"Unsupported claim in {query_id}.")
                     for evidence in claim["alternatives"]:
-                        validate_item(evidence, corpus, case)
+                        validate_item(evidence, reference, case)
         for scenario, translations in scenarios.items():
             require(Counter(case["language"] for case in translations) == dict.fromkeys(LANGUAGES, 1),
                     f"Expected exactly one case per language in {scenario}.")

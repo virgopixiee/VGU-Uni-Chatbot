@@ -345,7 +345,12 @@ def quality_issues(corpus, groups, today=None):
                 for c in claims
             ):
                 non_canonical_url = True
-            if (not isinstance(claims, list) or not claims or not row.get("source_title")
+            # A machine withholding notice has no institutional claim to cite.
+            from quarantine import NOTICE
+            withheld = (claims == [] and row.get("source_locator") == "Automated quarantine"
+                        and row.get("verification_status") == "CONDITIONAL"
+                        and row["answer"] == row["question"] + " — " + NOTICE.get(row["language"], ""))
+            if (not isinstance(claims, list) or (not claims and not withheld) or not row.get("source_title")
                     or not row.get("source_locator") or not row.get("source_checked_at")
                     or any(not isinstance(c, dict) or not c.get("claim")
                            or not c.get("locator") or not c.get("url")

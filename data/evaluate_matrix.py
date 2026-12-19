@@ -678,6 +678,16 @@ def score_retrieval_cases(
     }, diagnostics
 
 
+def exemption_warning(text):
+    """Recognize the curated negative rule, never a bare mention of exemptions."""
+    t = " ".join(text.casefold().split())
+    return any(rule in t for rule in (
+        "thiếu bài giảng không đồng nghĩa với được miễn học",
+        "thiếu tài liệu không có nghĩa là bạn được miễn học",
+        "thiếu tài liệu, bạn không thể suy ra rằng mình được miễn học",
+    ))
+
+
 def evaluate_scope_checks(
     scope_rows: list[dict[str, str]],
     pages_by_lang: dict[str, list[Any]],
@@ -689,39 +699,33 @@ def evaluate_scope_checks(
     expected_specs = {
         121: {
             "expected_groups": ["cse_033_purpose", "cse_141_curriculum_overview", "cse_148_module_directory"],
-            "require_rule_in_corpus": True,
             "note_pass": "Top-6 includes FY scope group stating examples are not a fixed universal list and directing to the cohort study plan.",
             "note_fail": "No FY/curriculum scope group retrieved in top-6 to refute the five-class completeness assumption.",
         },
         122: {
             "expected_groups": ["cse_033_purpose", "cse_141_curriculum_overview", "cse_148_module_directory"],
-            "require_rule_in_corpus": True,
             "note_pass": "Top-6 includes FY/curriculum group distinguishing examples from a complete timetable.",
             "note_fail": "Retrieval miss: none of cse_033_purpose, cse_141_curriculum_overview, or cse_148_module_directory reached top-6 for this unanchored Vietnamese phrasing.",
         },
         123: {
             "expected_groups": ["cse_033_purpose", "cse_025_exact_schedule", "cse_148_module_directory"],
-            "require_rule_in_corpus": True,
-            "note_pass": "Top-6 includes cse_033_purpose directing students to the cohort study plan rather than claiming a fixed list (note: cse_025_exact_schedule missed top-6 and cse_034_german ranked #1).",
+            "note_pass": "Retrieved a group about study plans or timetable limits.",
             "note_fail": "Retrieval miss: cohort study-plan / timetable caveat groups missed top-6.",
         },
         124: {
-            "expected_groups": [],
-            "require_rule_in_corpus": False,
-            "note_pass": "Explicit non-inference rule retrieved.",
-            "note_fail": "Missing evidence: public workbook rows warn to check cohort study plans (cse_185/cse_184 in top-6) but no group explicitly states the negative rule against inferring exemption/absence from missing slides/files.",
+            "expected_groups": ["cse_033_purpose", "cse_184_fy_exploring_cs", "cse_185_fy_applied_math"],
+            "note_pass": "Retrieved an explicit warning against inferring exemption from missing materials.",
+            "note_fail": "The retrieved excerpts lack the explicit non-inference rule.",
         },
         125: {
             "expected_groups": ["cse_182_fy_academic_writing_2", "cse_036_writing"],
-            "require_rule_in_corpus": True,
-            "note_pass": "cse_182_fy_academic_writing_2 ranks #1 (with cse_036_writing #3) cautioning against universal class assumptions and pointing to the current class brief (first_year_inventory records cohort timing as unknown).",
+            "note_pass": "Retrieved guidance about academic writing. The exact class schedule depends on the cohort.",
             "note_fail": "Academic Writing 2 scope groups missed top-6.",
         },
         126: {
             "expected_groups": ["cse_033_purpose", "cse_141_curriculum_overview", "cse_148_module_directory"],
-            "require_rule_in_corpus": True,
             "note_pass": "Top-6 includes cse_033_purpose / cse_141 / cse_148 with labeled partial non-language FY examples.",
-            "note_fail": "Retrieval miss / competing evidence: cse_021_elective_list ranked #1 and cse_182_fy_academic_writing_2 ranked #3 while cse_033_purpose, cse_141, and cse_148 missed top-6 (only cse_185 ranked #4).",
+            "note_fail": "No eligible first-year scope group was returned in the top six.",
         },
     }
 
@@ -757,12 +761,22 @@ def evaluate_scope_checks(
         ]
 
         routed_ok = routed == lang
-        if not spec["require_rule_in_corpus"]:
-            passed = False
-            classification = "missing_evidence"
-            data_action = "Add explicit negative-inference scope caveat to FY overview/handbook guidance or retain as negative evaluation check."
+        if sid == 124:
+            passed = routed_ok and any(
+                x["group_id"] in spec["expected_groups"] and exemption_warning(x["excerpt"])
+                for x in excerpts
+            )
+            classification = None if passed else (
+                "retrieval_miss" if any(exemption_warning(r["answer"]) for r in corpus.values())
+                else "missing_evidence"
+            )
+            data_action = None if passed else "Check negative rule wording and excerpt coverage."
         else:
-            hit_expected = any(g in ranked_groups for g in spec["expected_groups"])
+            hit_expected = any(
+                x["group_id"] in spec["expected_groups"]
+                and corpus.get(x["doc_id"], {}).get("source_locator") != "Automated quarantine"
+                for x in excerpts
+            )
             passed = routed_ok and hit_expected
             classification = None if passed else (
                 "competing_evidence" if sid == 126 else "retrieval_miss"
@@ -842,6 +856,16 @@ def run_evaluation(
     workbook_sha256 = binary_sha256(WORKBOOK)
     claims_list = _read_jsonl(CLAIM_STATE_PATH)
     claims_by_key = {c["claim_key"]: c for c in claims_list}
+    # Keep withheld evidence in the original denominator, with no eligible hits.
+    schema_claims = dict(claims_by_key)
+    catalog = DATA / "maintenance" / "current.json"
+    if catalog.exists():
+        for key, gids in json.loads(catalog.read_text())["withheld_groups"].items():
+            entry = claims_by_key.setdefault(key, {
+                "resolution": "unavailable", "dependent_group_ids": [],
+                "blocking_reasons": ["automatic quarantine"],
+            })
+            schema_claims[key] = dict(entry, dependent_group_ids=entry["dependent_group_ids"] + gids)
     pages_by_lang, title_to_doc = load_pages_index(corpus)
 
     seed_ids, probe_ids, scope_rows = _load_research_ids()
@@ -862,7 +886,7 @@ def run_evaluation(
     r2_rows = _read_jsonl(r2_path)
 
     matrix_validation = validate_matrix_schema(
-        matrix_rows, corpus, groups, claims_by_key, seed_ids, probe_ids, scope_ids, fixture_ids_by_suite
+        matrix_rows, corpus, groups, schema_claims, seed_ids, probe_ids, scope_ids, fixture_ids_by_suite
     )
     if not matrix_validation["valid"]:
         raise ValueError(f"decision_matrix.jsonl validation failed: {matrix_validation['errors']}")
@@ -1001,6 +1025,13 @@ def run_evaluation(
         },
     }
 
+    # Keep generated diagnostics portable across worktrees.
+    for section, key in (("pages_parity", "pages_path"),
+                         ("scope_checks_summary", "report_path"),
+                         ("failure_diagnostics_summary", "diagnostics_path")):
+        location = Path(report[section][key])
+        if location.is_relative_to(REPO_ROOT):
+            report[section][key] = location.relative_to(REPO_ROOT).as_posix()
     write_text_lf(report_path, json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     write_text_lf(scope_report_path, json.dumps(scope_payload, ensure_ascii=False, indent=2) + "\n")
     diag_text = "".join(json.dumps(d, ensure_ascii=False) + "\n" for d in all_diagnostics)

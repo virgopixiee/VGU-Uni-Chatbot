@@ -1,8 +1,8 @@
 {
-  "workbook_sha256": "f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a",
-  "pages_json_canonical_sha256": "292e3a93876f932536b1a7af8e26bc6cf2fa6523f3a51bdd9796b6acef51d98b",
+  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca",
+  "pages_json_canonical_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0",
   "pages_parity": {
-    "pages_path": "C:\\Users\\chatbot xxx\\data\\pages.json",
+    "pages_path": "data/pages.json",
     "exists": true,
     "actual_count": 376,
     "expected_count": 376,
@@ -16,7 +16,7 @@
     "status": "unavailable",
     "provider": null,
     "model": null,
-    "reason": "No live LLM reachable. Ollama unreachable at http://localhost:11434/api/tags: [WinError 10061] No connection could be made because the target machine actively refused it Also GEMINI_API_KEY is not set.",
+    "reason": "No live LLM reachable. Ollama unreachable at http://localhost:11434/api/tags: [Errno 1] Operation not permitted Also GEMINI_API_KEY is not set.",
     "actual_answer_mode": "offline_retrieval_only"
   },
   "matrix_validation": {
@@ -56,7 +56,7 @@
         "cases": 150,
         "language_mismatches": 0,
         "hard_negative_at_1": 14,
-        "hard_negative_at_6": 51,
+        "hard_negative_at_6": 52,
         "answerable": 114,
         "direct_answerable": 36,
         "complete_evidence_at_6": 114,
@@ -84,23 +84,23 @@
         "cases": 168,
         "language_mismatches": 0,
         "hard_negative_at_1": 11,
-        "hard_negative_at_6": 38,
+        "hard_negative_at_6": 40,
         "answerable": 132,
         "direct_answerable": 36,
-        "complete_evidence_at_6": 127,
-        "direct_complete_at_6": 35,
+        "complete_evidence_at_6": 130,
+        "direct_complete_at_6": 36,
         "unsupported_total": 36,
         "unsupported_pass": 26,
         "known_uncertainty_total": 52,
-        "known_uncertainty_pass": 48,
+        "known_uncertainty_pass": 50,
         "critical_answerable": 68,
         "critical_complete_at_6": 68,
         "unanswerable_critical_total": 18,
         "unanswerable_adjacent_topic_at_1": 5,
-        "retrieval_miss": 15,
-        "complete_evidence_at_6_rate": 0.9621,
+        "retrieval_miss": 12,
+        "complete_evidence_at_6_rate": 0.9848,
         "critical_complete_at_6_rate": 1.0,
-        "direct_complete_at_6_rate": 0.9722,
+        "direct_complete_at_6_rate": 1.0,
         "targets": {
           "complete_evidence_at_6_ge_0_95": true,
           "critical_complete_at_6_eq_1_0": true,
@@ -133,9 +133,9 @@
       "actual_first_year_experience": {
         "cases": 25,
         "answerable": 19,
-        "complete_evidence_at_6": 17,
+        "complete_evidence_at_6": 19,
         "unsupported_pass": 5,
-        "retrieval_miss": 3
+        "retrieval_miss": 1
       },
       "tuition_and_payment_difficulty": {
         "cases": 29,
@@ -188,9 +188,9 @@
       "campus_life_and_services": {
         "cases": 26,
         "answerable": 20,
-        "complete_evidence_at_6": 19,
+        "complete_evidence_at_6": 20,
         "unsupported_pass": 5,
-        "retrieval_miss": 2
+        "retrieval_miss": 1
       }
     },
     "failed_case_ids": [
@@ -201,8 +201,6 @@
       "dm_lang_entry_ielts_vs_fy_completion_unsupported_en",
       "dm_lang_ept_placement_and_ielts_deadline_unsupported_en",
       "dm_lang_fy_german_track_unsupported_en",
-      "dm_fy_applied_math_and_academic_writing_direct_vi",
-      "dm_fy_applied_math_and_academic_writing_paraphrase_vi",
       "dm_fy_applied_math_and_academic_writing_unsupported_en",
       "dm_schol_merit_tiers_and_full_merit_2026_unsupported_en",
       "dm_schol_merit_tiers_and_full_merit_2026_unsupported_vi",
@@ -221,8 +219,7 @@
       "dm_emp_salary_and_job_guarantees_unsupported_vi",
       "dm_campus_library_hours_and_access_unsupported_vi",
       "dm_support_bhyt_messy_vi",
-      "dm_de_exchange_messy_vi",
-      "dm_campus_clubs_messy_vi"
+      "dm_de_exchange_messy_vi"
     ]
   },
   "saturation_round_1": {
@@ -286,21 +283,21 @@
           "hard_negative_at_1": 1,
           "hard_negative_at_6": 8,
           "answerable": 22,
-          "complete_evidence_at_6": 18,
-          "retrieval_miss": 4,
+          "complete_evidence_at_6": 21,
           "critical_answerable": 9,
-          "critical_complete_at_6": 8,
+          "critical_complete_at_6": 9,
           "known_uncertainty_total": 6,
           "known_uncertainty_pass": 6,
+          "retrieval_miss": 1,
           "missing_evidence": 2,
           "unsupported_total": 1,
           "unsupported_pass": 1,
-          "complete_evidence_at_6_rate": 0.8182,
-          "critical_complete_at_6_rate": 0.8889,
+          "complete_evidence_at_6_rate": 0.9545,
+          "critical_complete_at_6_rate": 1.0,
           "direct_complete_at_6_rate": null,
           "targets": {
-            "complete_evidence_at_6_ge_0_95": false,
-            "critical_complete_at_6_eq_1_0": false,
+            "complete_evidence_at_6_ge_0_95": true,
+            "critical_complete_at_6_eq_1_0": true,
             "direct_complete_at_6_ge_0_90": false,
             "unanswerable_adjacent_topic_at_1_eq_0": true
           }
@@ -310,8 +307,7 @@
         "program_fit_and_alternatives": {
           "cases": 4,
           "answerable": 4,
-          "complete_evidence_at_6": 2,
-          "retrieval_miss": 2
+          "complete_evidence_at_6": 4
         },
         "admission_route_and_timing": {
           "cases": 5,
@@ -321,8 +317,7 @@
         "language_preparation_and_fy_progression": {
           "cases": 4,
           "answerable": 4,
-          "complete_evidence_at_6": 3,
-          "retrieval_miss": 1
+          "complete_evidence_at_6": 4
         },
         "actual_first_year_experience": {
           "cases": 4,
@@ -375,9 +370,6 @@
         }
       },
       "failed_case_ids": [
-        "sat1_03",
-        "sat1_04",
-        "sat1_13",
         "sat1_25",
         "sat1_30",
         "sat1_33"
@@ -444,7 +436,7 @@
           "cases": 25,
           "language_mismatches": 0,
           "hard_negative_at_1": 0,
-          "hard_negative_at_6": 5,
+          "hard_negative_at_6": 6,
           "answerable": 24,
           "complete_evidence_at_6": 22,
           "known_uncertainty_total": 8,
@@ -542,43 +534,43 @@
     "baseline_full_at_6": 555,
     "baseline_answerable": 662,
     "baseline_rate": 0.8384,
-    "pre_m2_vi_full_at_6": 556,
+    "pre_m2_vi_full_at_6": 562,
     "pre_m2_vi_answerable": 662,
-    "pre_m2_vi_rate": 0.8399,
+    "pre_m2_vi_rate": 0.8489,
     "m2_new_vi_full_at_6": 14,
     "m2_new_vi_answerable": 14,
     "current_vi": {
       "cases": 755,
       "language_mismatches": 0,
       "hard_negative_at_1": 2,
-      "hard_negative_at_6": 228,
+      "hard_negative_at_6": 232,
       "critical_negative_at_1": 2,
       "answerable_critical_negative_at_1": 0,
       "unanswerable_adjacent_topic_at_1": 2,
       "answerable": 676,
-      "full_at_1": 384,
-      "any_at_1": 421,
+      "full_at_1": 390,
+      "any_at_1": 427,
       "full_at_3": 520,
-      "any_at_3": 544,
-      "full_at_6": 570,
-      "any_at_6": 585,
+      "any_at_3": 542,
+      "full_at_6": 576,
+      "any_at_6": 588,
       "single_fact": 607,
-      "single_fact_at_1": 369,
+      "single_fact_at_1": 375,
       "critical_answerable": 438,
-      "critical_full_at_6": 389,
-      "all_spans_at_6": 572,
-      "any_span_at_6": 591,
+      "critical_full_at_6": 393,
+      "all_spans_at_6": 577,
+      "any_span_at_6": 593,
       "unanswerable": 79,
       "unanswerable_with_results": 79
     },
-    "current_vi_rate": 0.8432,
+    "current_vi_rate": 0.8521,
     "current_en": {
       "cases": 755,
       "language_mismatches": 0,
-      "hard_negative_at_1": 2,
-      "hard_negative_at_6": 303,
-      "critical_negative_at_1": 2,
-      "answerable_critical_negative_at_1": 0,
+      "hard_negative_at_1": 4,
+      "hard_negative_at_6": 304,
+      "critical_negative_at_1": 4,
+      "answerable_critical_negative_at_1": 2,
       "unanswerable_adjacent_topic_at_1": 2,
       "answerable": 676,
       "full_at_1": 458,
@@ -600,16 +592,15 @@
   },
   "scope_checks_summary": {
     "total": 6,
-    "passed_count": 4,
-    "failed_count": 2,
-    "report_path": "C:\\Users\\chatbot xxx\\data\\eval\\reports\\scope_checks_121_126.json"
+    "passed_count": 6,
+    "failed_count": 0,
+    "report_path": "data/eval/reports/scope_checks_121_126.json"
   },
   "claim_state_matrix_coverage": {
     "distinct_required_claims": 112,
     "resolutions": {
-      "unavailable": 65,
-      "supported": 31,
-      "known_uncertainty": 16
+      "known_uncertainty": 36,
+      "supported": 76
     },
     "note": "Claims backed solely by manual_source_checks.json remain 'unavailable' until manual re-verification against the updated workbook (per SPEC.md §3.1)."
   },
@@ -623,12 +614,12 @@
     "stopping_rule_met": false
   },
   "failure_diagnostics_summary": {
-    "total_failures": 40,
+    "total_failures": 32,
     "by_classification": {
       "competing_evidence": 25,
-      "missing_evidence": 7,
-      "retrieval_miss": 8
+      "retrieval_miss": 4,
+      "missing_evidence": 3
     },
-    "diagnostics_path": "C:\\Users\\chatbot xxx\\data\\eval\\reports\\failure_diagnostics.jsonl"
+    "diagnostics_path": "data/eval/reports/failure_diagnostics.jsonl"
   }
 }

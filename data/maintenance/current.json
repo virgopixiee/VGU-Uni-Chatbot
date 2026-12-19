@@ -1,0 +1,9 @@
+{
+  "blocked": {},
+  "checked_at": "2026-12-19",
+  "master_sha256": "9bc89de1f879c944ca502aa04cf86230b3614d4a602bfc832261cf7a647d5630",
+  "quarantined_groups": [],
+  "reasons": {},
+  "withheld_groups": {},
+  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca"
+}
