@@ -28,7 +28,7 @@ Added 324 boundary questions for the remaining 54 critical groups. All 72 critic
 
 The second internal holdout contains 200 bilingual scenarios and 400 cases. Each serving language contributes 150 answerable and 50 unsupported or clarification cases, including 93 critical answerable and 35 critical unsupported or clarification cases. The first 18 questions and rubrics carry forward. Codex authored and froze the candidate before the larger retrieval run. The release checker detected zero cross-suite or workbook-title overlaps at its configured thresholds. Some evidence spans still cover complete answers.
 
-Decisions 213 and 508 required corpus updates. The exact offsets moved for five general regression, three acceptance, 18 development and eight holdout cases. Their reference text and scoring rules remain in place. The candidate manifest records the pre-migration fixture and corpus hashes. Title edits used regression and development cases. [Candidate manifest](holdout_candidate.json)
+Decisions 213 and 508 required corpus updates. The exact offsets moved for five general regression, three acceptance, 18 development and eight holdout cases. Their reference text and scoring rules remain in place. The candidate manifest records the pre-migration fixture and corpus hashes. Title edits used regression and development cases. See the archived candidate history below.
 
 ## December 16, 2026 — Method 1 admissions boundaries
 
@@ -76,3 +76,13 @@ Added 18 cases across English, Vietnamese and German covering regulatory and ove
   - `data/tests/test_live_eval.py` (`12` tests): validates `run_live_eval.py` provider/model detection, `pages.json` parity, offline mocked-HTTP dry-run capture without fabricating grades, and `cross_year_live_audit.jsonl` schemas, spans, overlaps, and `ChatRequest` length bounds (`2 <= len(question) <= 1000`).
 
 
+
+## Archived candidate history and stress coverage
+
+The earlier internal candidate expanded 18 frozen cases to 400 cases in 200 bilingual pairs. It had no independent review. Decisions 213 and 508 shifted eight evidence offsets without changing the intended answers. The historical fixture digest was `3b3a214d567fefc76a3a808ee27dc798e5b62cc3d539196e63243cfa1229c90e` against workbook `4f42d179c97d3d0a815fd37a8726892dbec42dd2e32995be74b20933f918a8e2`. Preserve this designation separately from any future release evaluation. The original manifest and migration details are available at revision `fb44875`.
+
+All 40 stress IDs (01–20, English and Vietnamese), questions, language codes and target groups match [development.jsonl](../development.jsonl). Use those records for stress cases. All 100 questions in the earlier pipe-delimited list match the [question bank](../../research/question-bank.csv) in order. The inventory generator deliberately narrowed case 17 from groups 28 and 32 to 28, and case 18 from groups 30 and 32 to 30. Preserve these overrides.
+
+## Reverted Vietnamese title trial
+
+Five title changes for groups 061, 043, 038, 041 and 044 were selected using development, regression and acceptance cases. The trial gained 14 development hits within six with no regression-suite losses. Vietnamese internal candidate hits fell from 90 to 87 and critical hits from 66 to 63. Group 041 also overlapped a development question. The changes were reverted. The original report at revision `fb44875` records the exact wording and permutation failures.

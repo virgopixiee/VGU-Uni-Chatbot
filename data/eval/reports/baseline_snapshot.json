@@ -1,8 +1,8 @@
 {
-  "recorded_at": "2026-12-18",
-  "workbook_sha256": "f62bf725ef0c9e9a5a21f9094fe81c382bb7773cf76412e4a591bae41bf0d78a",
-  "pages_json_sha256": "2c687f2710206dc0cf3d46461f9338e788abe5ed1df3c7c14634cd201dcac2f9",
-  "pages_json_canonical_sha256": "292e3a93876f932536b1a7af8e26bc6cf2fa6523f3a51bdd9796b6acef51d98b",
+  "recorded_at": "2026-12-19",
+  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca",
+  "pages_json_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0",
+  "pages_json_canonical_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0",
   "fixture_hashes": {
     "eval": {
       "binary_sha256": "b722fe122efb861f69ac4550b4448a87a22e556f73ed6a286e0952f142e3f796",
@@ -21,7 +21,7 @@
       "canonical_sha256": "b97475d23336e23554133b157b227185690680da05145be37eba16dff1ea8014"
     },
     "holdout_internal_v2": {
-      "binary_sha256": "e521872b9f40e8227829826dd8b0f0b7aeb9ed7bbb05feae93b5a0c1b1e69379",
+      "binary_sha256": "d14523ed7e0161554acb1339fd76984ecf5995539c35f2779fe64e01a8af8e62",
       "canonical_sha256": "d14523ed7e0161554acb1339fd76984ecf5995539c35f2779fe64e01a8af8e62"
     }
   },
@@ -70,5 +70,5 @@
     "data_file": "data/pages.json"
   },
   "live_model_status": "unavailable",
-  "live_model_reason": "No live LLM reachable. Ollama unreachable at http://localhost:11434/api/tags: [WinError 10061] No connection could be made because the target machine actively refused it Also GEMINI_API_KEY is not set."
+  "live_model_reason": "No live LLM reachable. Ollama unreachable at http://localhost:11434/api/tags: [Errno 61] Connection refused Also GEMINI_API_KEY is not set."
 }

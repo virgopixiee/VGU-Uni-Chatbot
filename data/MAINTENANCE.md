@@ -54,3 +54,19 @@ These checks look for missing amounts, absent evidence, incorrect citation index
 Run the capture against the local service serving a freshly built workbook. Verify the served index and supply the actual configured model ID. Keep captures and grading outside Git if they include data that should not be shared. Each manual grade is a JSON object with `case_id`, `attempt`, and boolean flags `correct`, `complete`, `scope_correct`, `behavior_correct`, and `critical_fabrication`. Include integer `citations_supported` and `citations_total`. Mark a claim with the wrong cohort, an invented critical value, or an unsupported private status as a critical failure. Review cited excerpts for support and use the supplied rubric for content and behavior. Review every attempt, including all three critical repetitions.
 
 Aggregate with `python data/evaluate_answers.py --capture CAPTURE.json --grades GRADES.json`. To also compute end-to-end release status, supply the same capture and grades to `data/check_release.py`. The capture identifies the local workbook, fixture, and declared model. The server's status endpoint does not attest the deployed index hash, so verify deployment provenance independently.
+
+## Interpreting a rebuild
+
+Keep a single serving spreadsheet with one Sheet1, the 29 expected columns, stable IDs and one row per language in each group. Run `python scripts/build_pages.py` before `python data/verify_snapshot.py`. The latter replaces the recorded clean snapshot by default. For a diagnostic use a separate `--output` path. Compare the workbook, fixture and index digests against the intended revision. The current projection has 188 groups, 564 rows and 376 distinct serving pages split evenly between English and Vietnamese.
+
+Set PAGES_DATA_FILE to the absolute rebuilt file before application import. Restart the isolated server and check /api/status. Verify loaded content and both language buckets against the file. A page count alone cannot detect a stale index with the same length.
+
+## Source and coverage decisions
+
+The earlier source checklist covered six scanned PDFs and eight rendered pages. Check scanned tables for intact headings, units, dates and row alignment. For rendered pages require the relevant passage after loading. Missing content, contradictory amounts or unclear scope trigger withholding and dependency checks. Compare applicable policies by cohort, programme and date. A newer general summary cannot resolve a conflicting specific rule on its own.
+
+The legacy source records remain for compatibility and tests. They require a matching workbook and unchanged successful source fingerprint, valid dates within 30 days, critical group locators and findings, and genuine reviewer identity and method. Never extend dates or transfer approvals automatically. Automated evidence recovery uses its own fingerprints and requires no scheduled human review.
+
+Use `python data/evaluate_matrix.py` after the build. Classify missing evidence, scope collisions, serialization loss, retrieval misses, competing evidence, generation failures and unstable snapshots separately. Record the specific case, language, decision, year, ordered excerpts and expected behavior. Verify the model output before attributing a generation failure. Keep failures in the denominator.
+
+Earlier expansion targets were 90% direct paths for answerable core decisions, 95% complete evidence within six results per serving language on the new matrix and 100% on its critical subset, with no new critical losses. Check two separate 50-prompt rounds for at most two new in-scope decisions each and no new critical gaps. These are research targets. The executable release gates remain authoritative. Reopen coverage for changed evidence, new intakes, documented contradictions, high-impact gaps or regressions. Avoid adding duplicate records to compensate for a model ignoring correct evidence.

@@ -23,3 +23,10 @@ The regular validator checks the file and fixtures and prints a review queue. `-
 Use `python data/audit_sources.py --output /tmp/vgu-sources.json` to check URLs. Use `--previous` to compare fingerprints. That legacy probe uses a different fingerprint scheme. The maintenance command also handles browser rendering and OCR. Use `python data/evaluate_answers.py --url http://localhost:8000 --model MODEL --output /tmp/vgu-answers.json` when the actual chatbot is available.
 
 See [the data card](DATA_CARD.md), [maintenance instructions](MAINTENANCE.md), [change log](CHANGELOG.md), and [release report](eval/reports/release.json).
+
+## Where to find evidence
+
+- [Maintenance results](maintenance/RESULTS.md) summarize the dated run and remaining gaps. [Current state](maintenance/current.json) identifies the serving workbook. Compare digests before using a report.
+- [Evaluation history](eval/reports/benchmark_changes.md) records fixture changes. [Clean snapshot](eval/reports/baseline_snapshot.json) measures build parity. The [maintenance baseline](maintenance/baseline.json) is the fixed regression reference.
+- The [question bank](research/question-bank.csv), [first-year probes](research/first-year.csv) and [scope checks](research/scope-checks.csv) feed the decision matrix. Historical ranking columns in the bank describe the original experiment.
+- [Exploratory results](exploratory-results/README.md) have a separate publication directory. Run logs never supply facts to the serving workbook.

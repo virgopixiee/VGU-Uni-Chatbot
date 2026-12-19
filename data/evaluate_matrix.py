@@ -452,7 +452,7 @@ def _classify_retrieval_failure(
     hard_neg_at_1: bool,
     claims_by_key: dict[str, dict[str, Any]],
 ) -> tuple[str, str]:
-    """Classify offline retrieval/evidence failures under PLAN.md §6 taxonomy."""
+    """Classify offline retrieval/evidence failures using DIAGNOSTIC_TAXONOMY."""
     if row.get("missing_evidence"):
         return (
             "missing_evidence",

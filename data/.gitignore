@@ -1,2 +1,11 @@
 eval/reports/release_details.json
 eval/reports/live_eval_*.json
+
+# Local campaign artifacts. Publish only sanitized final outputs.
+/exploratory-results/**/.work/
+/exploratory-results/**/*.partial
+/exploratory-results/**/*.tmp
+/exploratory-results/**/*.log
+/exploratory-results/**/*.jsonl
+/exploratory-results/**/*.sqlite*
+/exploratory-results/**/.env*

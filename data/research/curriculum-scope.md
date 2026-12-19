@@ -20,3 +20,15 @@ The [admissions summary](https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/kh
 The [Vietnamese overview](https://tuyensinh.vgu.edu.vn/chuong-trinh-dai-hoc/khoa-hoc-may-tinh) and English overview name Frankfurt UAS, TH Köln and Bonn-Rhein-Sieg UAS. Group 144 already names the three. Programme cooperation alone cannot establish an automatic double degree or a specific exchange place.
 
 The workbook change adds scope guidance to groups 033, 141 and 148 in all three languages. Prior source audits, manual checks and release reports refer to their original workbook digests. Recheck them before release.
+
+## Limits of classroom examples
+
+The December 17 investigation sampled course materials. Its observations describe specific classes. They cannot establish a universal syllabus, a compulsory timetable or placement eligibility.
+
+- Applied Math examples concern probability and statistics. A claim that chapters 1–5 apply to a particular cohort requires evidence linking the course, edition and class.
+- Introduction to Programming examples use Python for branching, loops, functions and collections. A programme language list cannot identify the language of a particular module.
+- Exploring Computer Science examples include number systems, scheduling and concurrency. A textbook contents page alone cannot establish what was taught.
+- German A1.1 examples include introductions and everyday situations. Separate placement, admissions and completion requirements.
+- Academic Writing 2 includes source use and citation examples. Check its scope separately from general English test preparation.
+
+Use the [inventory](../eval/first_year_inventory.jsonl) and [first-year probes](first-year.csv) together. Preserve explicit uncertainty for programme assignment, semester, exemptions and required status.

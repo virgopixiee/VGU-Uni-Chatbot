@@ -106,7 +106,9 @@ def stage(root):
         shutil.copytree(
             DATA.parent / folder,
             root / folder,
-            ignore=shutil.ignore_patterns("__pycache__", ".DS_Store", "*.pyc", ".maintenance.lock"),
+            ignore=shutil.ignore_patterns(
+                "__pycache__", ".DS_Store", "*.pyc", ".maintenance.lock", "exploratory-results"
+            ),
         )
     shutil.copyfile(DATA.parent / "main.py", root / "main.py")
 
