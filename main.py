@@ -8,6 +8,7 @@ from pathlib import Path
 import httpx
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from backend.config import load_settings
@@ -25,6 +26,7 @@ pages: list[Page] = []
 pages_by_lang: dict[str, list[Page]] = {"en": [], "vi": []}
 data_path = Path(settings.data_file)
 web_root = Path(__file__).parent / "static"
+app.mount("/static", StaticFiles(directory=web_root), name="static")
 
 
 class ChatRequest(BaseModel):
