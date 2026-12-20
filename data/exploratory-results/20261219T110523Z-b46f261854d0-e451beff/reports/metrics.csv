@@ -1,0 +1,7 @@
+phase,is_exploratory_language,excluded_from_supported_rates,planned_turns,actual_terminal_turns,valid_http_count,execution_error_count,PASS,PARTIAL,FAIL,EXPECTED_ABSTENTION,UNVERIFIED,pass_rate,pass_or_abstention_rate,fail_rate,latency_p50_ms,latency_p95_ms,latency_max_ms,above_latency_threshold_count,avg_relevance,avg_completeness,avg_excerpt_support,avg_official_evidence_agreement,avg_language_score,avg_citation_validity,avg_consistency,arithmetic_correctness_rate
+broad,False,False,5000,669,665,4,22,182,444,17,0,0.0331,0.0586,0.6677,21204.97,70527.16,111562.05,205,0.7207,0.2889,0.887,0.2863,0.982,0.8555,,1.0
+variations,False,False,1500,0,0,0,0,0,0,0,0,,,,,,,0,,,,,,,,
+conversation,False,False,1800,0,0,0,0,0,0,0,0,,,,,,,0,,,,,,,,
+consistency,False,False,2500,0,0,0,0,0,0,0,0,,,,,,,0,,,,,,,,
+german,True,True,200,0,0,0,0,0,0,0,0,,,,,,,0,,,,,,,,
+supported_overall_en_vi,False,False,10800,669,665,4,22,182,444,17,0,0.0331,0.0586,0.6677,21204.97,70527.16,111562.05,205,0.7207,0.2889,0.887,0.2863,0.982,0.8555,,1.0

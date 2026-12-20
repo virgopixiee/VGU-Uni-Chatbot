@@ -1,0 +1,197 @@
+{
+  "passed": true,
+  "run_id": "20261219T110523Z-b46f261854d0-e451beff",
+  "checked_at_utc": "2026-12-19T11:07:00Z",
+  "recovery_cycles_used": 0,
+  "remote_access": {
+    "repo_url": "https://github.com/virgopixiee/VGU-Uni-Chatbot.git",
+    "main_sha": "b46f261854d0b9db7f9f14b791e2bd6d4fa26df3",
+    "codex_data_sha": "0c41f007d64963d63f35fc1023a348ab259c5436",
+    "read_ok": true,
+    "write_dry_run_ok": true,
+    "verified_at_utc": "2026-12-19T11:05:29Z"
+  },
+  "target": {
+    "repo_url": "https://github.com/virgopixiee/VGU-Uni-Chatbot.git",
+    "ref": "refs/heads/main",
+    "repo_dir": "<HARNESS_ROOT>",
+    "venv_dir": "<HARNESS_ROOT>",
+    "python_exe": "<HARNESS_ROOT>",
+    "remote_sha": "b46f261854d0b9db7f9f14b791e2bd6d4fa26df3",
+    "pinned_sha": "b46f261854d0b9db7f9f14b791e2bd6d4fa26df3",
+    "fast_forwarded": false,
+    "venv_created": true,
+    "pip_installed": true
+  },
+  "pages": {
+    "pages_path": "<HARNESS_ROOT>",
+    "workbook_path": "<HARNESS_ROOT>",
+    "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca",
+    "workbook_total_rows": 564,
+    "workbook_lang_counts": {
+      "vi": 188,
+      "en": 188,
+      "de": 188
+    },
+    "total_pages": 376,
+    "en_pages": 188,
+    "vi_pages": 188,
+    "skipped_rows": 0,
+    "duplicate_ids": 0,
+    "substitutions": 0,
+    "pages_json_sha256": "c998ca3583982c4e35b6d54b7c088081a4c5a235ea3720944027a18faca0fb44",
+    "pages_json_lf_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0",
+    "pages_json_canonical_sha256": "bc1d9b0749846735257750ebf8d637ab09cb5fb82aaa627c939d74f43381a15b",
+    "pages_json_indented_lf_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0"
+  },
+  "in_process": {
+    "pages_data_file_resolved": "<HARNESS_ROOT>",
+    "settings_data_file_resolved": "<HARNESS_ROOT>",
+    "main_data_path_resolved": "<HARNESS_ROOT>",
+    "provider": "ollama",
+    "ollama_model": "gemma3:4b",
+    "gemini_api_key_is_none": true,
+    "total_pages": 376,
+    "en_pages": 188,
+    "vi_pages": 188,
+    "canonical_sha256": "bc1d9b0749846735257750ebf8d637ab09cb5fb82aaa627c939d74f43381a15b",
+    "indented_lf_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0"
+  },
+  "ollama": {
+    "binary_path": "<REDACTED_PATH>",
+    "ollama_url": "http://127.0.0.1:11434",
+    "model": "gemma3:4b",
+    "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "tags_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "installed_now": false,
+    "started_daemon": false,
+    "pulled_model": false,
+    "ps": {
+      "api_ps": {
+        "models": [
+          {
+            "name": "gemma3:4b",
+            "model": "gemma3:4b",
+            "size": 3487804946,
+            "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "gemma3",
+              "families": [
+                "gemma3",
+                "clip"
+              ],
+              "parameter_size": "3.9B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-19T18:34:48.4523897+07:00",
+            "size_vram": 1598774312,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "models": [
+        {
+          "name": "gemma3:4b",
+          "model": "gemma3:4b",
+          "size": 3487804946,
+          "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "gemma3",
+            "families": [
+              "gemma3",
+              "clip"
+            ],
+            "parameter_size": "3.9B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-19T18:34:48.4523897+07:00",
+          "size_vram": 1598774312,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "ps_output": "NAME         ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL               \ngemma3:4b    68ceab7e468a    3.5 GB    54%/46% CPU/GPU    4096       llamacpp    27 minutes from now",
+      "checked_at_utc": "2026-12-19T11:06:55Z"
+    },
+    "verified_at_utc": "2026-12-19T11:06:55Z"
+  },
+  "warmup": {
+    "model": "gemma3:4b",
+    "ollama_url": "http://127.0.0.1:11434",
+    "warmed_up": true,
+    "latency_ms": 1791.97,
+    "done_reason": "length",
+    "ps": {
+      "api_ps": {
+        "models": [
+          {
+            "name": "gemma3:4b",
+            "model": "gemma3:4b",
+            "size": 3487804946,
+            "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "gemma3",
+              "families": [
+                "gemma3",
+                "clip"
+              ],
+              "parameter_size": "3.9B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-19T18:36:57.6979867+07:00",
+            "size_vram": 1598774312,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ]
+      },
+      "models": [
+        {
+          "name": "gemma3:4b",
+          "model": "gemma3:4b",
+          "size": 3487804946,
+          "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "gemma3",
+            "families": [
+              "gemma3",
+              "clip"
+            ],
+            "parameter_size": "3.9B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-19T18:36:57.6979867+07:00",
+          "size_vram": 1598774312,
+          "context_length": 4096,
+          "runner": "llamacpp"
+        }
+      ],
+      "ps_output": "NAME         ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL               \ngemma3:4b    68ceab7e468a    3.5 GB    54%/46% CPU/GPU    4096       llamacpp    29 minutes from now",
+      "checked_at_utc": "2026-12-19T11:06:57Z"
+    },
+    "warmed_up_at_utc": "2026-12-19T11:06:57Z"
+  },
+  "uvicorn": {
+    "host": "127.0.0.1",
+    "port": 64115,
+    "base_url": "http://127.0.0.1:64115",
+    "status": {
+      "provider": "ollama",
+      "indexed_pages": 376
+    },
+    "root_http_status": 200,
+    "static_index_bytes": 2,
+    "static_index_is_placeholder": true,
+    "kept_running": true
+  },
+  "prior_attempts": []
+}

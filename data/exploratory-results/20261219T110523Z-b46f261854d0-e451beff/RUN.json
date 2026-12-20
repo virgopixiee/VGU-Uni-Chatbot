@@ -1,0 +1,193 @@
+{
+  "run_id": "20261219T110523Z-b46f261854d0-e451beff",
+  "tested_main_sha": "b46f261854d0b9db7f9f14b791e2bd6d4fa26df3",
+  "published_branch": "codex/data",
+  "branch_provenance_note": "Evaluated target checkout from remote refs/heads/main; sanitized artifacts published separately to refs/heads/codex/data.",
+  "codex_data_reference_sha": "0c41f007d64963d63f35fc1023a348ab259c5436",
+  "utc_started_at": "2026-12-19T11:05:29Z",
+  "utc_finished_at": "2026-12-20T14:33:32Z",
+  "model": "gemma3:4b",
+  "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca",
+  "pages_json_sha256": "c998ca3583982c4e35b6d54b7c088081a4c5a235ea3720944027a18faca0fb44",
+  "pages_json_canonical_sha256": "bc1d9b0749846735257750ebf8d637ab09cb5fb82aaa627c939d74f43381a15b",
+  "server_page_counts": {
+    "total": 376,
+    "en": 188,
+    "vi": 188
+  },
+  "status": "partial",
+  "completion_status": "partial",
+  "is_incomplete": true,
+  "stop_reason": "user requested early stop",
+  "early_stop_reason": "user requested early stop due to local hardware throughput of ~123-175 turns/hour on 4 GB VRAM / 7.8 GB RAM",
+  "planned_total": 12000,
+  "manifest_frozen_total": 11000,
+  "actual_total": 669,
+  "attempted_total": 670,
+  "valid_total": 665,
+  "failed_total": 4,
+  "retried_total": 18,
+  "skipped_total": 0,
+  "pending_total": 11331,
+  "interrupted_in_flight_total": 1,
+  "counts": {
+    "planned": 12000,
+    "attempted": 670,
+    "valid": 665,
+    "failed": 4,
+    "retried": 18,
+    "skipped": 0,
+    "pending": 11331,
+    "interrupted_in_flight": 1
+  },
+  "per_phase_counts": {
+    "broad": {
+      "planned": 5000,
+      "attempted": 670,
+      "valid": 665,
+      "failed": 4,
+      "retried": 18,
+      "skipped": 0,
+      "pending": 4331,
+      "interrupted_in_flight": 1,
+      "completed": 669,
+      "valid_http": 665,
+      "errors": 4,
+      "remaining": 4331
+    },
+    "variations": {
+      "planned": 1500,
+      "attempted": 0,
+      "valid": 0,
+      "failed": 0,
+      "retried": 0,
+      "skipped": 0,
+      "pending": 1500,
+      "interrupted_in_flight": 0,
+      "completed": 0,
+      "valid_http": 0,
+      "errors": 0,
+      "remaining": 1500
+    },
+    "conversation": {
+      "planned": 1800,
+      "attempted": 0,
+      "valid": 0,
+      "failed": 0,
+      "retried": 0,
+      "skipped": 0,
+      "pending": 1800,
+      "interrupted_in_flight": 0,
+      "completed": 0,
+      "valid_http": 0,
+      "errors": 0,
+      "remaining": 1800
+    },
+    "consistency": {
+      "planned": 2500,
+      "attempted": 0,
+      "valid": 0,
+      "failed": 0,
+      "retried": 0,
+      "skipped": 0,
+      "pending": 2500,
+      "interrupted_in_flight": 0,
+      "completed": 0,
+      "valid_http": 0,
+      "errors": 0,
+      "remaining": 2500
+    },
+    "adaptive": {
+      "planned": 1000,
+      "attempted": 0,
+      "valid": 0,
+      "failed": 0,
+      "retried": 0,
+      "skipped": 0,
+      "pending": 1000,
+      "interrupted_in_flight": 0,
+      "completed": 0,
+      "valid_http": 0,
+      "errors": 0,
+      "remaining": 1000
+    },
+    "german": {
+      "planned": 200,
+      "attempted": 0,
+      "valid": 0,
+      "failed": 0,
+      "retried": 0,
+      "skipped": 0,
+      "pending": 200,
+      "interrupted_in_flight": 0,
+      "completed": 0,
+      "valid_http": 0,
+      "errors": 0,
+      "remaining": 200
+    }
+  },
+  "unexecuted_phases": [
+    {
+      "phase": "broad",
+      "planned": 5000,
+      "completed": 669,
+      "remaining": 4331,
+      "status": "partial"
+    },
+    {
+      "phase": "variations",
+      "planned": 1500,
+      "completed": 0,
+      "remaining": 1500,
+      "status": "unexecuted"
+    },
+    {
+      "phase": "conversation",
+      "planned": 1800,
+      "completed": 0,
+      "remaining": 1800,
+      "status": "unexecuted"
+    },
+    {
+      "phase": "consistency",
+      "planned": 2500,
+      "completed": 0,
+      "remaining": 2500,
+      "status": "unexecuted"
+    },
+    {
+      "phase": "adaptive",
+      "planned": 1000,
+      "completed": 0,
+      "remaining": 1000,
+      "status": "unexecuted"
+    },
+    {
+      "phase": "german",
+      "planned": 200,
+      "completed": 0,
+      "remaining": 200,
+      "status": "unexecuted"
+    }
+  ],
+  "missing_outputs": [
+    "Phase broad: 4331/5000 turns unexecuted (669/5000 completed)",
+    "Phase variations: 1500/1500 turns unexecuted (0/1500 completed)",
+    "Phase conversation: 1800/1800 turns unexecuted (0/1800 completed)",
+    "Phase consistency: 2500/2500 turns unexecuted (0/2500 completed)",
+    "Phase 5 (adaptive): 0/1000 turns generated/executed (manifest adaptive freeze not reached)",
+    "Phase german: 200/200 turns unexecuted (0/200 completed)"
+  ],
+  "retry_policy": {
+    "max_in_flight": 1,
+    "client_timeout_seconds": 180.0,
+    "max_retries": 2
+  },
+  "breaker_policy": {
+    "consecutive_infra_failures_threshold": 5,
+    "breaker_trips": 0
+  },
+  "latency_threshold_ms": 30000,
+  "scoring_version": "1.0.0"
+}
