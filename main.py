@@ -27,10 +27,16 @@ data_path = Path(settings.data_file)
 web_root = Path(__file__).parent / "static"
 
 
+class ChatTurn(BaseModel):
+    role: str
+    content: str
+
+
 class ChatRequest(BaseModel):
     message: str | None = Field(default=None, min_length=2, max_length=1000)
     question: str | None = Field(default=None, min_length=2, max_length=1000)  # old name
     session_id: str | None = Field(default=None, max_length=64)
+    history: list[ChatTurn] | None = None
 
 
 def load_saved_pages() -> list[Page]:
@@ -109,18 +115,75 @@ def _plain_words(text: str) -> set[str]:
     return set(re.findall(r"[^\W_]+", folded))
 
 
-def find_sources(question: str) -> tuple[str, list[SearchResult]]:
-    """Return (language, sources), searching only the question's language."""
-    forced = "vi" if any(ch in VIETNAMESE_ONLY_LETTERS for ch in question.casefold()) else None
+def _has_vietnamese_letters(text: str) -> bool:
+    return any(ch in VIETNAMESE_ONLY_LETTERS for ch in text.casefold())
+
+
+def clean_history(history) -> list[tuple[str, str]]:
+    # Keep the last 6 messages, drop the sources list we appended, cap their length.
+    turns = []
+    for item in (history or [])[-6:]:
+        role = getattr(item, "role", "")
+        content = getattr(item, "content", "")
+        if role not in ("user", "assistant") or not isinstance(content, str):
+            continue
+        content = re.split(r"\n\n\*\*(?:Sources|Nguồn):\*\*", content)[0].strip()[:600]
+        if content:
+            turns.append((role, content))
+    return turns
+
+
+def find_sources(
+    question: str, previous_questions: list[str] | None = None
+) -> tuple[str, list[SearchResult]]:
+    """Return (language, sources). Earlier questions help with follow-ups."""
+    context = " ".join(previous_questions or [])
+    forced = "vi" if _has_vietnamese_letters(question) else None
     best_lang, best = None, []
     for lang in [forced] if forced else ["en", "vi"]:
         hits = search_pages(question, pages_by_lang[lang], limit=6)
         if hits and (not best or hits[0].score > best[0].score):
             best_lang, best = lang, hits
-    if best_lang is None:  # nothing matched: only guess the language of the reply
-        vietnamese = forced or len(_plain_words(question) & VIETNAMESE_HINT_WORDS) >= 2
+    if best_lang is None:  # nothing matched on its own: use the conversation to guess the language
+        vietnamese = (
+            forced
+            or _has_vietnamese_letters(context)
+            or len(_plain_words(question) & VIETNAMESE_HINT_WORDS) >= 2
+        )
         best_lang = "vi" if vietnamese else "en"
+    if context:  # a follow-up like "and how do I apply?" needs the earlier topic
+        with_context = search_pages(context + " " + question, pages_by_lang[best_lang], limit=6)
+        merged = list(best[:4])
+        seen = {result.page for result in merged}
+        for result in with_context:
+            if len(merged) >= 6:
+                break
+            if result.page not in seen:
+                merged.append(result)
+                seen.add(result.page)
+        best = merged
     return best_lang, best
+
+
+def attach_sources(answer: str, sources: list[SearchResult], language: str) -> str:
+    # Remove [1]-style markers and add a short list of the sources that were cited.
+    marker = r"\[\d+(?:\s*,\s*\d+)*\]"
+    cited = {
+        int(number)
+        for group in re.findall(marker, answer)
+        for number in re.findall(r"\d+", group)
+    }
+    clean = re.sub(r"\s*" + marker, "", answer).strip()
+    urls = []
+    for number in sorted(cited):
+        if 1 <= number <= len(sources):
+            url = sources[number - 1].page.url
+            if url and url not in urls:
+                urls.append(url)
+    if not urls:
+        return clean
+    label = "Nguồn" if language == "vi" else "Sources"
+    return clean + f"\n\n**{label}:**\n" + "\n".join(f"- {url}" for url in urls)
 
 
 @app.post("/chat")
@@ -133,14 +196,16 @@ def chat(request: ChatRequest) -> dict[str, object]:
             status_code=409,
             detail="No knowledge base is loaded yet. Run scripts/build_pages.py first.",
         )
-    language, sources = find_sources(text)
+    turns = clean_history(request.history)
+    previous_questions = [content for role, content in turns if role == "user"][-2:]
+    language, sources = find_sources(text, previous_questions)
     try:
-        answer = answer_question(text, sources, settings, language)
+        answer = answer_question(text, sources, settings, language, turns)
     except (httpx.HTTPError, RuntimeError, ValueError) as exc:
         logger.exception("The configured language model could not answer.")
         raise HTTPException(status_code=502, detail=str(exc)) from exc
     return {
-        "answer": answer,
+        "answer": attach_sources(answer, sources, language),
         "language": language,
         "sources": [
             {
