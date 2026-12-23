@@ -10,6 +10,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
+from backend.year1 import load_guide, study_sources
 from backend.config import load_settings
 from backend.pages import Page, deserialize_pages
 from backend.llm import answer_question
@@ -21,6 +22,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 settings = load_settings()
 app = FastAPI(title="School Website Information Chatbot")
+year1_guides = {}
 pages: list[Page] = []
 pages_by_lang: dict[str, list[Page]] = {"en": [], "vi": []}
 data_path = Path(settings.data_file)
@@ -54,8 +56,9 @@ def load_saved_pages() -> list[Page]:
 
 @app.on_event("startup")
 def load_index() -> None:
-    global pages, pages_by_lang
+    global pages, pages_by_lang, year1_guides
     pages = load_saved_pages()
+    year1_guides = load_guide(data_path.with_name("year1.json"), pages)
     # rows without a language tag (curated text files) are searched in both
     pages_by_lang = {
         lang: [page for page in pages if page.lang in (lang, "")] for lang in ("en", "vi")
@@ -137,6 +140,9 @@ def find_sources(
     question: str, previous_questions: list[str] | None = None
 ) -> tuple[str, list[SearchResult]]:
     """Return (language, sources). Earlier questions help with follow-ups."""
+    study = study_sources(question, year1_guides)
+    if study:
+        return study
     context = " ".join(previous_questions or [])
     forced = "vi" if _has_vietnamese_letters(question) else None
     best_lang, best = None, []

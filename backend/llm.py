@@ -2,6 +2,7 @@ import httpx
 
 from backend.config import Settings
 from backend.search import SearchResult
+from backend.year1 import StudyResult
 
 
 GEMINI_TIMEOUT_SECONDS = 25
@@ -37,10 +38,19 @@ def answer_question(
     if not sources and not history:
         return NO_INFO_MESSAGES.get(language or "en", NO_INFO_MESSAGES["en"])
 
+    study = bool(sources) and all(isinstance(hit, StudyResult) for hit in sources)
+    if study and len({hit.topic for hit in sources}) == 1:
+        # One topic is already written for students. Keep examples separate
+        # from the regulation and avoid a second, potentially lossy rewrite.
+        return " ".join(
+            f"{hit.excerpt} [{rank}]" if hit.page.url else hit.excerpt
+            for rank, hit in enumerate(sources, 1)
+        )
+
     evidence = "\n\n".join(
         f"[{index}] {source.page.title}\n"
-        f"URL: {source.page.url}\n"
-        f"Page text: {source.excerpt}"
+        + (f"URL: {source.page.url}\n" if source.page.url and not study else "")
+        + f"Page text: {source.excerpt}"
         for index, source in enumerate(sources, start=1)
     )
     language_rule = {"vi": "Answer in Vietnamese.", "en": "Answer in English."}.get(
@@ -75,6 +85,15 @@ def answer_question(
         f"School information:\n{evidence}\n\n"
         f"Question: {question}"
     )
+
+    if study:
+        prompt = (
+            f"{language_rule} Compare the requested courses at VGU in one sentence per course. "
+            "Start with practical skills. Use only the facts below. Keep class examples conditional "
+            "and preserve placement and cohort limits. Use history only for context. "
+            "Cite facts with [1], [2] etc. No greeting, URLs or sign-off.\n"
+            f"{conversation}Facts:\n{evidence}\nQuestion: {question}"
+        )
 
     if settings.provider == "ollama":
         response = httpx.post(
