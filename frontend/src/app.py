@@ -26,7 +26,6 @@ CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
 
-/* Không dùng selector * để tránh làm hỏng font icon của Streamlit */
 .stApp, .stApp p, .stApp li, .stApp h1, .stApp h2, .stApp h3,
 .stApp button, .stApp textarea { font-family:'Be Vietnam Pro',sans-serif; }
 
