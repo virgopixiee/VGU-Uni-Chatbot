@@ -140,7 +140,7 @@ def find_sources(
     question: str, previous_questions: list[str] | None = None
 ) -> tuple[str, list[SearchResult]]:
     """Return (language, sources). Earlier questions help with follow-ups."""
-    study = study_sources(question, year1_guides)
+    study = study_sources(question, year1_guides, previous_questions)
     if study:
         return study
     context = " ".join(previous_questions or [])

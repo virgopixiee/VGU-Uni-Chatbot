@@ -92,3 +92,70 @@ class YearOneTests(unittest.TestCase):
         self.assertIn("normal distribution", answer["answer"])
         self.assertIn("vary by cohort", answer["answer"])
         self.assertNotIn("URL", answer["answer"])
+
+    def test_student_wording(self):
+        # (previous student message, current message, language, expected topics)
+        intro = "What do we learn in Intro to Programming?"
+        math = "Môn Applied Math học gì vậy?"
+        overview = "What do students study in year 1?"
+        questions = [
+            ("", "Năm nhất CSE học những môn gì vậy ạ?", "vi", "overview"),
+            ("", "What skills will I pick up in the Foundation Year?", "en", "overview"),
+            ("", "nam dau o VGU hoc gi vay mn", "vi", "overview"),
+            ("", "What do we do in Intro to Prog?", "en", "programming"),
+            ("", "Intro Programming dạy những gì ạ?", "vi", "programming"),
+            ("", "Mon 60SCI025 hoc ve gi?", "vi", "programming"),
+            ("", "Exploring CS có những chủ đề nào?", "vi", "exploring"),
+            ("", "What is Exploring Computer Science all about?", "en", "exploring"),
+            ("", "Applied Maths for CS học những gì thế?", "vi", "math"),
+            ("", "Toan ung dung cho CNTT co gi?", "vi", "math"),
+            ("", "Business Administration học về gì vậy?", "vi", "business"),
+            ("", "English for CSE dạy gì cho sinh viên?", "vi", "technical"),
+            ("", "What does Academic English teach us?", "en", "academic"),
+            ("", "Môn IT năm nhất làm gì vậy?", "vi", "it"),
+            ("", "Multi-disciplinary project làm gì?", "vi", "project"),
+            ("", "Tieng Duc nam nhat hoc gi?", "vi", "languages"),
+            (intro, "What about Exploring CS?", "en", "exploring"),
+            (overview, "Còn môn Applied Math thì sao?", "vi", "math"),
+            (math, "What topics does it cover?", "en", "math"),
+            (intro, "Môn đó học những gì nhỉ?", "vi", "programming"),
+            (intro, "Compare it with Exploring CS", "en", "programming exploring"),
+            ("", "Exploring CS vs Intro to Programming", "en", "exploring programming"),
+            (intro, "Is it compulsory?", None, ""),
+            (math, "Vậy thi môn đó mấy câu?", None, ""),
+            (intro, "What about tuition for first year?", None, ""),
+            ("How much is tuition?", "What about Business Administration?", None, ""),
+            ("", "Học phí môn Nhập môn lập trình là bao nhiêu?", None, ""),
+            ("", "What are the prerequisites for studying Applied Math?", None, ""),
+            ("", "Can I skip German if I already have a certificate?", None, ""),
+            ("", "Does Intro to Programming teach C++?", None, ""),
+        ]
+        buckets = {lang: [p for p in self.pages if p.lang == lang] for lang in self.guides}
+        with patch.object(main, "pages_by_lang", buckets), patch.object(main, "year1_guides", self.guides):
+            for earlier, q, lang, expected in questions:
+                with self.subTest(question=q):
+                    route, hits = main.find_sources(q, [earlier] if earlier else [])
+                    if lang:
+                        self.assertEqual(route, lang)
+                        self.assertEqual(list(dict.fromkeys(h.topic for h in hits)), expected.split())
+                        self.assertTrue(all(h.page.lang == lang for h in hits))
+                    else:
+                        self.assertTrue(hits)
+                        self.assertFalse(any(hasattr(h, "topic") for h in hits))
+
+    def test_followup_uses_last_user_topic_and_trims_sources(self):
+        history = [
+            main.ChatTurn(role="user", content="What do I learn in Intro to Programming?"),
+            main.ChatTurn(role="assistant", content="Python [1]\n\n**Sources:**\n- stale-link"),
+        ]
+        with patch.object(main, "pages", self.pages), patch.object(main, "year1_guides", self.guides), \
+                patch("backend.llm.httpx.post") as post:
+            post.return_value.json.return_value = {"message": {"content": "Python [1], networks [3]"}}
+            with patch.object(main, "settings", provider="ollama", ollama_url="http://localhost", ollama_model="fixture"):
+                result = main.chat(main.ChatRequest(message="Compare it with Exploring CS", history=history))
+            prompt = post.call_args.kwargs["json"]["messages"][0]["content"]
+            self.assertIn("Student: What do I learn in Intro to Programming?", prompt)
+            self.assertNotIn("stale-link", prompt)
+            self.assertIn("Python", prompt)
+            self.assertIn("networks", prompt)
+            self.assertIn("**Sources:**", result["answer"])

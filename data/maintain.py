@@ -122,7 +122,37 @@ def check(root, *args, expected=(0,)):
     return result.stdout
 
 
-def build_candidate(root, corpus, state, today, observations, previous):
+def project_year1(data, manifest, regulation_ok):
+    """Rebuild from approved summaries, never from a prior filtered copy."""
+    source = data / "maintenance/master/year1.json"
+    pins = load(data / "maintenance/evidence.json")
+    if canonical_text_sha256(source) != pins["year1"]:
+        raise ValueError("Year 1 source changed without an updated evidence pin")
+    guide = load(source)
+    if guide["regulation"] not in pins["documents"]:
+        raise ValueError("Unpinned Year 1 regulation")
+    known = {gid for entries in pins["claims"].values() for gid in entries}
+    withheld = {}
+    for key, topic in list(guide["topics"].items()):
+        dependencies = set(topic.pop("groups"))
+        if not dependencies or not dependencies <= known:
+            raise ValueError(f"Invalid Year 1 dependencies: {key}")
+        reasons = sorted(dependencies.intersection(manifest["quarantined_groups"]))
+        if topic["pages"] and not regulation_ok:
+            reasons.append("unverified_regulation")
+        if reasons:
+            withheld[key] = reasons
+            del guide["topics"][key]
+    target = data / "year1.json"
+    save(target, guide)
+    manifest["year1"] = dict(
+        withheld=withheld,
+        guide_sha256=canonical_text_sha256(target),
+        pages_sha256=canonical_text_sha256(data / "pages.json"),
+    )
+
+
+def build_candidate(root, corpus, state, today, observations, previous, *, regulation_ok=False):
     data = root / "data"
     report = data / "maintenance/current.json"
     book = data / "curated" / WORKBOOK.name
@@ -171,11 +201,13 @@ def build_candidate(root, corpus, state, today, observations, previous):
         raise ValueError("Refusing to rebind a completed review")
     blank["workbook_sha256"] = binary_sha256(book)
     template.write_text(json.dumps(blank, ensure_ascii=False, indent=2) + "\n")
-    save(report, manifest)
     check(root, "scripts/build_pages.py")
+    project_year1(data, manifest, regulation_ok)
+    save(report, manifest)
     check(root, "data/validate.py", "--strict")
     pages = load(data / "pages.json")
-    scan(corpus, actual, pages, blocked, groups)
+    guide = load(data / "year1.json")
+    scan(corpus, actual, pages + [{"text": json.dumps(guide, ensure_ascii=False)}], blocked, groups)
     return manifest
 
 
@@ -237,6 +269,9 @@ def assess(root, manifest, previous):
         failures=failures,
         scope_passed=scope["passed_count"],
         withheld=manifest["withheld_groups"],
+        year1_withheld=manifest["year1"]["withheld"],
+        year1_restored=sorted(set(previous.get("year1", {}).get("withheld", {}))
+                              - set(manifest["year1"]["withheld"])),
         restored=sorted(
             set(previous.get("withheld_groups", {})) - set(manifest["withheld_groups"])
         ),
@@ -345,6 +380,13 @@ def run(apply=False, documents=None):
     corpus, _ = read_corpus(MASTER)
     last = ROOT / "current.json"
     previous = load(last) if last.exists() else {}
+    guide_source = ROOT / "master/year1.json"
+    if canonical_text_sha256(guide_source) != pins["year1"]:
+        raise ValueError("Untracked Year 1 source edits")
+    guide_target = DATA / "year1.json"
+    original_guide = canonical_text_sha256(guide_target)
+    if original_guide != previous["year1"]["guide_sha256"]:
+        raise ValueError("Untracked Year 1 edits, refusing to overwrite")
     original = binary_sha256(WORKBOOK)
     if original != previous.get("workbook_sha256", load(ROOT / "baseline.json")["workbook"]):
         raise ValueError("Untracked workbook edits, refusing to overwrite")
@@ -377,7 +419,10 @@ def run(apply=False, documents=None):
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         stage(root)
-        manifest = build_candidate(root, corpus, state, day, observations, previous)
+        url = load(guide_source)["regulation"]
+        verified = digest(documents.get(url, {}).get("text", "")) == pins["documents"][url]
+        manifest = build_candidate(root, corpus, state, day, observations, previous,
+                                   regulation_ok=verified)
         write_audit(root, documents, pins, manifest)
         report = assess(root, manifest, previous)
         report["sources"] = dict(Counter(d["kind"] for d in documents.values()))
@@ -395,6 +440,7 @@ def run(apply=False, documents=None):
             "issues"
             if (
                 report["release_status"] != "passed"
+                or report["year1_withheld"]
                 or report["blocked"]
                 or report["failures"]
                 or report["losses"]
@@ -409,6 +455,9 @@ def run(apply=False, documents=None):
                 raise ValueError("data or date changed during run")
             if pins["master"] != binary_sha256(MASTER) or pins != load(ROOT / "evidence.json"):
                 raise ValueError("source inputs changed during maintenance")
+            if (canonical_text_sha256(guide_source) != pins["year1"]
+                    or canonical_text_sha256(guide_target) != original_guide):
+                raise ValueError("Year 1 inputs changed during maintenance")
             if not any(d["text"] for d in documents.values()):
                 raise ValueError("Total outage: no verified candidate")
             save(root / "data/maintenance/report.json", report)
@@ -423,6 +472,7 @@ def run(apply=False, documents=None):
                 "eval/reports/failure_diagnostics.jsonl",
                 "eval/claim_state.jsonl",
                 "eval/holdout_review_template.json",
+                "year1.json",
                 "maintenance/current.json",
                 "pages.json",
                 "curated/" + WORKBOOK.name,

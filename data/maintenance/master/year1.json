@@ -1,0 +1,241 @@
+{
+  "regulation": "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc",
+  "topics": {
+    "math": {
+      "titles": {
+        "en": "Applied Maths for CS",
+        "vi": "Toán ứng dụng cho khoa học máy tính"
+      },
+      "aliases": [
+        "60SCI003",
+        "Applied Math for Computer Science",
+        "Toán ứng dụng cho khoa học máy tính",
+        "applied math",
+        "applied maths",
+        "toán ứng dụng",
+        "toán ứng dụng cho cntt",
+        "applied math for cs"
+      ],
+      "pages": [],
+      "en": "Class materials cover calculating probabilities, modeling random outcomes with discrete and continuous distributions, and estimating likelihoods using the normal distribution. Topics may vary by cohort.",
+      "vi": "Theo tài liệu của một lớp, bạn sẽ tập tính xác suất, mô hình hóa kết quả ngẫu nhiên bằng phân phối rời rạc và liên tục, và dùng phân phối chuẩn để ước tính xác suất. Nội dung có thể khác tùy khóa.",
+      "groups": [
+        "cse_185_fy_applied_math"
+      ]
+    },
+    "business": {
+      "titles": {
+        "en": "Business Administration",
+        "vi": "Quản trị kinh doanh"
+      },
+      "aliases": [
+        "Quản trị kinh doanh",
+        "quản trị doanh nghiệp"
+      ],
+      "pages": [
+        18
+      ],
+      "en": "You’ll learn how companies manage money, market products, organize teams and decide which business opportunities to pursue.",
+      "vi": "Bạn sẽ tìm hiểu cách doanh nghiệp quản lý tài chính, tiếp thị sản phẩm, tổ chức nhân sự và lựa chọn cơ hội kinh doanh.",
+      "groups": [
+        "cse_033_purpose"
+      ]
+    },
+    "technical": {
+      "titles": {
+        "en": "English for Computer Science",
+        "vi": "Tiếng Anh chuyên ngành CNTT"
+      },
+      "aliases": [
+        "English for Students of Engineering and Computer Science",
+        "Tiếng Anh chuyên ngành khoa học máy tính",
+        "english for cs",
+        "tiếng Anh chuyên ngành",
+        "english for cse"
+      ],
+      "pages": [
+        15
+      ],
+      "en": "You’ll practice using technical English to explain computing concepts, such as how a program works.",
+      "vi": "Bạn sẽ luyện dùng tiếng Anh chuyên ngành để giải thích các khái niệm tin học, chẳng hạn như cách một chương trình hoạt động.",
+      "groups": [
+        "cse_033_purpose"
+      ]
+    },
+    "academic": {
+      "titles": {
+        "en": "English Skill",
+        "vi": "Kỹ năng tiếng Anh"
+      },
+      "aliases": [
+        "Academic English",
+        "Kỹ năng tiếng Anh",
+        "english skills",
+        "tiếng Anh học thuật"
+      ],
+      "pages": [
+        14
+      ],
+      "en": "In academic English classes, you’ll practice taking lecture notes, supporting your ideas with evidence, writing reports and giving presentations.",
+      "vi": "Trong các lớp tiếng Anh học thuật, bạn sẽ luyện ghi chép bài giảng, dùng dẫn chứng để bảo vệ ý kiến, viết báo cáo và thuyết trình.",
+      "examples": {
+        "en": "Examples from class include outlining essays and citing sources in APA style.",
+        "vi": "Ví dụ trên lớp gồm lập dàn ý bài luận và trích dẫn nguồn theo chuẩn APA."
+      },
+      "groups": [
+        "cse_035_presentation",
+        "cse_036_writing",
+        "cse_182_fy_academic_writing_2"
+      ]
+    },
+    "languages": {
+      "titles": {
+        "en": "English/German",
+        "vi": "Tiếng Anh và tiếng Đức"
+      },
+      "aliases": [
+        "Tiếng Anh/Tiếng Đức",
+        "German 1",
+        "english and german",
+        "tiếng Đức",
+        "german",
+        "tiếng Anh tiếng Đức"
+      ],
+      "pages": [
+        9,
+        10,
+        14,
+        15
+      ],
+      "en": "You may work on IELTS skills or start learning to communicate in basic German. Your English placement affects when German begins.",
+      "vi": "Bạn có thể luyện các kỹ năng IELTS hoặc bắt đầu học giao tiếp cơ bản bằng tiếng Đức. Thời điểm học tiếng Đức tùy vào kết quả xếp lớp tiếng Anh.",
+      "examples": {
+        "en": "One beginner German class practices introducing yourself and communicating in the classroom.",
+        "vi": "Một lớp tiếng Đức sơ cấp có bài tập tự giới thiệu và giao tiếp trong lớp."
+      },
+      "groups": [
+        "cse_034_german",
+        "cse_038_placement"
+      ]
+    },
+    "exploring": {
+      "titles": {
+        "en": "Exploring Computer Science",
+        "vi": "Khám phá khoa học máy tính"
+      },
+      "aliases": [
+        "60SCI026",
+        "Khám phá khoa học máy tính",
+        "exploring cs",
+        "khám phá khmt",
+        "exploring comp sci"
+      ],
+      "pages": [
+        17,
+        18
+      ],
+      "en": "You’ll explore how computers store information, how algorithms solve problems, how devices communicate over networks and where AI is used.",
+      "vi": "Bạn sẽ tìm hiểu cách máy tính lưu thông tin, cách thuật toán giải bài toán, cách các thiết bị giao tiếp qua mạng và các ứng dụng của AI.",
+      "groups": [
+        "cse_184_fy_exploring_cs"
+      ]
+    },
+    "it": {
+      "titles": {
+        "en": "Information Technology",
+        "vi": "Công nghệ thông tin"
+      },
+      "aliases": [
+        "Công nghệ thông tin",
+        "môn cntt",
+        "môn it"
+      ],
+      "pages": [
+        18
+      ],
+      "en": "You’ll practice configuring systems, managing networks and databases, and protecting an organization’s IT resources.",
+      "vi": "Bạn sẽ tập cấu hình hệ thống, quản lý mạng và cơ sở dữ liệu, đồng thời tìm hiểu cách bảo vệ tài nguyên công nghệ thông tin của tổ chức.",
+      "groups": [
+        "cse_033_purpose"
+      ]
+    },
+    "programming": {
+      "titles": {
+        "en": "Introduction to Programming",
+        "vi": "Nhập môn lập trình"
+      },
+      "aliases": [
+        "Intro to Programming",
+        "60SCI025",
+        "Nhập môn lập trình",
+        "intro programming",
+        "nhập môn lt",
+        "lập trình nhập môn",
+        "lập trình cơ bản",
+        "intro to python",
+        "intro to prog",
+        "intro prog",
+        "nhập môn lập trình python"
+      ],
+      "pages": [
+        17
+      ],
+      "en": "You’ll break problems into steps and implement solutions in Python through practical coding exercises.",
+      "vi": "Bạn sẽ học cách chia bài toán thành từng bước rồi viết chương trình Python để giải qua các bài tập thực hành.",
+      "examples": {
+        "en": "Class examples include checking conditions with if, repeating steps with loops, processing lists and organizing code into functions.",
+        "vi": "Ví dụ trên lớp gồm kiểm tra điều kiện bằng if, lặp thao tác bằng vòng lặp, xử lý danh sách và viết hàm."
+      },
+      "groups": [
+        "cse_183_fy_intro_programming"
+      ]
+    },
+    "project": {
+      "titles": {
+        "en": "Multi-Disciplinary Project",
+        "vi": "Dự án đa ngành"
+      },
+      "aliases": [
+        "Multidisciplinary Project",
+        "Dự án đa ngành",
+        "multidisciplinary project",
+        "dự án liên ngành",
+        "multi disciplinary project"
+      ],
+      "pages": [
+        18
+      ],
+      "en": "You’ll work with a team on a real-world problem, combine ideas from different subjects, divide up the work and present your solution.",
+      "vi": "Bạn sẽ cùng nhóm giải quyết một vấn đề thực tế, kết hợp kiến thức từ nhiều môn, phân chia công việc và trình bày giải pháp.",
+      "groups": [
+        "cse_033_purpose"
+      ]
+    },
+    "overview": {
+      "titles": {
+        "en": "CSE Foundation Year",
+        "vi": "Năm đại cương CSE"
+      },
+      "aliases": [],
+      "pages": [
+        9,
+        10,
+        14,
+        15,
+        17,
+        18
+      ],
+      "en": "You’ll write Python programs, explore how computers represent data and communicate over networks, and learn how algorithms solve problems. You’ll practice taking notes, writing reports and presenting in English. German starts according to your English placement. Exact subjects vary by cohort.",
+      "vi": "Bạn sẽ tập viết chương trình Python, tìm hiểu cách máy tính biểu diễn dữ liệu và giao tiếp qua mạng, cũng như cách dùng thuật toán để giải bài toán. Bạn sẽ luyện ghi chép, viết báo cáo và thuyết trình bằng tiếng Anh. Thời điểm học tiếng Đức tùy vào kết quả xếp lớp tiếng Anh. Các môn cụ thể tùy khóa.",
+      "groups": [
+        "cse_033_purpose",
+        "cse_034_german",
+        "cse_035_presentation",
+        "cse_036_writing",
+        "cse_038_placement",
+        "cse_183_fy_intro_programming",
+        "cse_184_fy_exploring_cs"
+      ]
+    }
+  }
+}
