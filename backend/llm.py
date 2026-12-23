@@ -34,7 +34,7 @@ def answer_question(
     language: str | None = None,
     history: list[tuple[str, str]] | None = None,
 ) -> str:
-    if not sources:
+    if not sources and not history:
         return NO_INFO_MESSAGES.get(language or "en", NO_INFO_MESSAGES["en"])
 
     evidence = "\n\n".join(
@@ -51,8 +51,9 @@ def answer_question(
         role_names = {"user": "Student", "assistant": "Assistant"}
         lines = "\n".join(f"{role_names.get(role, 'Student')}: {text}" for role, text in history)
         conversation = (
-            "Conversation so far (use it only to understand follow-up questions; "
-            "take facts only from the school information below):\n"
+            "Conversation so far (use it to understand follow-up questions, and to answer "
+            "questions about the conversation itself, such as the student's earlier questions. "
+            "Take school facts only from the school information below):\n"
             f"{lines}\n\n"
         )
     prompt = (
