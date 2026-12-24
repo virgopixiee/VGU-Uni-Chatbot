@@ -77,8 +77,16 @@ HERO_FULL = (
 HERO_COMPACT = '<div class="hero compact"><div class="title">🎓 VGU Assistant</div></div>'
 
 
-def ask_backend(question):
-    response = requests.post(API_URL, json={"message": question}, timeout=130)
+def recent_history(chat_messages):
+    # everything before the new question: the first message and the last 5
+    # (the first one is kept so "what was my first question?" still works)
+    earlier = chat_messages[:-1]
+    return earlier if len(earlier) <= 6 else earlier[:1] + earlier[-5:]
+
+
+def ask_backend(question, history=None):
+    payload = {"message": question, "history": history or []}
+    response = requests.post(API_URL, json=payload, timeout=130)
     response.raise_for_status()
     data = response.json()
     return (
@@ -149,7 +157,7 @@ if question:
         with st.chat_message("assistant", avatar=AVATARS["assistant"]):
             with st.spinner("VGU Assistant đang tìm câu trả lời..."):
                 try:
-                    answer = ask_backend(question)
+                    answer = ask_backend(question, recent_history(st.session_state.messages))
                 except (requests.RequestException, ValueError) as error:
                     answer = (
                         f"Không gọi được backend ({error}). "

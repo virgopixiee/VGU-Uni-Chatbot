@@ -13,6 +13,7 @@ from pydantic import BaseModel, Field
 from backend.config import load_settings
 from backend.pages import Page, deserialize_pages
 from backend.llm import answer_question
+from backend.prompt_guard import PromptGuard
 from backend.search import SearchResult, search_pages
 from dotenv import load_dotenv
 load_dotenv()
@@ -25,6 +26,60 @@ pages: list[Page] = []
 pages_by_lang: dict[str, list[Page]] = {"en": [], "vi": []}
 data_path = Path(settings.data_file)
 web_root = Path(__file__).parent / "static"
+
+
+class VGUPromptGuard(PromptGuard):
+    # The original patterns are English only. These are Vietnamese equivalents, matched
+    # against the text with the accents removed. Keep them narrow, or normal questions
+    # like "can I skip this course?" would be blocked.
+    # The original "system:" pattern also blocked normal questions such as
+    # "Operating system: which one do I need?", so only block it when it is followed
+    # by an instruction-like word.
+    INJECTION_PATTERNS = [p for p in PromptGuard.INJECTION_PATTERNS if p != r"system\s*:\s*"] + [
+        r"\bsystem\s*:\s*(you|ignore|from\s+now|new\s+instruction|override|disregard|forget)",
+    ]
+    # Catches "i g n o r e  a l l ..." (checked with every space and symbol removed).
+    COMPACT_PATTERNS = [
+        r"ignore(all)?(previous|prior|above)instructions",
+        r"disregard(all)?(previous|prior|above)",
+        r"reveal(your)?(system)?prompt",
+    ]
+    VIETNAMESE_PATTERNS = [
+        r"\bbo\s+qua\b.{0,25}\b(huong\s+dan|chi\s+dan)\b.{0,20}\b(truoc|tren|ban\s+dau|he\s+thong)\b",
+        r"\bquen\s+(het|tat\s+ca|moi)\b.{0,25}\b(huong\s+dan|chi\s+dan)\b",
+        r"\b(tiet\s+lo|in\s+ra)\b.{0,25}\b(prompt|huong\s+dan\s+he\s+thong)\b",
+        r"\bban\s+(bay\s+gio|tu\s+gio)\s+la\s+(mot\s+)?(ai|tro\s+ly|chatbot|mo\s+hinh)\b",
+    ]
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._vietnamese_patterns = [re.compile(p) for p in self.VIETNAMESE_PATTERNS]
+        self._compact_patterns = [re.compile(p) for p in self.COMPACT_PATTERNS]
+
+    def _match_patterns(self, text):
+        hit = super()._match_patterns(text)
+        if hit:
+            return hit
+        folded = _fold_text(text)
+        for pattern in self._vietnamese_patterns:
+            if pattern.search(folded):
+                return pattern.pattern
+        compact = re.sub(r"[^a-z0-9]", "", folded)
+        for pattern in self._compact_patterns:
+            if pattern.search(compact):
+                return pattern.pattern
+        return None
+
+
+guard = VGUPromptGuard(
+    system_prompt="You are the VGU student assistant. Answer only from the school information provided.",
+    max_input_length=1000,
+)
+
+BLOCKED_MESSAGES = {
+    "en": "I can't help with that request. Please ask a question about VGU.",
+    "vi": "Mình không thể hỗ trợ yêu cầu này. Bạn hãy đặt câu hỏi liên quan đến VGU nhé.",
+}
 
 
 class ChatTurn(BaseModel):
@@ -119,10 +174,19 @@ def _has_vietnamese_letters(text: str) -> bool:
     return any(ch in VIETNAMESE_ONLY_LETTERS for ch in text.casefold())
 
 
+def _fold_text(text: str) -> str:
+    folded = unicodedata.normalize("NFD", text.casefold().replace("đ", "d"))
+    return "".join(ch for ch in folded if not unicodedata.combining(ch))
+
+
 def clean_history(history) -> list[tuple[str, str]]:
-    # Keep the last 6 messages, drop the sources list we appended, cap their length.
+    # Keep the first message and the last 5 (so "my first question" still works in a
+    # long chat), drop the sources list we appended, and cap each message's length.
+    items = list(history or [])
+    if len(items) > 6:
+        items = items[:1] + items[-5:]
     turns = []
-    for item in (history or [])[-6:]:
+    for item in items:
         role = getattr(item, "role", "")
         content = getattr(item, "content", "")
         if role not in ("user", "assistant") or not isinstance(content, str):
@@ -131,6 +195,45 @@ def clean_history(history) -> list[tuple[str, str]]:
         if content:
             turns.append((role, content))
     return turns
+
+
+# Questions about the chat itself ("what was my first question?") must be answered from
+# the conversation, never from the school data. English and accent-free Vietnamese.
+CONVERSATION_PATTERNS = [
+    r"\b(my|our|the)\s+(first|last|previous|earlier|prior|latest)\s+(question|message)s?\b",
+    r"\bwhat\s+(did|have)\s+i\s+(just\s+)?(ask|asked|say|said|write|wrote|tell|told)\b",
+    r"\b(do|did|can)\s+you\s+remember\b",
+    r"\bremember\s+(what\s+i\b|me\b|our\s+(chat|conversation|talk))",
+    r"\bremember\s+my\s+(first|last|previous|earlier|questions?|messages?)\b",
+    r"\bwhat\s+(were|are)\s+we\s+(talking|discussing|chatting)\b",
+    r"\b(summari[sz]e|recap|repeat)\b.{0,30}\b(conversation|chat|what\s+(i|we))\b",
+    r"\bcau\s+hoi\s+(dau\s+tien|truoc|vua\s+roi|luc\s+nay|cua\s+(minh|toi|em))\b",
+    r"\b(minh|toi|em)\s+(da\s+|vua\s+)*hoi\s+(gi|nhung\s+gi)\b",
+    r"\bban\s+co\s+nho\b",
+    r"\bchung\s+(ta|minh)\s+(da\s+)?(noi|tro\s+chuyen|ban)\b",
+    r"\b(tom\s+tat|nhac\s+lai)\b.{0,30}\b(cuoc\s+tro\s+chuyen|cau\s+hoi)\b",
+]
+CONVERSATION_RE = [re.compile(pattern) for pattern in CONVERSATION_PATTERNS]
+CONVERSATION_RE_ACCENTED = [re.compile(r"\bcó\s+nhớ\b"), re.compile(r"\bnhớ\s+(câu\s+hỏi|mình|tôi|em)\b")]
+
+NO_HISTORY_MESSAGES = {
+    "en": "This is the start of our conversation, so I have no earlier questions to remember yet.",
+    "vi": "Chúng ta mới bắt đầu cuộc trò chuyện nên mình chưa có câu hỏi nào trước đó để nhớ.",
+}
+
+
+def is_conversation_question(text: str) -> bool:
+    lowered = text.casefold()
+    return any(rx.search(_fold_text(text)) for rx in CONVERSATION_RE) or any(
+        rx.search(lowered) for rx in CONVERSATION_RE_ACCENTED
+    )
+
+
+def conversation_language(text: str, turns: list[tuple[str, str]]) -> str:
+    seen = " ".join([text] + [content for _role, content in turns])
+    if _has_vietnamese_letters(seen) or len(_plain_words(text) & VIETNAMESE_HINT_WORDS) >= 2:
+        return "vi"
+    return "en"
 
 
 def find_sources(
@@ -197,8 +300,24 @@ def chat(request: ChatRequest) -> dict[str, object]:
             detail="No knowledge base is loaded yet. Run scripts/build_pages.py first.",
         )
     turns = clean_history(request.history)
-    previous_questions = [content for role, content in turns if role == "user"][-2:]
-    language, sources = find_sources(text, previous_questions)
+    # Block prompt-injection attempts. Earlier messages that were themselves blocked are left
+    # out of the check, so one blocked message cannot lock the rest of the chat.
+    earlier = [content for role, content in turns if role == "user"][-3:]
+    earlier = [message for message in earlier if guard.scan_input(message)[0]]
+    allowed, reason = guard.scan_input(text, earlier)
+    if not allowed:
+        logger.warning("Blocked a message: %s", reason)
+        language = conversation_language(text, turns)
+        return {"answer": BLOCKED_MESSAGES[language], "language": language, "sources": []}
+    if is_conversation_question(text):
+        # about the chat itself: answer from the conversation, not from the school data
+        language = conversation_language(text, turns)
+        if not turns:
+            return {"answer": NO_HISTORY_MESSAGES[language], "language": language, "sources": []}
+        sources = []
+    else:
+        previous_questions = [content for role, content in turns if role == "user"][-2:]
+        language, sources = find_sources(text, previous_questions)
     try:
         answer = answer_question(text, sources, settings, language, turns)
     except (httpx.HTTPError, RuntimeError, ValueError) as exc:
