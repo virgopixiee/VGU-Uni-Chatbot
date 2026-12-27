@@ -208,7 +208,8 @@ class ProjectionTests(unittest.TestCase):
         for lang in ("en", "vi", "de"):
             rid = "cse_057_domestic_" + lang
             self.assertEqual(rows[rid]["answer"], self.rows[rid]["answer"])
-        self.assertEqual(len(pages), 376)
+        self.assertEqual(len(pages), 492)
+        self.assertEqual(len(pages), 2 * len(self.groups))
 
     def test_recovery_never_erases_new_expiry(self):
         row = dict(

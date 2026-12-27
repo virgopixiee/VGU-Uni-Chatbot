@@ -1,0 +1,1095 @@
+{
+  "alternative": "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
+  "branch": [
+    {
+      "assessment": "Online activities, mini tests and assignments",
+      "cse_code": null,
+      "group": "cse_240_branch_64",
+      "name": "Hardware Description Languages & Verification",
+      "prior": "Digital logic and programming",
+      "sheet_code": null,
+      "sheet_ects": 6,
+      "sheet_hours": 180,
+      "sheet_term": "winter",
+      "source": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_HDLnVerification_2024-05.pdf/c1dcda68-9e44-47c0-bcbd-5f74076f2fcb",
+      "status": "module description, CSE slot unresolved"
+    },
+    {
+      "assessment": "Group presentation and written exam",
+      "cse_code": null,
+      "group": "cse_241_branch_65",
+      "name": "Digital System Design",
+      "prior": "None listed on ECE sheet",
+      "sheet_code": "61ECE208 (ECE only)",
+      "sheet_ects": 5,
+      "sheet_hours": 150,
+      "sheet_term": "summer",
+      "source": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalSystemDesign.pdf/e24b99a5-e03e-4cf3-814f-b7b55c79c92c",
+      "status": "linked ECE example, CSE mapping unresolved"
+    },
+    {
+      "assessment": "Online activities, mini tests and assignments",
+      "cse_code": null,
+      "group": "cse_242_branch_66",
+      "name": "Digital VLSI Design",
+      "prior": "Electronic circuits and higher mathematics",
+      "sheet_code": null,
+      "sheet_ects": 6,
+      "sheet_hours": 180,
+      "sheet_term": "winter",
+      "source": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalVLSIDesign_2024-05.pdf/9d787eb2-dfdc-4acf-b6fe-2a9a417ddf0c",
+      "status": "module description, CSE slot unresolved"
+    },
+    {
+      "assessment": null,
+      "cse_code": null,
+      "group": "cse_023_ic_modules",
+      "name": "Project in IC Design",
+      "prior": null,
+      "sheet_code": null,
+      "sheet_ects": null,
+      "sheet_hours": null,
+      "sheet_term": null,
+      "source": "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure",
+      "status": "title only, project brief unconfirmed"
+    }
+  ],
+  "branch_decision": "https://vgu.edu.vn/documents/10192/9066289/20240516_201_Q%C4%90-%C4%90HV%C4%90_M%E1%BB%9F%20nh%C3%A1nh+ng%C3%A0nh+m%E1%BB%9Bi+thu%E1%BB%99c+ch%C6%B0%C6%A1ng+tr%C3%ACnh+%C4%91%C3%A0o+t%E1%BA%A1o+tr%C3%ACnh+%C4%91%E1%BB%99%20%C4%90H+ng%C3%A0nh+CSE.pdf/2c995f42-fb25-4cb9-aa63-e5bf2ba3de60",
+  "branch_scope": "IC Design from 2024–25. Do not add the separate module sheets to the 180 ECTS grid. No CSE allocation or timetable guarantee.",
+  "edition": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
+  "foundation": "eval/first_year_inventory.jsonl",
+  "limitations": "Assessment lists selected modes in the cited edition. Null means unresolved. Empty tools means none recorded here. Practice and possible application are suggestions only. No class or employment guarantee.",
+  "modules": [
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Đại số",
+        "linear algebra"
+      ],
+      "anchor": "systems of linear equations",
+      "assessment": "Exam",
+      "code": "61CSE101",
+      "ects": 5,
+      "group": "cse_189_study_61cse101",
+      "illustrative_practice": "Solve a small system by row reduction",
+      "name": "Algebra",
+      "other_edition": "61CSE101",
+      "outcomes": {
+        "de": "Gleichungssysteme mit Matrizen lösen und mit Mengen und Beweisen arbeiten",
+        "en": "Solve systems of equations with matrices and reason about sets and proofs",
+        "vi": "Giải hệ phương trình bằng ma trận và lập luận về tập hợp, chứng minh"
+      },
+      "page": 9,
+      "pathway": "required",
+      "possible_application": "quantitative analysis",
+      "prior": "Basic calculus and matrices",
+      "semester": 1,
+      "slot": "61CSE101",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Giải tích",
+        "analysis"
+      ],
+      "anchor": "integration techniques",
+      "assessment": "Exam",
+      "code": "61CSE102",
+      "ects": 5,
+      "group": "cse_190_study_61cse102",
+      "illustrative_practice": "Sketch a curve from its derivative",
+      "name": "Calculus",
+      "other_edition": "61CSE102",
+      "outcomes": {
+        "de": "Veränderungen mit Ableitungen und aufsummierte Größen mit Integralen beschreiben",
+        "en": "Use derivatives to describe change and integrals to measure accumulation",
+        "vi": "Dùng đạo hàm để mô tả sự thay đổi và tích phân để tính lượng tích lũy"
+      },
+      "page": 12,
+      "pathway": "required",
+      "possible_application": "quantitative analysis",
+      "prior": "None listed",
+      "semester": 1,
+      "slot": "61CSE102",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Lập trình 1",
+        "P1"
+      ],
+      "anchor": "compiling executing programs",
+      "assessment": "Exam",
+      "code": "61CSE103",
+      "ects": 5,
+      "group": "cse_191_study_61cse103",
+      "illustrative_practice": "Write a temperature converter",
+      "name": "Programming 1",
+      "other_edition": "61CSE103",
+      "outcomes": {
+        "de": "Aufgaben zerlegen und C-Programme mit Variablen und Verzweigungen übersetzen und ausführen",
+        "en": "Break a task into steps and compile and run C programs with variables and branches",
+        "vi": "Chia bài toán thành các bước, biên dịch và chạy chương trình C dùng biến và rẽ nhánh"
+      },
+      "page": 15,
+      "pathway": "required",
+      "possible_application": "software development",
+      "prior": "None listed",
+      "semester": 1,
+      "slot": "61CSE103",
+      "standard_year": 2,
+      "tools": [
+        "C"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Nhập môn khoa học máy tính",
+        "Intro to CS"
+      ],
+      "anchor": "computing disciplines",
+      "assessment": "Exam",
+      "code": "61CSE104",
+      "ects": 5,
+      "group": "cse_192_study_61cse104",
+      "illustrative_practice": "Diagram how a browser gets a page",
+      "name": "Introduction to Computer Science",
+      "other_edition": "61CSE104",
+      "outcomes": {
+        "de": "Untersuchen, wie Rechner Informationen darstellen, Algorithmen ausführen und kommunizieren",
+        "en": "Explore how computers represent information, run algorithms and communicate over networks",
+        "vi": "Tìm hiểu cách máy tính biểu diễn thông tin, chạy thuật toán và giao tiếp qua mạng"
+      },
+      "page": 18,
+      "pathway": "required",
+      "possible_application": "systems analysis",
+      "prior": "None listed",
+      "semester": 1,
+      "slot": "61CSE104",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Kiến trúc máy tính",
+        "CA"
+      ],
+      "anchor": "logic gates and circuits",
+      "assessment": "Exam",
+      "code": "61CSE105",
+      "ects": 5,
+      "group": "cse_193_study_61cse105",
+      "illustrative_practice": "Trace an instruction through a processor",
+      "name": "Computer Architecture",
+      "other_edition": "61CSE105",
+      "outcomes": {
+        "de": "Das Zusammenspiel von Logikgattern, Prozessoren und Cache bei der Befehlsausführung untersuchen",
+        "en": "Trace how logic gates, processors and caches work together to run instructions",
+        "vi": "Tìm hiểu cách cổng logic, bộ xử lý và bộ nhớ đệm phối hợp để thực thi lệnh"
+      },
+      "page": 21,
+      "pathway": "required",
+      "possible_application": "hardware engineering",
+      "prior": "None listed",
+      "semester": 1,
+      "slot": "61CSE105",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Luật và bảo vệ dữ liệu",
+        "data privacy"
+      ],
+      "anchor": "contract design",
+      "assessment": "Project and final exam",
+      "code": "61CSE106",
+      "ects": 5,
+      "group": "cse_194_study_61cse106",
+      "illustrative_practice": "Identify privacy questions in an app signup",
+      "name": "Law and Data Protection",
+      "other_edition": "61CSE106",
+      "outcomes": {
+        "de": "Verträge, Haftung, Urheberrecht und Datenschutz bei der Informationsverarbeitung untersuchen",
+        "en": "Examine contracts, liability, copyright and privacy when handling information",
+        "vi": "Phân tích hợp đồng, trách nhiệm pháp lý, bản quyền và quyền riêng tư khi xử lý thông tin"
+      },
+      "page": 24,
+      "pathway": "required",
+      "possible_application": "data governance",
+      "prior": "None listed",
+      "semester": 1,
+      "slot": "61CSE106",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Toán rời rạc",
+        "discrete math"
+      ],
+      "anchor": "combinations permutations",
+      "assessment": "Exam",
+      "code": "61CSE107",
+      "ects": 5,
+      "group": "cse_195_study_61cse107",
+      "illustrative_practice": "Count possible tournament pairings",
+      "name": "Discrete Mathematics",
+      "other_edition": "61CSE107",
+      "outcomes": {
+        "de": "Anordnungen und Auswahlmöglichkeiten mit Permutationen und Kombinationen zählen",
+        "en": "Count possible arrangements and selections using permutations and combinations",
+        "vi": "Dùng hoán vị và tổ hợp để đếm cách sắp xếp và lựa chọn"
+      },
+      "page": 27,
+      "pathway": "required",
+      "possible_application": "quantitative analysis",
+      "prior": null,
+      "semester": 2,
+      "slot": "61CSE107",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Thuật toán và cấu trúc dữ liệu",
+        "DSA"
+      ],
+      "anchor": "lists stacks queues trees",
+      "assessment": "Exam",
+      "code": "61CSE108",
+      "ects": 5,
+      "group": "cse_196_study_61cse108",
+      "illustrative_practice": "Compare searches on a sorted list",
+      "name": "Algorithms and Data Structures",
+      "other_edition": "61CSE108",
+      "outcomes": {
+        "de": "Stapel, Warteschlangen und Bäume auswählen sowie Such- und Sortierverfahren vergleichen",
+        "en": "Choose between stacks, queues and trees and compare search and sorting methods",
+        "vi": "Chọn ngăn xếp, hàng đợi hay cây và so sánh các cách tìm kiếm, sắp xếp"
+      },
+      "page": 30,
+      "pathway": "required",
+      "possible_application": "software development",
+      "prior": "None listed",
+      "semester": 2,
+      "slot": "61CSE108",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Lập trình 2",
+        "OOP"
+      ],
+      "anchor": "dynamic memory management",
+      "assessment": "Exam",
+      "code": "61CSE109",
+      "ects": 5,
+      "group": "cse_197_study_61cse109",
+      "illustrative_practice": "Model a library of objects",
+      "name": "Programming 2",
+      "other_edition": "61CSE109",
+      "outcomes": {
+        "de": "Klassen entwerfen und mit Objekten, Vererbung und dynamischem Speicher arbeiten",
+        "en": "Build classes and manage objects, inheritance and dynamically allocated memory",
+        "vi": "Xây dựng lớp, quản lý đối tượng, kế thừa và bộ nhớ cấp phát động"
+      },
+      "page": 33,
+      "pathway": "required",
+      "possible_application": "software development",
+      "prior": "Introduction to Programming or Programming 1 (successful participation)",
+      "semester": 2,
+      "slot": "61CSE109",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Lý thuyết khoa học máy tính",
+        "automata"
+      ],
+      "anchor": "finite automata",
+      "assessment": "Exam",
+      "code": "61CSE110",
+      "ects": 5,
+      "group": "cse_198_study_61cse110",
+      "illustrative_practice": "Draw an automaton for binary strings ending in zero",
+      "name": "Theoretical Computer Science",
+      "other_edition": "61CSE110",
+      "outcomes": {
+        "de": "Die von endlichen Automaten akzeptierten Zeichenketten modellieren und reguläre Sprachen beschreiben",
+        "en": "Model which strings a finite automaton accepts and describe regular languages",
+        "vi": "Mô hình hóa chuỗi mà ôtômat hữu hạn chấp nhận và mô tả ngôn ngữ chính quy"
+      },
+      "page": 36,
+      "pathway": "required",
+      "possible_application": "formal modeling",
+      "prior": "None listed",
+      "semester": 2,
+      "slot": "61CSE110",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "IoT và thiết bị thông minh",
+        "Internet of Things"
+      ],
+      "anchor": "introduction to embedded systems",
+      "assessment": "Group project and exam",
+      "code": "61CSE111",
+      "ects": 5,
+      "group": "cse_199_study_61cse111",
+      "illustrative_practice": "Diagram how a temperature reading reaches an app",
+      "name": "IoT and Smart Devices",
+      "other_edition": "61CSE111",
+      "outcomes": {
+        "de": "Eingebettete Geräte programmieren und ihren Datenaustausch im Netz untersuchen",
+        "en": "Program embedded devices and explore how they exchange data over a network",
+        "vi": "Lập trình thiết bị nhúng và tìm hiểu cách chúng trao đổi dữ liệu qua mạng"
+      },
+      "page": 39,
+      "pathway": "required",
+      "possible_application": "embedded engineering",
+      "prior": "None listed",
+      "semester": 2,
+      "slot": "61CSE111",
+      "standard_year": 2,
+      "tools": [
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Nhập môn khoa học dữ liệu và AI",
+        "DSAI"
+      ],
+      "anchor": "data visualization and management",
+      "assessment": "Exam",
+      "code": "61CSE112",
+      "ects": 5,
+      "group": "cse_200_study_61cse112",
+      "illustrative_practice": "Plot missing values in an open dataset",
+      "name": "Introduction to Data Science and AI",
+      "other_edition": "61CSE112",
+      "outcomes": {
+        "de": "Daten bereinigen, visualisieren und mit Regression oder Klassifikation auswerten",
+        "en": "Clean and visualize data, then use regression or classification to analyze it",
+        "vi": "Làm sạch, trực quan hóa dữ liệu rồi phân tích bằng hồi quy hoặc phân loại"
+      },
+      "page": 42,
+      "pathway": "required",
+      "possible_application": "data analysis",
+      "prior": "None listed",
+      "semester": 2,
+      "slot": "61CSE112",
+      "standard_year": 2,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Công nghệ phần mềm 1",
+        "SE1"
+      ],
+      "anchor": "developing use cases",
+      "assessment": "Group work and written exam",
+      "code": "61CSE213",
+      "ects": 5,
+      "group": "cse_201_study_61cse213",
+      "illustrative_practice": "Write a use case for a booking tool",
+      "name": "Software Engineering 1",
+      "other_edition": "61CSE113",
+      "outcomes": {
+        "de": "Nutzeranforderungen in Anwendungsfälle übersetzen und agile Vorgehensweisen vergleichen",
+        "en": "Turn user needs into use cases and compare agile development processes",
+        "vi": "Chuyển nhu cầu người dùng thành ca sử dụng và so sánh quy trình phát triển linh hoạt"
+      },
+      "page": 45,
+      "pathway": "required",
+      "possible_application": "software development",
+      "prior": "None listed",
+      "semester": 3,
+      "slot": "61CSE213",
+      "standard_year": 3,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Thống kê",
+        "stats"
+      ],
+      "anchor": "methods of descriptive statistics",
+      "assessment": "Exam",
+      "code": "61CSE214",
+      "ects": 5,
+      "group": "cse_202_study_61cse214",
+      "illustrative_practice": "Compare mean and median for a skewed dataset",
+      "name": "Statistics",
+      "other_edition": "61CSE114",
+      "outcomes": {
+        "de": "Beobachtungen grafisch zusammenfassen und Datensätze mit statistischen Kennzahlen beschreiben",
+        "en": "Summarize observations with graphs and use statistical measures to describe a dataset",
+        "vi": "Tóm tắt quan sát bằng đồ thị và dùng đại lượng thống kê để mô tả dữ liệu"
+      },
+      "page": 48,
+      "pathway": "required",
+      "possible_application": "data analysis",
+      "prior": "None listed",
+      "semester": 3,
+      "slot": "61CSE214",
+      "standard_year": 3,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Lập trình hướng đối tượng với Java",
+        "Java OOP"
+      ],
+      "anchor": "object oriented programming",
+      "assessment": "Program and documentation",
+      "code": "61CSE215",
+      "ects": 5,
+      "group": "cse_203_study_61cse215",
+      "illustrative_practice": "Build a small class hierarchy",
+      "name": "OO Programming in Java",
+      "other_edition": "61CSE115",
+      "outcomes": {
+        "de": "Eine objektorientierte Java-Anwendung entwerfen, umsetzen und dokumentieren",
+        "en": "Design, implement and document a Java application using objects",
+        "vi": "Thiết kế, lập trình và viết tài liệu cho ứng dụng Java dùng đối tượng"
+      },
+      "page": 51,
+      "pathway": "required",
+      "possible_application": "software development",
+      "prior": "Programming 2",
+      "semester": 3,
+      "slot": "61CSE215",
+      "standard_year": 3,
+      "tools": [
+        "Java"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Cơ sở dữ liệu",
+        "DB"
+      ],
+      "anchor": "the relational model",
+      "assessment": "Exam",
+      "code": "61CSE216",
+      "ects": 5,
+      "group": "cse_204_study_61cse216",
+      "illustrative_practice": "Write a join across two tables",
+      "name": "Databases",
+      "other_edition": "61CSE116",
+      "outcomes": {
+        "de": "Verknüpfte Tabellen entwerfen und Informationen mit SQL abfragen",
+        "en": "Design related tables and write SQL queries to retrieve information",
+        "vi": "Thiết kế các bảng liên kết và viết truy vấn SQL để lấy thông tin"
+      },
+      "page": 54,
+      "pathway": "required",
+      "possible_application": "data engineering",
+      "prior": "None listed",
+      "semester": 3,
+      "slot": "61CSE216",
+      "standard_year": 3,
+      "tools": [
+        "SQL"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Mạng máy tính 1",
+        "CN1"
+      ],
+      "anchor": "osi reference model",
+      "assessment": "Exam",
+      "code": "61CSE217",
+      "ects": 5,
+      "group": "cse_205_study_61cse217",
+      "illustrative_practice": "Trace a packet across network layers",
+      "name": "Computer Network 1",
+      "other_edition": "61CSE117",
+      "outcomes": {
+        "de": "Daten durch Netzwerkschichten verfolgen und lokale Verbindungen erklären",
+        "en": "Trace data across network layers and explain how a local network connects devices",
+        "vi": "Theo dõi dữ liệu qua các tầng mạng và giải thích cách mạng cục bộ kết nối thiết bị"
+      },
+      "page": 57,
+      "pathway": "required",
+      "possible_application": "network engineering",
+      "prior": "None listed",
+      "semester": 3,
+      "slot": "61CSE217",
+      "standard_year": 3,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Hệ điều hành",
+        "OS"
+      ],
+      "anchor": "processes and process management",
+      "assessment": "Lab and final exam",
+      "code": "61CSE218",
+      "ects": 5,
+      "group": "cse_206_study_61cse218",
+      "illustrative_practice": "Draw a process state diagram",
+      "name": "Operating System",
+      "other_edition": "61CSE118",
+      "outcomes": {
+        "de": "Untersuchen, wie ein System Prozesse, Speicher und Dateien für Programme verwaltet",
+        "en": "Explore how a system manages processes, memory and files for running programs",
+        "vi": "Tìm hiểu cách hệ thống quản lý tiến trình, bộ nhớ và tệp cho chương trình đang chạy"
+      },
+      "page": 60,
+      "pathway": "required",
+      "possible_application": "systems engineering",
+      "prior": "None listed",
+      "semester": 3,
+      "slot": "61CSE218",
+      "standard_year": 3,
+      "tools": [
+        "Unix"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Công nghệ phần mềm 2",
+        "SE2"
+      ],
+      "anchor": "component level design",
+      "assessment": "Group work and written exam",
+      "code": "61CSE219",
+      "ects": 5,
+      "group": "cse_207_study_61cse219",
+      "illustrative_practice": "Separate interface and storage code",
+      "name": "Software Engineering 2",
+      "other_edition": "61CSE119",
+      "outcomes": {
+        "de": "Software in Komponenten zerlegen und Architekturen für Web- und Mobilanwendungen vergleichen",
+        "en": "Split software into components and compare architectures for web and mobile applications",
+        "vi": "Chia phần mềm thành các thành phần và so sánh kiến trúc ứng dụng web và di động"
+      },
+      "page": 62,
+      "pathway": "required",
+      "possible_application": "software architecture",
+      "prior": "None listed",
+      "semester": 4,
+      "slot": "61CSE219",
+      "standard_year": 3,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Hệ thống phân tán",
+        "distributed systems"
+      ],
+      "anchor": "message queues",
+      "assessment": "Distributed application",
+      "code": "61CSE220",
+      "ects": 5,
+      "group": "cse_208_study_61cse220",
+      "illustrative_practice": "Sketch message delivery between two programs",
+      "name": "Distributed System",
+      "other_edition": "61CSE120",
+      "outcomes": {
+        "de": "Programme auf verschiedenen Rechnern über Sockets und Nachrichtenwarteschlangen verbinden",
+        "en": "Connect programs on separate machines using sockets and message queues",
+        "vi": "Kết nối chương trình trên các máy khác nhau bằng socket và hàng đợi thông điệp"
+      },
+      "page": 65,
+      "pathway": "required",
+      "possible_application": "distributed applications",
+      "prior": "Java technologies",
+      "semester": 4,
+      "slot": "61CSE220",
+      "standard_year": 3,
+      "tools": [
+        "Java",
+        "RMI"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Hệ thống thời gian thực",
+        "RTS"
+      ],
+      "anchor": "time dependent systems",
+      "assessment": "Exam",
+      "code": "61CSE221",
+      "ects": 5,
+      "group": "cse_209_study_61cse221",
+      "illustrative_practice": "Schedule tasks to meet deadlines",
+      "name": "Realtime System",
+      "other_edition": "61CSE121",
+      "outcomes": {
+        "de": "Zeitkritische Aufgaben planen und Systemreaktionen auf Sensoren modellieren",
+        "en": "Schedule tasks with time limits and model how a system responds to sensors",
+        "vi": "Lập lịch tác vụ có giới hạn thời gian và mô hình hóa phản ứng với cảm biến"
+      },
+      "page": 68,
+      "pathway": "required",
+      "possible_application": "embedded engineering",
+      "prior": "None listed",
+      "semester": 4,
+      "slot": "61CSE221",
+      "standard_year": 3,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "An toàn thông tin",
+        "information security"
+      ],
+      "anchor": "authentication",
+      "assessment": "Exam",
+      "code": "61CSE222",
+      "ects": 5,
+      "group": "cse_210_study_61cse222",
+      "illustrative_practice": "Map roles and permissions in a sample app",
+      "name": "IT Security",
+      "other_edition": "61CSE122",
+      "outcomes": {
+        "de": "Authentifizierung untersuchen und den Schutz des Informationszugriffs beurteilen",
+        "en": "Study authentication and assess how systems protect access to information",
+        "vi": "Tìm hiểu xác thực và đánh giá cách hệ thống kiểm soát truy cập thông tin"
+      },
+      "page": 71,
+      "pathway": "required",
+      "possible_application": "access management",
+      "prior": "None listed",
+      "semester": 4,
+      "slot": "61CSE222",
+      "standard_year": 3,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Mạng máy tính 2",
+        "CN2"
+      ],
+      "anchor": "configuration of wireless lan",
+      "assessment": "Lab, group work and seminar",
+      "code": "61CSE223",
+      "ects": 5,
+      "group": "cse_211_study_61cse223",
+      "illustrative_practice": "Compare a wired and wireless network diagram",
+      "name": "Computer Network 2",
+      "other_edition": "61CSE123",
+      "outcomes": {
+        "de": "Kabelgebundene und drahtlose Netze konfigurieren und ihre Leistung messen",
+        "en": "Configure wired and wireless networks and measure their performance",
+        "vi": "Cấu hình mạng có dây và không dây rồi đo hiệu năng"
+      },
+      "page": 74,
+      "pathway": "required",
+      "possible_application": "network operations",
+      "prior": "None listed",
+      "semester": 4,
+      "slot": "61CSE223",
+      "standard_year": 3,
+      "tools": [
+        "LAN"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Thực hành lập trình",
+        "programming lab"
+      ],
+      "anchor": "consolidation of software development",
+      "assessment": "Written report and presentation",
+      "code": "61CSE224",
+      "ects": 5,
+      "group": "cse_212_study_61cse224",
+      "illustrative_practice": "Write an inventory app and document it",
+      "name": "Programming Exercises",
+      "other_edition": "61CSE124",
+      "outcomes": {
+        "de": "Programmierung und Datenbanken in einem Softwareprojekt verbinden und das Ergebnis präsentieren",
+        "en": "Combine programming and database skills in a software project and present the result",
+        "vi": "Kết hợp lập trình và cơ sở dữ liệu trong dự án phần mềm rồi trình bày kết quả"
+      },
+      "page": 77,
+      "pathway": "required",
+      "possible_application": "software development",
+      "prior": "Passed OO Programming and Databases exams",
+      "semester": 4,
+      "slot": "61CSE224",
+      "standard_year": 3,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Chủ đề hiện đại trong khoa học máy tính",
+        "current topics"
+      ],
+      "anchor": "lecture of current topics",
+      "assessment": "Group seminar and final exam",
+      "code": "61CSE325",
+      "ects": 5,
+      "group": "cse_213_study_61cse325",
+      "illustrative_practice": "Explain a recent computing paper",
+      "name": "Current Topics in Computer Science",
+      "other_edition": "61CSE125",
+      "outcomes": {
+        "de": "Ein aktuelles Informatikthema im Team untersuchen und im Seminar vorstellen",
+        "en": "Investigate an emerging computing topic in a group and present it in a seminar",
+        "vi": "Cùng nhóm nghiên cứu một chủ đề tin học mới và trình bày tại hội thảo"
+      },
+      "page": 80,
+      "pathway": "required",
+      "possible_application": "technical communication",
+      "prior": "None listed",
+      "semester": 5,
+      "slot": "61CSE325",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 300,
+      "aliases": [
+        "Đồ án phần mềm",
+        "software project"
+      ],
+      "anchor": "effort estimation",
+      "assessment": "Project and presentation",
+      "code": "61CSE326",
+      "ects": 10,
+      "group": "cse_214_study_61cse326",
+      "illustrative_practice": "Estimate time for a small group project",
+      "name": "Project",
+      "other_edition": "61CSE126",
+      "outcomes": {
+        "de": "Aufwand schätzen, Ressourcen planen und ein praxisnahes Softwareprojekt organisieren",
+        "en": "Estimate effort, plan resources and organize a realistic software development project",
+        "vi": "Ước lượng công sức, lập kế hoạch nguồn lực và tổ chức dự án phát triển phần mềm thực tế"
+      },
+      "page": 82,
+      "pathway": "required",
+      "possible_application": "project coordination",
+      "prior": "Participation in Software Engineering Analysis or Design and at least 80 credits from the first four semesters",
+      "semester": 5,
+      "slot": "61CSE326",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Khai phá dữ liệu",
+        "pattern mining"
+      ],
+      "anchor": "association rules",
+      "assessment": "Exam",
+      "code": "61CSE327.1",
+      "ects": 5,
+      "group": "cse_215_study_61cse327_1",
+      "illustrative_practice": "Cluster an open dataset",
+      "name": "Data Mining",
+      "other_edition": "61CSE127 / 61CSE128",
+      "outcomes": {
+        "de": "Daten aufbereiten und mit Clustering und Assoziationsregeln Muster entdecken",
+        "en": "Prepare datasets and discover patterns using clustering and association rules",
+        "vi": "Chuẩn bị dữ liệu và tìm quy luật bằng phân cụm và luật kết hợp"
+      },
+      "page": 85,
+      "pathway": "elective option",
+      "possible_application": "data analysis",
+      "prior": "None listed",
+      "semester": 5,
+      "slot": "61CSE327",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Xử lý ảnh y khoa",
+        "MIP"
+      ],
+      "anchor": "image processing enhancement",
+      "assessment": "Project and presentation",
+      "code": "61CSE327.2",
+      "ects": 5,
+      "group": "cse_216_study_61cse327_2",
+      "illustrative_practice": "Compare alignment of two synthetic images",
+      "name": "Medical Image Processing",
+      "other_edition": "61CSE127 / 61CSE128",
+      "outcomes": {
+        "de": "Radiologische Bilder verbessern und für Vergleiche ausrichten",
+        "en": "Enhance radiological images and align images for comparison",
+        "vi": "Cải thiện chất lượng và căn chỉnh ảnh chẩn đoán hình ảnh để so sánh"
+      },
+      "page": 88,
+      "pathway": "elective option",
+      "possible_application": "imaging software",
+      "prior": "Programming, data structures, algorithms, machine learning and statistics",
+      "semester": 5,
+      "slot": "61CSE327",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Ứng dụng IoT",
+        "IoT applications"
+      ],
+      "anchor": "wireless sensor network",
+      "assessment": "Exam",
+      "code": "61CSE327.3",
+      "ects": 5,
+      "group": "cse_217_study_61cse327_3",
+      "illustrative_practice": "Compare wireless sensor layouts",
+      "name": "IoT Application",
+      "other_edition": "61CSE127 / 61CSE128",
+      "outcomes": {
+        "de": "Sensorverbindungen über Funknetze und Mobilfunk vergleichen",
+        "en": "Compare ways of connecting sensors through wireless and cellular networks",
+        "vi": "So sánh các cách kết nối cảm biến qua mạng không dây và mạng di động"
+      },
+      "page": 91,
+      "pathway": "elective option",
+      "possible_application": "connected devices",
+      "prior": "None listed",
+      "semester": 5,
+      "slot": "61CSE327",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Ứng dụng di động",
+        "mobile apps"
+      ],
+      "anchor": "android and ios",
+      "assessment": "Group project and exam",
+      "code": "61CSE328.1",
+      "ects": 5,
+      "group": "cse_218_study_61cse328_1",
+      "illustrative_practice": "Sketch a mobile screen and storage model",
+      "name": "Mobile Application",
+      "other_edition": "61CSE127 / 61CSE128",
+      "outcomes": {
+        "de": "Entwicklungsumgebungen für Android und iOS sowie mobile Datenspeicherung untersuchen",
+        "en": "Explore Android and iOS development environments and data storage on mobile devices",
+        "vi": "Tìm hiểu môi trường phát triển Android, iOS và cách lưu dữ liệu trên thiết bị di động"
+      },
+      "page": 93,
+      "pathway": "elective option",
+      "possible_application": "mobile development",
+      "prior": "None listed",
+      "semester": 5,
+      "slot": "61CSE328",
+      "standard_year": 4,
+      "tools": [
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Học máy",
+        "ML"
+      ],
+      "anchor": "python and numpy",
+      "assessment": "Machine learning application",
+      "code": "61CSE327.4",
+      "ects": 5,
+      "group": "cse_219_study_61cse327_4",
+      "illustrative_practice": "Fit a line to toy data",
+      "name": "Machine Learning",
+      "other_edition": "61CSE127 / 61CSE128",
+      "outcomes": {
+        "de": "Mit Python und NumPy Regressionsmodelle anpassen und Vorhersagen berechnen",
+        "en": "Use Python and NumPy to fit regression models and solve a prediction problem",
+        "vi": "Dùng Python và NumPy để xây dựng mô hình hồi quy và giải bài toán dự đoán"
+      },
+      "page": 96,
+      "pathway": "elective option",
+      "possible_application": "predictive modeling",
+      "prior": "Java and statistics",
+      "semester": 5,
+      "slot": "61CSE327",
+      "standard_year": 4,
+      "tools": [
+        "Python",
+        "NumPy"
+      ]
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Trí tuệ nhân tạo nâng cao",
+        "advanced AI"
+      ],
+      "anchor": "deep learning and computer vision",
+      "assessment": "Deep learning application",
+      "code": "61CSE328.2",
+      "ects": 5,
+      "group": "cse_220_study_61cse328_2",
+      "illustrative_practice": "Explain a classifier using sample drawings",
+      "name": "Advanced Artificial Intelligence",
+      "other_edition": "61CSE127 / 61CSE128",
+      "outcomes": {
+        "de": "Bildaufgaben mit Deep Learning und maschinellem Sehen bearbeiten",
+        "en": "Apply deep learning and computer vision to problems involving images",
+        "vi": "Áp dụng học sâu và thị giác máy tính vào bài toán liên quan đến hình ảnh"
+      },
+      "page": 99,
+      "pathway": "elective option",
+      "possible_application": "computer vision",
+      "prior": "Java and statistics",
+      "semester": 5,
+      "slot": "61CSE328",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "An toàn thông tin nâng cao",
+        "advanced security"
+      ],
+      "anchor": "complexity theory",
+      "assessment": "Exam",
+      "code": "61CSE328.3",
+      "ects": 5,
+      "group": "cse_221_study_61cse328_3",
+      "illustrative_practice": "Compare protection goals of network designs",
+      "name": "Advanced IT Security",
+      "other_edition": "61CSE127 / 61CSE128",
+      "outcomes": {
+        "de": "Komplexitätstheorie mit Informationssicherheit verbinden und Netzwerkschutz untersuchen",
+        "en": "Relate complexity theory to information security and explore practical network protection",
+        "vi": "Liên hệ lý thuyết độ phức tạp với an toàn thông tin và tìm hiểu cách bảo vệ mạng"
+      },
+      "page": 102,
+      "pathway": "elective option",
+      "possible_application": "information assurance",
+      "prior": "None listed",
+      "semester": 5,
+      "slot": "61CSE328",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 150,
+      "aliases": [
+        "Nghiên cứu liên ngành",
+        "general studies"
+      ],
+      "anchor": "interdisciplinary orientation",
+      "assessment": "Assignments and group project",
+      "code": "61CSE329",
+      "ects": 5,
+      "group": "cse_222_study_61cse329",
+      "illustrative_practice": "Discuss an engineering decision from two disciplines",
+      "name": "General Study",
+      "other_edition": "61CSE129",
+      "outcomes": {
+        "de": "Ansätze mehrerer Fachrichtungen in einem Gruppenprojekt verbinden",
+        "en": "Connect ideas from different disciplines in a group project",
+        "vi": "Kết nối ý tưởng từ nhiều lĩnh vực trong một dự án nhóm"
+      },
+      "page": 104,
+      "pathway": "required",
+      "possible_application": "cross-disciplinary teamwork",
+      "prior": "None listed",
+      "semester": 5,
+      "slot": "61CSE329",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 450,
+      "aliases": [
+        "Thực tập",
+        "work placement"
+      ],
+      "anchor": "internship report and presentation",
+      "assessment": "Report, presentation and discussion",
+      "code": "61CSE330",
+      "ects": 15,
+      "group": "cse_223_study_61cse330",
+      "illustrative_practice": "Outline a nonconfidential work log",
+      "name": "Internship",
+      "other_edition": "61CSE130",
+      "outcomes": {
+        "de": "An betrieblichen Projekten mitarbeiten, die Arbeit dokumentieren und Erfahrungen besprechen",
+        "en": "Contribute to workplace projects, document your work and discuss your experience",
+        "vi": "Tham gia dự án tại nơi thực tập, ghi chép công việc và thảo luận kinh nghiệm"
+      },
+      "page": 106,
+      "pathway": "required",
+      "possible_application": "workplace communication",
+      "prior": "120 CP from first five semesters. Check the specific regulation and confirmation process.",
+      "semester": 6,
+      "slot": "61CSE330",
+      "standard_year": 4,
+      "tools": []
+    },
+    {
+      "academic_hours": 450,
+      "aliases": [
+        "Khóa luận và bảo vệ",
+        "bachelor thesis"
+      ],
+      "anchor": "thesis topic is assigned",
+      "assessment": "Thesis and colloquium",
+      "code": "61CSE399",
+      "ects": 15,
+      "group": "cse_224_study_61cse399",
+      "illustrative_practice": "Explain a research result to a new audience",
+      "name": "Thesis with Colloquium",
+      "other_edition": "61CSE131",
+      "outcomes": {
+        "de": "Ein Thema mit der Betreuung abstimmen, selbstständig untersuchen und Ergebnisse verteidigen",
+        "en": "Discuss a topic with a supervisor, investigate it independently and defend your results",
+        "vi": "Trao đổi đề tài với giảng viên hướng dẫn, nghiên cứu độc lập và bảo vệ kết quả"
+      },
+      "page": 108,
+      "pathway": "required",
+      "possible_application": "research communication",
+      "prior": "All modules of first five semesters and signed internship registration. Check internship approval under the specific regulation.",
+      "semester": 6,
+      "slot": "61CSE399",
+      "standard_year": 4,
+      "tools": []
+    }
+  ],
+  "scope": "Decision 40, specialization plan for intakes from 2021. Standard years assume one FY. A student may follow a different progression. Alternative identifiers are a title crosswalk only. Check the cohort plan before registration.",
+  "structure": "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
+}

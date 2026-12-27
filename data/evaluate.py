@@ -100,7 +100,13 @@ def evaluate(corpus, cases, bundle=None, seed=None, details=True):
     records = []
     scoped_pages = {lang: by_language[lang] for lang in languages}
     previous = _main.pages_by_lang if _main is not None else None
+    # This benchmark uses workbook IDs. A prior in-process app startup can
+    # otherwise inject synthetic guide titles that have no benchmark ID.
+    # variations.py measures the initialized guide-aware application route.
+    guides = getattr(_main, "year1_guides", None)
     if _main is not None:
+        if guides is not None:
+            _main.year1_guides = {}
         _main.pages_by_lang = scoped_pages
     try:
         for case in cases:
@@ -159,6 +165,8 @@ def evaluate(corpus, cases, bundle=None, seed=None, details=True):
     finally:
         if _main is not None:
             _main.pages_by_lang = previous
+            if guides is not None:
+                _main.year1_guides = guides
     return {"languages": totals, "cases": records,
             "full_at_6_wilson_95": {lang: wilson(n["full_at_6"], n["answerable"]) for lang, n in totals.items()}}
 

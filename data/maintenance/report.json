@@ -1,12 +1,26 @@
 {
   "blocked": {},
+  "catalogue": {
+    "branch_options": 4,
+    "credits_by_term": {
+      "1": 30,
+      "2": 30,
+      "3": 30,
+      "4": 30,
+      "5": 30,
+      "6": 30
+    },
+    "descriptions": 36,
+    "foundation_listings": 56,
+    "slots": 31
+  },
   "certification": "Separate release gates required. No reviewer attestation.",
   "checked_at": "2026-12-27",
   "data_status": "issues",
   "failure_counts": {
-    "decision_matrix": 26,
-    "saturation_round_1": 3,
-    "saturation_round_2": 3
+    "decision_matrix": 21,
+    "saturation_round_1": 1,
+    "saturation_round_2": 1
   },
   "failures": [
     {
@@ -100,12 +114,6 @@
       "suite": "decision_matrix"
     },
     {
-      "case_id": "dm_food_canteen_and_bus_commute_unsupported_vi",
-      "classification": "competing_evidence",
-      "data_action": "Distractor ranked #1 ahead of target scope; tighten title/scope terms.",
-      "suite": "decision_matrix"
-    },
-    {
       "case_id": "dm_support_bhyt_and_id_card_replacement_unsupported_en",
       "classification": "competing_evidence",
       "data_action": "Distractor ranked #1 ahead of target scope; tighten title/scope terms.",
@@ -113,12 +121,6 @@
     },
     {
       "case_id": "dm_support_it_portal_and_late_enrolment_unsupported_en",
-      "classification": "competing_evidence",
-      "data_action": "Distractor ranked #1 ahead of target scope; tighten title/scope terms.",
-      "suite": "decision_matrix"
-    },
-    {
-      "case_id": "dm_assess_thesis_duration_extension_and_clearance_unsupported_vi",
       "classification": "competing_evidence",
       "data_action": "Distractor ranked #1 ahead of target scope; tighten title/scope terms.",
       "suite": "decision_matrix"
@@ -148,64 +150,22 @@
       "suite": "decision_matrix"
     },
     {
-      "case_id": "dm_campus_library_hours_and_access_unsupported_vi",
-      "classification": "competing_evidence",
-      "data_action": "Distractor ranked #1 ahead of target scope; tighten title/scope terms.",
-      "suite": "decision_matrix"
-    },
-    {
-      "case_id": "dm_support_bhyt_messy_vi",
-      "classification": "competing_evidence",
-      "data_action": "Tighten competing group titles and contrast disambiguators so the distractor does not rank #1.",
-      "suite": "decision_matrix"
-    },
-    {
-      "case_id": "dm_de_exchange_messy_vi",
-      "classification": "retrieval_miss",
-      "data_action": "Target acceptable group(s) missed top-6; improve natural phrasing/aliases in workbook titles or search terms.",
-      "suite": "decision_matrix"
-    },
-    {
-      "case_id": "sat1_25",
-      "classification": "retrieval_miss",
-      "data_action": "Target acceptable group(s) missed top-6; improve natural phrasing/aliases in workbook titles or search terms.",
-      "suite": "saturation_round_1"
-    },
-    {
-      "case_id": "sat1_30",
-      "classification": "missing_evidence",
-      "data_action": "Add a scoped public source or keep explicit limitation/boundary response.",
-      "suite": "saturation_round_1"
-    },
-    {
       "case_id": "sat1_33",
       "classification": "missing_evidence",
       "data_action": "Add a scoped public source or keep explicit limitation/boundary response.",
       "suite": "saturation_round_1"
     },
     {
-      "case_id": "sat2_27",
-      "classification": "retrieval_miss",
-      "data_action": "Target acceptable group(s) missed top-6; improve natural phrasing/aliases in workbook titles or search terms.",
-      "suite": "saturation_round_2"
-    },
-    {
       "case_id": "sat2_31",
       "classification": "missing_evidence",
       "data_action": "Add a scoped public source or keep explicit limitation/boundary response.",
-      "suite": "saturation_round_2"
-    },
-    {
-      "case_id": "sat2_33",
-      "classification": "retrieval_miss",
-      "data_action": "Target acceptable group(s) missed top-6; improve natural phrasing/aliases in workbook titles or search terms.",
       "suite": "saturation_round_2"
     }
   ],
   "fallback_groups": 0,
   "fixtures": {
     "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
-    "development": "cc9ae2904a893e9dfe8956860b845572199ba5437f779cb6ea23fe770cc882ad",
+    "development": "dd52a80e9271b1f2b5076a58dfebf8d77a450c3cb7315268d5d2fe432d9555e9",
     "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "gates": {
@@ -220,7 +180,7 @@
   "leaks": 0,
   "losses": {},
   "mode": "apply",
-  "pages": 376,
+  "pages": 492,
   "release_status": "blocked",
   "restored": [],
   "scope_passed": 6,
@@ -241,16 +201,16 @@
     },
     "development": {
       "de": [
-        165,
-        208
+        243,
+        286
       ],
       "en": [
-        632,
-        676
+        759,
+        802
       ],
       "vi": [
-        577,
-        676
+        708,
+        802
       ]
     },
     "eval": {
@@ -553,15 +513,60 @@
       "kind": "rendered",
       "matches_snapshot": true,
       "url": "https://vgu.edu.vn/news?id-bai-viet=9651621&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-chuan-trung-tuyen-phuong-thuc-xet-ket-qua-thi-tot-nghiep-THPT-2024"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/en/academic-support-service"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/en/alumni-companies"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/welcome-week-orientation-week"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/buddy-program"
+    },
+    {
+      "kind": "pdf",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/documents/10192/9066289/20240516_201_Q%C4%90-%C4%90HV%C4%90_M%E1%BB%9F%20nh%C3%A1nh+ng%C3%A0nh+m%E1%BB%9Bi+thu%E1%BB%99c+ch%C6%B0%C6%A1ng+tr%C3%ACnh+%C4%91%C3%A0o+t%E1%BA%A1o+tr%C3%ACnh+%C4%91%E1%BB%99%20%C4%90H+ng%C3%A0nh+CSE.pdf/2c995f42-fb25-4cb9-aa63-e5bf2ba3de60"
+    },
+    {
+      "kind": "pdf",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_HDLnVerification_2024-05.pdf/c1dcda68-9e44-47c0-bcbd-5f74076f2fcb"
+    },
+    {
+      "kind": "pdf",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalSystemDesign.pdf/e24b99a5-e03e-4cf3-814f-b7b55c79c92c"
+    },
+    {
+      "kind": "pdf",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalVLSIDesign_2024-05.pdf/9d787eb2-dfdc-4acf-b6fe-2a9a417ddf0c"
     }
   ],
   "sources": {
     "html": 22,
-    "pdf": 14,
-    "rendered": 21
+    "pdf": 18,
+    "rendered": 26
   },
   "withheld": {},
-  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d",
+  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476",
   "year1_restored": [],
   "year1_withheld": {}
 }

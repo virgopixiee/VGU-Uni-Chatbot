@@ -2,44 +2,38 @@
   "benchmark_overlaps": [],
   "canonical_hashes": {
     "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
-    "development": "cc9ae2904a893e9dfe8956860b845572199ba5437f779cb6ea23fe770cc882ad",
+    "development": "dd52a80e9271b1f2b5076a58dfebf8d77a450c3cb7315268d5d2fe432d9555e9",
     "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
-  "canonical_source_anchors_sha256": "79473b4e88c6ff1ae25668c7af6c15666f68110d09fac6dfb78594e796b4bbe2",
+  "canonical_source_anchors_sha256": "2c7c653ac4c94148f787ff6755d3efa55ead6a64526f52e127914adfaf6187e6",
   "certified_score": null,
   "critical_order_sensitive_breakdown": {
     "native_fail_to_shuffled_pass": [],
-    "native_pass_to_shuffled_fail": [
-      "p6_boundary_058_2_vi",
-      "stress_12_vi"
-    ]
+    "native_pass_to_shuffled_fail": []
   },
-  "critical_order_sensitive_cases": [
-    "p6_boundary_058_2_vi",
-    "stress_12_vi"
-  ],
+  "critical_order_sensitive_cases": [],
   "data_readiness": false,
   "development_composition": {
     "en": {
-      "critical_groups_with_three_boundary_cases": 77,
+      "critical_groups_with_three_boundary_cases": 87,
       "cross_hop": 55,
       "unsupported": 79
     },
     "vi": {
-      "critical_groups_with_three_boundary_cases": 77,
+      "critical_groups_with_three_boundary_cases": 87,
       "cross_hop": 55,
       "unsupported": 79
     }
   },
   "development_groups_at_required_minimum": {
-    "de": 188,
-    "en": 188,
-    "vi": 188
+    "de": 246,
+    "en": 246,
+    "vi": 246
   },
   "development_groups_by_language": {
-    "de": 188,
-    "en": 188,
-    "vi": 188
+    "de": 246,
+    "en": 246,
+    "vi": 246
   },
   "end_to_end": {
     "status": "unmeasured"
@@ -132,15 +126,15 @@
     "F_generated_answers": false,
     "G_independent_assurance": false
   },
-  "groups": 188,
+  "groups": 246,
   "hashes": {
     "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
-    "development": "cc9ae2904a893e9dfe8956860b845572199ba5437f779cb6ea23fe770cc882ad",
+    "development": "dd52a80e9271b1f2b5076a58dfebf8d77a450c3cb7315268d5d2fe432d9555e9",
     "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "independent_holdout": false,
   "manual_source_checks_accepted": [],
-  "monitored_source_urls_count": 57,
+  "monitored_source_urls_count": 66,
   "multi_document": {
     "acceptance": {
       "de": {
@@ -166,7 +160,7 @@
         "total": 55
       },
       "vi": {
-        "complete": 39,
+        "complete": 41,
         "total": 55
       }
     },
@@ -200,18 +194,18 @@
     }
   },
   "permutation_max_full_rate_drift": {
-    "de": 0.004166666666666667,
-    "en": 0.0070028011204481795,
-    "vi": 0.005471956224350205
+    "de": 0.0,
+    "en": 0.005952380952380952,
+    "vi": 0.0011668611435239206
   },
   "quality_issues": {},
   "retrieval_targets_met": {
     "de": true,
     "en": true,
-    "vi": true
+    "vi": false
   },
-  "reviewed_rows": 564,
-  "rows": 564,
+  "reviewed_rows": 738,
+  "rows": 738,
   "rubric_components": {
     "applicability": 5.0,
     "benchmark": 6.0,
@@ -223,22 +217,22 @@
     "retrieval": 0,
     "reviewed_critical": 8.0,
     "scheduling": 5.0,
-    "scoring_integrity": 4.0,
+    "scoring_integrity": 3.345,
     "source_monitoring": 5.0,
-    "stability": 0,
+    "stability": 3,
     "structure": 15,
     "student_workflows": 7.0,
     "translation_assurance": 0
   },
-  "rubric_evidence_score": 73.0,
+  "rubric_evidence_score": 75.34,
   "rubric_version": 2,
-  "source_anchors_sha256": "79473b4e88c6ff1ae25668c7af6c15666f68110d09fac6dfb78594e796b4bbe2",
+  "source_anchors_sha256": "2c7c653ac4c94148f787ff6755d3efa55ead6a64526f52e127914adfaf6187e6",
   "source_audit_matches_workbook": true,
   "source_review_coverage": {
     "inconsistent_groups": [],
     "ledger_matches_workbook": true,
-    "reviewed_groups": 188,
-    "structured_groups": 188
+    "reviewed_groups": 246,
+    "structured_groups": 246
   },
   "status": "blocked",
   "suites": {
@@ -254,7 +248,8 @@
         "acc_future_fees_en",
         "acc_future_fees_vi",
         "acc_private_status_de",
-        "acc_private_status_en"
+        "acc_private_status_en",
+        "acc_tuition_estimate_vi"
       ],
       "full_at_6_wilson_95": {
         "de": [
@@ -320,9 +315,9 @@
           "unanswerable_with_results": 7
         },
         "vi": {
-          "all_spans_at_6": 18,
+          "all_spans_at_6": 19,
           "answerable": 20,
-          "answerable_critical_negative_at_1": 0,
+          "answerable_critical_negative_at_1": 1,
           "any_at_1": 17,
           "any_at_3": 20,
           "any_at_6": 20,
@@ -330,15 +325,15 @@
           "cases": 27,
           "critical_answerable": 12,
           "critical_full_at_6": 12,
-          "critical_negative_at_1": 4,
-          "full_at_1": 14,
-          "full_at_3": 19,
+          "critical_negative_at_1": 5,
+          "full_at_1": 13,
+          "full_at_3": 20,
           "full_at_6": 20,
-          "hard_negative_at_1": 4,
-          "hard_negative_at_6": 13,
+          "hard_negative_at_1": 5,
+          "hard_negative_at_6": 15,
           "language_mismatches": 0,
           "single_fact": 14,
-          "single_fact_at_1": 13,
+          "single_fact_at_1": 12,
           "unanswerable": 7,
           "unanswerable_adjacent_topic_at_1": 4,
           "unanswerable_with_results": 7
@@ -347,7 +342,6 @@
     },
     "development": {
       "failed_case_ids": [
-        "admissions_m1_boundary_15_vi",
         "chapter_001_de",
         "chapter_001_en",
         "chapter_001_vi",
@@ -389,6 +383,7 @@
         "coverage_028_vi",
         "coverage_029_de",
         "coverage_029_vi",
+        "coverage_034_vi",
         "coverage_035_de",
         "coverage_035_en",
         "coverage_056_de",
@@ -397,7 +392,6 @@
         "coverage_075_de",
         "coverage_083_de",
         "coverage_084_vi",
-        "coverage_088_en",
         "coverage_090_vi",
         "coverage_092_vi",
         "coverage_093_vi",
@@ -420,6 +414,7 @@
         "exam_20_excused_attempt_de",
         "exam_20_extension_deadline_de",
         "exam_40_thesis_durations_de",
+        "exam_40_thesis_durations_en",
         "followup_001_en",
         "followup_001_vi",
         "followup_002_vi",
@@ -442,7 +437,6 @@
         "followup_052_vi",
         "followup_056_en",
         "followup_071_en",
-        "followup_072_vi",
         "followup_073_en",
         "followup_074_vi",
         "followup_083_en",
@@ -463,27 +457,26 @@
         "followup_148_en",
         "followup_148_vi",
         "followup_149_en",
-        "followup_149_vi",
         "followup_154_en",
         "p4_combine_03_vi",
         "p4_combine_06_vi",
         "p4_combine_07_en",
         "p4_combine_07_vi",
-        "p4_combine_08_vi",
         "p4_combine_09_vi",
         "p4_combine_12_vi",
         "p5_boundary_039_3_vi",
         "p5_boundary_052_3_vi",
+        "p5_boundary_167_3_en",
         "p5_combine_01_en",
         "p5_combine_01_vi",
         "p5_combine_08_vi",
-        "p5_combine_10_vi",
         "p5_combine_12_en",
         "p5_combine_13_vi",
         "p5_combine_16_vi",
         "p5_combine_21_en",
         "p5_combine_22_vi",
         "p5_combine_23_vi",
+        "p5_combine_30_vi",
         "p5_combine_31_vi",
         "p5_combine_35_en",
         "p5_combine_36_en",
@@ -502,14 +495,16 @@
         "p6_boundary_056_2_vi",
         "p6_boundary_057_3_vi",
         "p6_boundary_058_2_en",
-        "p6_boundary_060_1_en",
         "p6_boundary_060_2_en",
         "p6_boundary_060_2_vi",
         "p6_boundary_060_3_vi",
+        "p6_boundary_061_2_en",
         "p6_boundary_062_2_vi",
         "p6_boundary_062_3_vi",
         "p6_boundary_064_2_vi",
+        "p6_boundary_078_2_vi",
         "p6_boundary_086_3_vi",
+        "p6_boundary_087_1_en",
         "p6_boundary_087_1_vi",
         "p6_boundary_087_2_vi",
         "p6_boundary_087_3_vi",
@@ -537,89 +532,90 @@
         "workflow_167_vi",
         "workflow_45_de",
         "workflow_86_de",
-        "workflow_87_de"
+        "workflow_87_de",
+        "workflow_87_en"
       ],
       "full_at_6_wilson_95": {
         "de": [
-          0.73316,
-          0.84274
+          0.80361,
+          0.88642
         ],
         "en": [
-          0.91375,
-          0.95116
+          0.92856,
+          0.95995
         ],
         "vi": [
-          0.8249,
-          0.8782
+          0.85868,
+          0.90325
         ]
       },
       "languages": {
         "de": {
-          "all_spans_at_6": 164,
-          "answerable": 208,
+          "all_spans_at_6": 242,
+          "answerable": 286,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 121,
-          "any_at_3": 155,
-          "any_at_6": 165,
-          "any_span_at_6": 165,
-          "cases": 208,
-          "critical_answerable": 91,
-          "critical_full_at_6": 78,
+          "any_at_1": 179,
+          "any_at_3": 223,
+          "any_at_6": 243,
+          "any_span_at_6": 243,
+          "cases": 286,
+          "critical_answerable": 121,
+          "critical_full_at_6": 108,
           "critical_negative_at_1": 0,
-          "full_at_1": 121,
-          "full_at_3": 154,
-          "full_at_6": 165,
+          "full_at_1": 179,
+          "full_at_3": 222,
+          "full_at_6": 243,
           "hard_negative_at_1": 0,
           "hard_negative_at_6": 48,
           "language_mismatches": 0,
-          "single_fact": 200,
-          "single_fact_at_1": 117,
+          "single_fact": 278,
+          "single_fact_at_1": 175,
           "unanswerable_adjacent_topic_at_1": 0
         },
         "en": {
-          "all_spans_at_6": 632,
-          "answerable": 676,
-          "answerable_critical_negative_at_1": 1,
-          "any_at_1": 507,
-          "any_at_3": 607,
-          "any_at_6": 638,
-          "any_span_at_6": 642,
-          "cases": 755,
-          "critical_answerable": 438,
-          "critical_full_at_6": 423,
-          "critical_negative_at_1": 3,
-          "full_at_1": 465,
-          "full_at_3": 591,
-          "full_at_6": 632,
-          "hard_negative_at_1": 3,
-          "hard_negative_at_6": 301,
-          "language_mismatches": 0,
-          "single_fact": 607,
-          "single_fact_at_1": 452,
+          "all_spans_at_6": 760,
+          "answerable": 802,
+          "answerable_critical_negative_at_1": 5,
+          "any_at_1": 621,
+          "any_at_3": 737,
+          "any_at_6": 765,
+          "any_span_at_6": 770,
+          "cases": 881,
+          "critical_answerable": 468,
+          "critical_full_at_6": 454,
+          "critical_negative_at_1": 7,
+          "full_at_1": 579,
+          "full_at_3": 719,
+          "full_at_6": 759,
+          "hard_negative_at_1": 7,
+          "hard_negative_at_6": 294,
+          "language_mismatches": 1,
+          "single_fact": 733,
+          "single_fact_at_1": 567,
           "unanswerable": 79,
           "unanswerable_adjacent_topic_at_1": 2,
           "unanswerable_with_results": 79
         },
         "vi": {
-          "all_spans_at_6": 577,
-          "answerable": 676,
-          "answerable_critical_negative_at_1": 0,
-          "any_at_1": 425,
-          "any_at_3": 541,
-          "any_at_6": 589,
-          "any_span_at_6": 593,
-          "cases": 755,
-          "critical_answerable": 438,
-          "critical_full_at_6": 394,
-          "critical_negative_at_1": 2,
-          "full_at_1": 388,
-          "full_at_3": 518,
-          "full_at_6": 577,
-          "hard_negative_at_1": 2,
-          "hard_negative_at_6": 230,
+          "all_spans_at_6": 709,
+          "answerable": 802,
+          "answerable_critical_negative_at_1": 3,
+          "any_at_1": 526,
+          "any_at_3": 677,
+          "any_at_6": 720,
+          "any_span_at_6": 725,
+          "cases": 881,
+          "critical_answerable": 468,
+          "critical_full_at_6": 426,
+          "critical_negative_at_1": 5,
+          "full_at_1": 489,
+          "full_at_3": 654,
+          "full_at_6": 708,
+          "hard_negative_at_1": 6,
+          "hard_negative_at_6": 227,
           "language_mismatches": 0,
-          "single_fact": 607,
-          "single_fact_at_1": 373,
+          "single_fact": 733,
+          "single_fact_at_1": 472,
           "unanswerable": 79,
           "unanswerable_adjacent_topic_at_1": 2,
           "unanswerable_with_results": 79
@@ -702,12 +698,12 @@
           "unanswerable_with_results": 3
         },
         "vi": {
-          "all_spans_at_6": 30,
+          "all_spans_at_6": 31,
           "answerable": 35,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 23,
-          "any_at_3": 30,
-          "any_at_6": 31,
+          "any_at_1": 24,
+          "any_at_3": 31,
+          "any_at_6": 32,
           "any_span_at_6": 34,
           "cases": 42,
           "critical_negative_at_1": 0,
@@ -715,7 +711,7 @@
           "full_at_3": 26,
           "full_at_6": 30,
           "hard_negative_at_1": 3,
-          "hard_negative_at_6": 9,
+          "hard_negative_at_6": 10,
           "language_mismatches": 0,
           "single_fact": 29,
           "single_fact_at_1": 21,
@@ -728,5 +724,5 @@
   },
   "unanchored_accessible_urls": [],
   "unresolved_critical_source_urls": [],
-  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d"
+  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476"
 }

@@ -1,7 +1,7 @@
 {
-  "groups": 188,
-  "evaluation_groups": 188,
-  "dedicated_development_groups": 188,
+  "groups": 246,
+  "evaluation_groups": 246,
+  "dedicated_development_groups": 246,
   "missing_evaluation_groups": [],
   "outstanding_workflows": [
     "Live campus bus timetables, seat availability, and daily fares (official links and routing covered in cse_186_bus_service)",
@@ -9,27 +9,27 @@
     "Individual dormitory contract early-cancellation terms and deposit refund/deduction outcomes (portal/contract-gated; portal routing covered in cse_188_dorm_cancellation_deposit)"
   ],
   "assessment": {
-    "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d",
-    "development_sha256": "cc9ae2904a893e9dfe8956860b845572199ba5437f779cb6ea23fe770cc882ad",
+    "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476",
+    "development_sha256": "dd52a80e9271b1f2b5076a58dfebf8d77a450c3cb7315268d5d2fe432d9555e9",
     "groups_at_dedicated_minimum": {
-      "de": 188,
-      "en": 188,
-      "vi": 188
+      "de": 246,
+      "en": 246,
+      "vi": 246
     },
-    "critical_groups": 77,
+    "critical_groups": 87,
     "development_composition": {
       "en": {
         "cross_hop": 55,
         "unsupported": 79,
-        "critical_groups_with_three_boundary_cases": 77
+        "critical_groups_with_three_boundary_cases": 87
       },
       "vi": {
         "cross_hop": 55,
         "unsupported": 79,
-        "critical_groups_with_three_boundary_cases": 77
+        "critical_groups_with_three_boundary_cases": 87
       }
     },
-    "development_cases": 1718,
+    "development_cases": 2048,
     "unresolved_critical_source_urls": [],
     "holdout_cases": 0,
     "holdout_paired_scenarios": 0,

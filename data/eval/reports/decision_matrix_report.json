@@ -1,12 +1,12 @@
 {
-  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d",
-  "pages_json_canonical_sha256": "873ca0f6ca56e6f0fad6b0d4e6f1dd2be023f52a4e58e65dd774977d1b496453",
+  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476",
+  "pages_json_canonical_sha256": "35948dc82e8d44832d3680ca58e568628268bc2719308ff25878fbc41b90b2c6",
   "pages_parity": {
     "pages_path": "data/pages.json",
     "exists": true,
-    "actual_count": 376,
-    "expected_count": 376,
-    "workbook_en_vi_count": 376,
+    "actual_count": 492,
+    "expected_count": 492,
+    "workbook_en_vi_count": 492,
     "exact_match": true,
     "parity_ok": true,
     "parse_error": null
@@ -16,7 +16,7 @@
     "status": "unavailable",
     "provider": null,
     "model": null,
-    "reason": "Ollama unreachable at http://localhost:11434/api/tags: [Errno 1] Operation not permitted",
+    "reason": "No live LLM reachable. Ollama unreachable at http://localhost:11434/api/tags: [Errno 1] Operation not permitted Also GEMINI_API_KEY is not set.",
     "actual_answer_mode": "offline_retrieval_only"
   },
   "matrix_validation": {
@@ -57,17 +57,17 @@
         "language_mismatches": 0,
         "hard_negative_at_1": 14,
         "hard_negative_at_6": 51,
-        "answerable": 114,
+        "answerable": 115,
         "direct_answerable": 36,
-        "complete_evidence_at_6": 114,
+        "complete_evidence_at_6": 115,
         "direct_complete_at_6": 36,
-        "unsupported_total": 36,
-        "unsupported_pass": 22,
-        "known_uncertainty_total": 42,
-        "known_uncertainty_pass": 42,
-        "critical_answerable": 59,
-        "critical_complete_at_6": 59,
-        "unanswerable_critical_total": 18,
+        "unsupported_total": 35,
+        "unsupported_pass": 21,
+        "known_uncertainty_total": 43,
+        "known_uncertainty_pass": 43,
+        "critical_answerable": 60,
+        "critical_complete_at_6": 60,
+        "unanswerable_critical_total": 17,
         "unanswerable_adjacent_topic_at_1": 7,
         "retrieval_miss": 14,
         "complete_evidence_at_6_rate": 1.0,
@@ -83,22 +83,22 @@
       "vi": {
         "cases": 168,
         "language_mismatches": 0,
-        "hard_negative_at_1": 11,
-        "hard_negative_at_6": 40,
-        "answerable": 132,
+        "hard_negative_at_1": 7,
+        "hard_negative_at_6": 44,
+        "answerable": 133,
         "direct_answerable": 36,
-        "complete_evidence_at_6": 130,
+        "complete_evidence_at_6": 133,
         "direct_complete_at_6": 36,
-        "unsupported_total": 36,
-        "unsupported_pass": 26,
+        "unsupported_total": 35,
+        "unsupported_pass": 28,
         "known_uncertainty_total": 50,
-        "known_uncertainty_pass": 48,
-        "critical_answerable": 68,
-        "critical_complete_at_6": 68,
-        "unanswerable_critical_total": 18,
-        "unanswerable_adjacent_topic_at_1": 5,
-        "retrieval_miss": 12,
-        "complete_evidence_at_6_rate": 0.9848,
+        "known_uncertainty_pass": 50,
+        "critical_answerable": 69,
+        "critical_complete_at_6": 69,
+        "unanswerable_critical_total": 17,
+        "unanswerable_adjacent_topic_at_1": 4,
+        "retrieval_miss": 7,
+        "complete_evidence_at_6_rate": 1.0,
         "critical_complete_at_6_rate": 1.0,
         "direct_complete_at_6_rate": 1.0,
         "targets": {
@@ -154,29 +154,28 @@
         "cases": 28,
         "answerable": 22,
         "complete_evidence_at_6": 22,
-        "unsupported_pass": 3,
-        "retrieval_miss": 3
+        "unsupported_pass": 4,
+        "retrieval_miss": 2
       },
       "enrollment_and_student_support": {
         "cases": 26,
         "answerable": 20,
-        "complete_evidence_at_6": 19,
+        "complete_evidence_at_6": 20,
         "unsupported_pass": 4,
-        "retrieval_miss": 3
+        "retrieval_miss": 2
       },
       "assessment_and_academic_exceptions": {
         "cases": 25,
-        "answerable": 19,
-        "complete_evidence_at_6": 19,
-        "unsupported_pass": 5,
-        "retrieval_miss": 1
+        "answerable": 21,
+        "complete_evidence_at_6": 21,
+        "unsupported_pass": 4
       },
       "germany_exchanges_and_credentials": {
         "cases": 26,
         "answerable": 20,
-        "complete_evidence_at_6": 19,
+        "complete_evidence_at_6": 20,
         "unsupported_pass": 4,
-        "retrieval_miss": 3
+        "retrieval_miss": 2
       },
       "employment_and_practical_training": {
         "cases": 27,
@@ -189,8 +188,7 @@
         "cases": 26,
         "answerable": 20,
         "complete_evidence_at_6": 20,
-        "unsupported_pass": 5,
-        "retrieval_miss": 1
+        "unsupported_pass": 6
       }
     },
     "failed_case_ids": [
@@ -209,17 +207,12 @@
       "dm_schol_daad_wus_and_stackability_unsupported_vi",
       "dm_housing_dorm_rates_2026_vs_2024_unsupported_en",
       "dm_food_canteen_and_bus_commute_unsupported_en",
-      "dm_food_canteen_and_bus_commute_unsupported_vi",
       "dm_support_bhyt_and_id_card_replacement_unsupported_en",
       "dm_support_it_portal_and_late_enrolment_unsupported_en",
-      "dm_assess_thesis_duration_extension_and_clearance_unsupported_vi",
       "dm_de_double_degree_and_recognition_unsupported_vi",
       "dm_de_credit_transfer_incoming_and_outgoing_unsupported_vi",
       "dm_emp_salary_and_job_guarantees_unsupported_en",
-      "dm_emp_salary_and_job_guarantees_unsupported_vi",
-      "dm_campus_library_hours_and_access_unsupported_vi",
-      "dm_support_bhyt_messy_vi",
-      "dm_de_exchange_messy_vi"
+      "dm_emp_salary_and_job_guarantees_unsupported_vi"
     ]
   },
   "saturation_round_1": {
@@ -282,17 +275,16 @@
           "language_mismatches": 0,
           "hard_negative_at_1": 1,
           "hard_negative_at_6": 9,
-          "answerable": 22,
-          "complete_evidence_at_6": 21,
+          "answerable": 23,
+          "complete_evidence_at_6": 23,
           "critical_answerable": 9,
           "critical_complete_at_6": 9,
           "known_uncertainty_total": 5,
           "known_uncertainty_pass": 5,
-          "retrieval_miss": 1,
-          "missing_evidence": 2,
+          "missing_evidence": 1,
           "unsupported_total": 1,
           "unsupported_pass": 1,
-          "complete_evidence_at_6_rate": 0.9545,
+          "complete_evidence_at_6_rate": 1.0,
           "critical_complete_at_6_rate": 1.0,
           "direct_complete_at_6_rate": null,
           "targets": {
@@ -332,14 +324,12 @@
         "scholarships_and_renewal": {
           "cases": 4,
           "answerable": 4,
-          "complete_evidence_at_6": 3,
-          "retrieval_miss": 1
+          "complete_evidence_at_6": 4
         },
         "housing_food_and_travel": {
           "cases": 5,
-          "answerable": 4,
-          "complete_evidence_at_6": 4,
-          "missing_evidence": 1
+          "answerable": 5,
+          "complete_evidence_at_6": 5
         },
         "enrollment_and_student_support": {
           "cases": 4,
@@ -370,8 +360,6 @@
         }
       },
       "failed_case_ids": [
-        "sat1_25",
-        "sat1_30",
         "sat1_33"
       ]
     }
@@ -436,21 +424,20 @@
           "cases": 25,
           "language_mismatches": 0,
           "hard_negative_at_1": 0,
-          "hard_negative_at_6": 6,
+          "hard_negative_at_6": 7,
           "answerable": 24,
-          "complete_evidence_at_6": 22,
+          "complete_evidence_at_6": 24,
           "known_uncertainty_total": 8,
-          "known_uncertainty_pass": 7,
+          "known_uncertainty_pass": 8,
           "critical_answerable": 10,
           "critical_complete_at_6": 10,
           "unsupported_total": 1,
           "unsupported_pass": 1,
-          "retrieval_miss": 2,
-          "complete_evidence_at_6_rate": 0.9167,
+          "complete_evidence_at_6_rate": 1.0,
           "critical_complete_at_6_rate": 1.0,
           "direct_complete_at_6_rate": null,
           "targets": {
-            "complete_evidence_at_6_ge_0_95": false,
+            "complete_evidence_at_6_ge_0_95": true,
             "critical_complete_at_6_eq_1_0": true,
             "direct_complete_at_6_ge_0_90": false,
             "unanswerable_adjacent_topic_at_1_eq_0": true
@@ -492,15 +479,13 @@
         "housing_food_and_travel": {
           "cases": 4,
           "answerable": 4,
-          "complete_evidence_at_6": 3,
-          "retrieval_miss": 1
+          "complete_evidence_at_6": 4
         },
         "enrollment_and_student_support": {
           "cases": 5,
           "answerable": 4,
-          "complete_evidence_at_6": 3,
-          "missing_evidence": 1,
-          "retrieval_miss": 1
+          "complete_evidence_at_6": 4,
+          "missing_evidence": 1
         },
         "assessment_and_academic_exceptions": {
           "cases": 4,
@@ -524,9 +509,7 @@
         }
       },
       "failed_case_ids": [
-        "sat2_27",
-        "sat2_31",
-        "sat2_33"
+        "sat2_31"
       ]
     }
   },
@@ -534,57 +517,57 @@
     "baseline_full_at_6": 555,
     "baseline_answerable": 662,
     "baseline_rate": 0.8384,
-    "pre_m2_vi_full_at_6": 563,
-    "pre_m2_vi_answerable": 662,
-    "pre_m2_vi_rate": 0.8505,
+    "pre_m2_vi_full_at_6": 694,
+    "pre_m2_vi_answerable": 788,
+    "pre_m2_vi_rate": 0.8807,
     "m2_new_vi_full_at_6": 14,
     "m2_new_vi_answerable": 14,
     "current_vi": {
-      "cases": 755,
+      "cases": 881,
       "language_mismatches": 0,
-      "hard_negative_at_1": 2,
-      "hard_negative_at_6": 230,
-      "critical_negative_at_1": 2,
-      "answerable_critical_negative_at_1": 0,
+      "hard_negative_at_1": 6,
+      "hard_negative_at_6": 227,
+      "critical_negative_at_1": 5,
+      "answerable_critical_negative_at_1": 3,
       "unanswerable_adjacent_topic_at_1": 2,
-      "answerable": 676,
-      "full_at_1": 388,
-      "any_at_1": 425,
-      "full_at_3": 518,
-      "any_at_3": 541,
-      "full_at_6": 577,
-      "any_at_6": 589,
-      "single_fact": 607,
-      "single_fact_at_1": 373,
-      "critical_answerable": 438,
-      "critical_full_at_6": 394,
-      "all_spans_at_6": 577,
-      "any_span_at_6": 593,
+      "answerable": 802,
+      "full_at_1": 489,
+      "any_at_1": 526,
+      "full_at_3": 654,
+      "any_at_3": 677,
+      "full_at_6": 708,
+      "any_at_6": 720,
+      "single_fact": 733,
+      "single_fact_at_1": 472,
+      "critical_answerable": 468,
+      "critical_full_at_6": 426,
+      "all_spans_at_6": 709,
+      "any_span_at_6": 725,
       "unanswerable": 79,
       "unanswerable_with_results": 79
     },
-    "current_vi_rate": 0.8536,
+    "current_vi_rate": 0.8828,
     "current_en": {
-      "cases": 755,
-      "language_mismatches": 0,
-      "hard_negative_at_1": 3,
-      "hard_negative_at_6": 301,
-      "critical_negative_at_1": 3,
-      "answerable_critical_negative_at_1": 1,
+      "cases": 881,
+      "language_mismatches": 1,
+      "hard_negative_at_1": 7,
+      "hard_negative_at_6": 294,
+      "critical_negative_at_1": 7,
+      "answerable_critical_negative_at_1": 5,
       "unanswerable_adjacent_topic_at_1": 2,
-      "answerable": 676,
-      "full_at_1": 465,
-      "any_at_1": 507,
-      "full_at_3": 591,
-      "any_at_3": 607,
-      "full_at_6": 632,
-      "any_at_6": 638,
-      "single_fact": 607,
-      "single_fact_at_1": 452,
-      "critical_answerable": 438,
-      "critical_full_at_6": 423,
-      "all_spans_at_6": 632,
-      "any_span_at_6": 642,
+      "answerable": 802,
+      "full_at_1": 579,
+      "any_at_1": 621,
+      "full_at_3": 719,
+      "any_at_3": 737,
+      "full_at_6": 759,
+      "any_at_6": 765,
+      "single_fact": 733,
+      "single_fact_at_1": 567,
+      "critical_answerable": 468,
+      "critical_full_at_6": 454,
+      "all_spans_at_6": 760,
+      "any_span_at_6": 770,
       "unanswerable": 79,
       "unanswerable_with_results": 79
     },
@@ -599,8 +582,8 @@
   "claim_state_matrix_coverage": {
     "distinct_required_claims": 115,
     "resolutions": {
-      "supported": 77,
-      "known_uncertainty": 38
+      "known_uncertainty": 38,
+      "supported": 77
     },
     "note": "Claims backed solely by manual_source_checks.json remain 'unavailable' until manual re-verification against the updated workbook (per SPEC.md §3.1)."
   },
@@ -614,11 +597,10 @@
     "stopping_rule_met": false
   },
   "failure_diagnostics_summary": {
-    "total_failures": 32,
+    "total_failures": 23,
     "by_classification": {
-      "competing_evidence": 25,
-      "retrieval_miss": 4,
-      "missing_evidence": 3
+      "competing_evidence": 21,
+      "missing_evidence": 2
     },
     "diagnostics_path": "data/eval/reports/failure_diagnostics.jsonl"
   }

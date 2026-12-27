@@ -1,6 +1,6 @@
 {
-  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d",
-  "pages_json_canonical_sha256": "873ca0f6ca56e6f0fad6b0d4e6f1dd2be023f52a4e58e65dd774977d1b496453",
+  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476",
+  "pages_json_canonical_sha256": "35948dc82e8d44832d3680ca58e568628268bc2719308ff25878fbc41b90b2c6",
   "model_id": "offline_retrieval_only",
   "total": 6,
   "passed_count": 6,
@@ -22,8 +22,8 @@
         "cse_034_german",
         "cse_141_curriculum_overview",
         "cse_020_current_topics",
-        "cse_007_programming_languages",
-        "cse_154_faq_english_instruction"
+        "cse_237_study_year_2",
+        "cse_238_study_year_3"
       ],
       "retrieved_excerpts": [
         {
@@ -60,19 +60,19 @@
         },
         {
           "rank": 5,
-          "group_id": "cse_007_programming_languages",
-          "doc_id": "cse_007_programming_languages_en",
-          "title": "Which programming languages does CSE introduce first?",
-          "score": 4.1339,
-          "excerpt": "Which programming languages does CSE introduce first?\nIn the Foundation Year, Introduction to Programming (60SCI025) emphasizes the Python programming language, while VGU's general CSE overview also mentions basic programming courses such as C and C++. Specialization module 61CSE103 Programming 1 also uses C. Check the study plan and outline for your cohort before choosing a language-specific preparation course.\nTopic: curriculum"
+          "group_id": "cse_237_study_year_2",
+          "doc_id": "cse_237_study_year_2_en",
+          "title": "Year 2 CSE learning overview",
+          "score": 4.2559,
+          "excerpt": "Year 2 CSE learning overview\nAfter Foundation Year, build programs, compare algorithms and study how hardware executes instructions. Mathematics helps you reason about solutions. The standard handbook places Programming 1 and 2 in specialization semesters 1 and 2.\nTopic: curriculum"
         },
         {
           "rank": 6,
-          "group_id": "cse_154_faq_english_instruction",
-          "doc_id": "cse_154_faq_english_instruction_en",
-          "title": "Is the entire curriculum taught in English in the CSE program at VGU?",
-          "score": 4.1339,
-          "excerpt": "Is the entire curriculum taught in English in the CSE program at VGU?\nEnglish is central to the CSE program, and Foundation Year regulations also describe German courses by group. Check the module handbook or coordinator for instruction language in a specific module.\nTopic: curriculum\nNote: Confirm the English instruction and Foundation Year placement rules applicable to your cohort with VGU."
+          "group_id": "cse_238_study_year_3",
+          "doc_id": "cse_238_study_year_3_en",
+          "title": "Year 3 CSE learning overview",
+          "score": 4.2559,
+          "excerpt": "Year 3 CSE learning overview\nIn specialization semesters 3 and 4, connect Java and databases to software design. Explore statistics, operating systems and how networks and distributed programs communicate. Check your cohort plan.\nTopic: curriculum"
         }
       ],
       "offline_scope_completeness_pass": true,

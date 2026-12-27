@@ -1,5 +1,5 @@
 {
-  "anchors": "79473b4e88c6ff1ae25668c7af6c15666f68110d09fac6dfb78594e796b4bbe2",
+  "anchors": "2c7c653ac4c94148f787ff6755d3efa55ead6a64526f52e127914adfaf6187e6",
   "claims": {
     "admission_2026_grad_exam_floor": {
       "cse_173_m4_scoring_rules_quota_2026": {
@@ -2807,6 +2807,34 @@
         "url": "https://vgu.edu.vn/vi/gia-han-hoc-phi"
       }
     },
+    "vgu_branch_63": {
+      "cse_243_branch_63": {
+        "passage": "087a373ab4644400b756381128c8078b74e907dd3368e2ad1981462cb18adac3",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/9066289/20240516_201_Q%C4%90-%C4%90HV%C4%90_M%E1%BB%9F%20nh%C3%A1nh+ng%C3%A0nh+m%E1%BB%9Bi+thu%E1%BB%99c+ch%C6%B0%C6%A1ng+tr%C3%ACnh+%C4%91%C3%A0o+t%E1%BA%A1o+tr%C3%ACnh+%C4%91%E1%BB%99%20%C4%90H+ng%C3%A0nh+CSE.pdf/2c995f42-fb25-4cb9-aa63-e5bf2ba3de60"
+      }
+    },
+    "vgu_branch_64": {
+      "cse_240_branch_64": {
+        "passage": "6c095dfbc38d066902e11804279f91c919a1a0b69bd5255cc24d22323979d97e",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_HDLnVerification_2024-05.pdf/c1dcda68-9e44-47c0-bcbd-5f74076f2fcb"
+      }
+    },
+    "vgu_branch_65": {
+      "cse_241_branch_65": {
+        "passage": "4446ce148c82bac0a2b19ce33ffc85888d611df9d816e267e27f51c04774ed5b",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalSystemDesign.pdf/e24b99a5-e03e-4cf3-814f-b7b55c79c92c"
+      }
+    },
+    "vgu_branch_66": {
+      "cse_242_branch_66": {
+        "passage": "8a93063687e001bd2d4cbb85f326047c82ec70807248df5f35a644d6e96022a3",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalVLSIDesign_2024-05.pdf/9d787eb2-dfdc-4acf-b6fe-2a9a417ddf0c"
+      }
+    },
     "vgu_bus_service_notice_route": {
       "cse_186_bus_service": {
         "passage": "d98a924a062f110bc528e32ad745c23fca5e0d5949e1cee77d4507f4e6826096",
@@ -2814,11 +2842,389 @@
         "url": "https://vgu.edu.vn/vi/bus"
       }
     },
+    "vgu_campus_academic_warning_and_gpa_thresholds": {
+      "cse_226_campus_academic_warning_and_gpa_thresholds": {
+        "passage": "47a3541defaf1ed8f67b9fff5d43441baaf3af69dd8e314d8c8255cd02e565f6",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      }
+    },
+    "vgu_campus_alumni_employers_and_career_exploration": {
+      "cse_236_campus_alumni_employers_and_career_exploration": {
+        "passage": "1768ce35af4694ffa1c410c3743c9720b786471d87b9f9058a33175c721caf03",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/alumni-companies"
+      }
+    },
+    "vgu_campus_dorm_arrival_notice_for_incoming_exchange": {
+      "cse_234_campus_dorm_arrival_notice_for_incoming_exchange": {
+        "passage": "4ee1d529e89ad1a3765e17f17f7a527fa3c3826c34ae363a3c1dd9f33b81094b",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+      }
+    },
+    "vgu_campus_exam_accommodations_for_disability_or_chronic_illness": {
+      "cse_225_campus_exam_accommodations_for_disability_or_chronic_illness": {
+        "passage": "816f3851e53562f25e3adb65e972dda106396da6dbf242590c9a6bf6817eddba",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      }
+    },
     "vgu_campus_facilities": {
       "cse_149_dormitory_and_campus": {
         "passage": "0b88caa0d0a4aa85828ac6ee3ea070f0b8b5620c11814c9245a8beeb92487f67",
         "reason": null,
         "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs"
+      }
+    },
+    "vgu_campus_foundation_class_absence_request": {
+      "cse_229_campus_foundation_class_absence_request": {
+        "passage": "5cf208e3a0a11c4b31977c32907d6c06d301e613243b180a00b365cc7928c74a",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/frequently-asked-questions-faqs-"
+      }
+    },
+    "vgu_campus_foundation_tutoring_and_teacher_office_hours": {
+      "cse_228_campus_foundation_tutoring_and_teacher_office_hours": {
+        "passage": "faade6f38d1f4874c6f049906e1f38f95e4f07e7223e336298eb785f188621fb",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/academic-support-service"
+      }
+    },
+    "vgu_campus_incoming_orientation_week": {
+      "cse_231_campus_incoming_orientation_week": {
+        "passage": "5bf17addaecbbe1e1ba506f3d6aa8063fc1e97cbd75632e989621fdf96a082f7",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/welcome-week-orientation-week"
+      }
+    },
+    "vgu_campus_inspecting_marked_exam_papers": {
+      "cse_227_campus_inspecting_marked_exam_papers": {
+        "passage": "39c35471ab419383ce638857a8ca0bb3e416dc8a423ebccd99cbd0b4e8cee6a1",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      }
+    },
+    "vgu_campus_international_student_buddy_program": {
+      "cse_230_campus_international_student_buddy_program": {
+        "passage": "949696a4454ce61f08d8f7d3ea8651d1b8320a62918d312babafd4e2762fbde8",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/buddy-program"
+      }
+    },
+    "vgu_campus_international_students_and_campus_health_office": {
+      "cse_235_campus_international_students_and_campus_health_office": {
+        "passage": "fdf1e5b9085912ec10e505f1a3d4c0cdb643f37711e40a17e0ebe5535802b8f5",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/living-costs"
+      }
+    },
+    "vgu_campus_vietnam_arrival_check_in_and_temporary_residence": {
+      "cse_233_campus_vietnam_arrival_check_in_and_temporary_residence": {
+        "passage": "538d07e4f258d57c333679ae0b1770ee70fb7dcc2ffb6b837c891b889b64057b",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+      }
+    },
+    "vgu_campus_vietnam_student_visa_support_for_incoming_exchange": {
+      "cse_232_campus_vietnam_student_visa_support_for_incoming_exchange": {
+        "passage": "ed499ef570abb96ca1c3ca4272c20ab24473d711f9a151c99a566632a8038fba",
+        "reason": null,
+        "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+      }
+    },
+    "vgu_fy_deadline": {
+      "cse_244_fy_deadline": {
+        "passage": "1c061e83d2f9623a372093c632fd85b7defecdb2d8bc693b84048a7ca292aab8",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
+      }
+    },
+    "vgu_fy_external": {
+      "cse_246_fy_external": {
+        "passage": "ec0bef4c4d5f320d9e9aad0038ba1a47c25b5b7e8d888c4bfff4826f35bf0146",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
+      }
+    },
+    "vgu_fy_plagiarism": {
+      "cse_245_fy_plagiarism": {
+        "passage": "bf387f82de0207489db2e3cb4103298f8eab276759c98eeea085fcdf24aa186a",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
+      }
+    },
+    "vgu_study_61cse101": {
+      "cse_189_study_61cse101": {
+        "passage": "9251bbee4a18b4a3278f6762c69abc7e9fa3fc95a34a1016f6f3e6f58e17dcdb",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse102": {
+      "cse_190_study_61cse102": {
+        "passage": "a08966deca763f570a3e7bb9e9a5d72fb96a373fdab5d5f8bf2d3f304cd605fa",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse103": {
+      "cse_191_study_61cse103": {
+        "passage": "b92ee62a0eb939b8260cab4b3ff6a8cf7ea85c07ff7a5c2ab32f6e38d83be595",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse104": {
+      "cse_192_study_61cse104": {
+        "passage": "e3df4ec81af84b36ab041298335d5d1d217a32a52ef3dcb8941a59ad74d9ac13",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse105": {
+      "cse_193_study_61cse105": {
+        "passage": "14d8f0baf7ec803dc01a437a0b5fe849660471a7a373407c78a30a3bafdbd723",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse106": {
+      "cse_194_study_61cse106": {
+        "passage": "d187758bb08694acbb10e0ff8c572750555faec1d534207b5f37b4d83ed28fed",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse107": {
+      "cse_195_study_61cse107": {
+        "passage": "d6c8bcd8e48a595963b3bf47d5844f7219495b21c5ae46aec8bf78eb070a7c44",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse108": {
+      "cse_196_study_61cse108": {
+        "passage": "487e67f3659d92ee13af905c3f90d915d205ce704694d984c1226f1b16679ad1",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse109": {
+      "cse_197_study_61cse109": {
+        "passage": "718653989662d39df0db49abf8d8fda45aef3269b7fabdbb9a5d9f4bade04635",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse110": {
+      "cse_198_study_61cse110": {
+        "passage": "e1f9577a088dc1ac254bea0350d08cdcb9a7bc89898e272253610fb172a0eb34",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse111": {
+      "cse_199_study_61cse111": {
+        "passage": "c8937f47bb33a27f53a0b357eaa46b359ebc28adbf6a071f58a69e459ebca589",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse112": {
+      "cse_200_study_61cse112": {
+        "passage": "928f2649c171f66c2665aae296c596f87f6a86b2653f03c92bf855c96a4ebb7a",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse213": {
+      "cse_201_study_61cse213": {
+        "passage": "020edb7df582b27d845117353375254425ce738634905d69f09491a5260e984f",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse214": {
+      "cse_202_study_61cse214": {
+        "passage": "cb7be0622d385e99ba35d3d98ede4dac9505e09c437a1558bb740e41aefbc901",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse215": {
+      "cse_203_study_61cse215": {
+        "passage": "96c4e94000a2bbe65f9a6ee08a4d938140f2ecbb3bafec1e21bc1d656c15f3eb",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse216": {
+      "cse_204_study_61cse216": {
+        "passage": "fc5aae3fd25439af8c09dd1536a53aaca614c41512acd9e09e8f0c6f330af52f",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse217": {
+      "cse_205_study_61cse217": {
+        "passage": "62e82feafbf141391c444da12fb051662c4d51c870a2a0ddc396d3aaed650532",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse218": {
+      "cse_206_study_61cse218": {
+        "passage": "17d97cf59bef50246a47657926e48fa861d4e5d083cbc646b1b88a10cc75d0f0",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse219": {
+      "cse_207_study_61cse219": {
+        "passage": "65784dc9c747defe64c6c1170eceff0b3ba65d4f190f9a0d7cf8367e2daa10eb",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse220": {
+      "cse_208_study_61cse220": {
+        "passage": "d9712376c7a1626f8262f25821c641227e639a4b9eaa5387dde08af24433eef3",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse221": {
+      "cse_209_study_61cse221": {
+        "passage": "553e4033af6a80e44795d5ac714e5498f6d57215e52426bdeaa0ee7356df116b",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse222": {
+      "cse_210_study_61cse222": {
+        "passage": "9b1a4b69e2194c5747ec99c3c1f0d630fa22b5bfc33742c8e582b8446cadd193",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse223": {
+      "cse_211_study_61cse223": {
+        "passage": "615cb3895f116ea31b77233d077528dced9ebe67bc81a60be65b1037eebcafd0",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse224": {
+      "cse_212_study_61cse224": {
+        "passage": "9d80f8f7ab07a0a53f343cdc7e6fa6d42e4d3ab40dd67cbeea09a88daab98819",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse325": {
+      "cse_213_study_61cse325": {
+        "passage": "331e749ba1b79f3476ea66e47d38f9fc7137b55745a0a31cff1e9cae56c7f2c4",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse326": {
+      "cse_214_study_61cse326": {
+        "passage": "a8fa61e739fd3ae3b0b89a4de42b3599af3dc3562aa2060ef6e115a413b51f13",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse327_1": {
+      "cse_215_study_61cse327_1": {
+        "passage": "c571352a6c335e5dff5a6e0a825b2b407d1e67c0599952bb7d4554d393512391",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse327_2": {
+      "cse_216_study_61cse327_2": {
+        "passage": "bf39d675ec3755a43a1a2a45ab3a98244b1ae7640e1ca11b0f9d37d9c2766bf7",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse327_3": {
+      "cse_217_study_61cse327_3": {
+        "passage": "b7fb440caf78251099ad533dda38554eead33365f86c3d2d858992e1154d8567",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse327_4": {
+      "cse_219_study_61cse327_4": {
+        "passage": "929e2a0a11907b08d2dc81e18eec25f07329e405b55879c8d58cf30eda168abc",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse328_1": {
+      "cse_218_study_61cse328_1": {
+        "passage": "14afae1070bf4a3dcc0f8ac3d529998ba1f0e690dbdc391044d5482068bcaa00",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse328_2": {
+      "cse_220_study_61cse328_2": {
+        "passage": "dc6f797513ff8a0143f5922701103fac2bffa6817e40b5d54a28f2946f512cb0",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse328_3": {
+      "cse_221_study_61cse328_3": {
+        "passage": "ec0cf54ebcab8689132f6841df75bde0589fb12e28459b3c589739c1f5a40695",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse329": {
+      "cse_222_study_61cse329": {
+        "passage": "6a78918508532be553da8f9447f58fed914b1b9c24a779f865dd9652435d3bc5",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse330": {
+      "cse_223_study_61cse330": {
+        "passage": "7963e1a3bf19cd353f4f99ea0e2b8fb2e00f9b11e948152d247a1eadb1c16bb8",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_61cse399": {
+      "cse_224_study_61cse399": {
+        "passage": "317ebb7e36f636916e83c64a8de3bd2b7756950a7051bfa5bf32ab77c910d5c9",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_year_2": {
+      "cse_237_study_year_2": {
+        "passage": "23b315b4ae0dd3cfad0136625b97b60d36c61c9990fd48db66cf805fe6f0279e",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_year_3": {
+      "cse_238_study_year_3": {
+        "passage": "acc323244fc6d8e78f7500fdb9b15d3398b4c90e171c59d7ac483b017361ac64",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      }
+    },
+    "vgu_study_year_4": {
+      "cse_239_study_year_4": {
+        "passage": "d2c3e9fde8e9d323b4d481163cb7ae8016f1f7cab3d786a2997f54f5658221c8",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
       }
     },
     "wus_hmwevl_grant_1000": {
@@ -2829,6 +3235,7 @@
       }
     }
   },
+  "curriculum": "fe88139e6e503b453e03a4852471cc3acedebaac64f16335631a22d1a2fdf0b7",
   "documents": {
     "https://dorm.vgu.edu.vn/": "c73c4a91fe9f5219959be54349f95fe76c1f02bdd22d8a7d27125b8653d9a16d",
     "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs": "dea6d75b485ba26dac7d275be79b6e62375544cb1b3dbb1a2eaedaf31d637dd8",
@@ -2856,6 +3263,10 @@
     "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833": "c67dd8890f475220b1bec4b3462fb45016bff2ae40661919a233846120bbfc79",
     "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12": "69dd7c107b95ca944b8e7630f590ad2508eeedcf8b0c768e7a4c190afb13ea2f",
     "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc": "bfe69b34c57647988e91ba8f05053625c35201b1d427c50f65135b30330aa324",
+    "https://vgu.edu.vn/documents/10192/9066289/20240516_201_Q%C4%90-%C4%90HV%C4%90_M%E1%BB%9F%20nh%C3%A1nh+ng%C3%A0nh+m%E1%BB%9Bi+thu%E1%BB%99c+ch%C6%B0%C6%A1ng+tr%C3%ACnh+%C4%91%C3%A0o+t%E1%BA%A1o+tr%C3%ACnh+%C4%91%E1%BB%99%20%C4%90H+ng%C3%A0nh+CSE.pdf/2c995f42-fb25-4cb9-aa63-e5bf2ba3de60": "c8900d66c3cac04611287769f3489b60e3e36e0863b82ca8ddb7a12f110c63f7",
+    "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalSystemDesign.pdf/e24b99a5-e03e-4cf3-814f-b7b55c79c92c": "27db761f4407d109a5517ff90e0741fa64e97aa039f9c2fc76c18989bb650027",
+    "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalVLSIDesign_2024-05.pdf/9d787eb2-dfdc-4acf-b6fe-2a9a417ddf0c": "1b3ac117cc6afb24fa081e0259dfeae2269a35356b0e3d3765b1b39cc74a32af",
+    "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_HDLnVerification_2024-05.pdf/c1dcda68-9e44-47c0-bcbd-5f74076f2fcb": "1e0f8d367fe2ab22ff7ef2d7eef8f1e3d3573fe4ac6fdaf33b5d285a5bb90bba",
     "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5": "6ef91d2d0cd743f6464dc86c9e16403a698680d5387b0aef863db7b020f8ea50",
     "https://vgu.edu.vn/documents/14921/10713048/20250212_53_QD-DHVD_Ve%2Bviec%2Bban%2Bhanh%2BQuy%2Bdinh%2Bve%2Bhoc%2Bbong%2Btai%2Bnang%2Bcac%2Bchuong%2Btrinh%2Bdao%2Btao%2Btrinh%2Bdo%2Bdai%2Bhoc_EN.pdf/c1aedc25-178e-4ef9-9eb3-74f216de5baf#page=3": "3b351d111bdf70e6d1fa76a1f599e65bf096950a690b6473b55aa3cf6121489d",
     "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d": "4bcae102e71c5d2cd2a9cae0738c0a55fe572376566434b5a78e224e4ee4f994",
@@ -2864,8 +3275,13 @@
     "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db": "30affda30caf498b7571859dd4db0d91f0e950576c381fa2d4aca147fc1e1a50",
     "https://vgu.edu.vn/documents/48694/4226731/INTERNSHIP%2BGUIDE.pdf/500d109f-db70-4dd8-b958-8fd1a42f1df0": "6a22cd68ab80a5488d70c5c582c5441c151b9eee20e17e0f30e20b233126f301",
     "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c": "ea3f499203ac5f721cf90d4b0c474de52a3e6f55018165b1bf45ef05dd0755b5",
+    "https://vgu.edu.vn/en/academic-support-service": "145c7059bd1f9b44fff08c8f6dfc1fd4cdbafea0ba1295829e254078432df797",
+    "https://vgu.edu.vn/en/alumni-companies": "5425f95988fac56a464f27723a911b24d0955508f64a1abfd228035cb6f0dea8",
     "https://vgu.edu.vn/en/bus": "c0fd0c5e50b2ea6d181b56f8d6914af3d56171b5beb250c572bb47f8099e4225",
     "https://vgu.edu.vn/en/frequently-asked-questions-faqs-": "7e9b09b43e2bbffee149e0b67f9268523104f9f1fadf1d49473aac836b6140f6",
+    "https://vgu.edu.vn/en/international-office/incomings-international-students/buddy-program": "5d80f1e660d0babc7a57943fff2737459620e13e585100340e90ed787fbe3b0c",
+    "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa": "c3fa224d9c6fb603510670ce4cdbf7eff498c175b8d8993be7aea98c1aacdb6c",
+    "https://vgu.edu.vn/en/international-office/incomings-international-students/welcome-week-orientation-week": "cd9af970e88b24a005099fa6d31aea178a9ac18d495a013241cd46a3b84c36d1",
     "https://vgu.edu.vn/en/living-costs": "9d038892e8906ccf26a7b5a73fa0a3b11b8378f23c0f46004c4ae468adb0e0b0",
     "https://vgu.edu.vn/en/scholarships-for-bachelor-programs": "fa864ee09ba7b738b35a570279e95f9160a52f34390ffe7f273164bfa1cc9990",
     "https://vgu.edu.vn/en/student-clubs": "4348e2e7e121b5fc6d96debaf02f14a27a4b04a74f95d18fd2fe1ac9bb8c72d8",
@@ -2888,7 +3304,8 @@
     "https://www.frankfurt-university.de/fachbereich-2/kontakte-fb-2/pruefungsamt-am-fachbereich-2": "80d0e4f718bef46aa1eb567bd26e9f7c4448acbfee3ba39e073b960855267065",
     "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen": "59300212ee08d6da20c6180befc8ee31758919c6f5f7189068e4aef1decba4ad"
   },
-  "master": "b9ccc0434330afcb13fe639cf47d8245a71bc19a895aa7995c1bd40fe6caafc0",
+  "foundation_inventory": "b836094df04b387e68707b878d985d154331332d9134fe90b80491f149f29b5f",
+  "master": "3dc6f3420c74aff4221fded6949620050db87086396dfd80efb8be8bc3a0c663",
   "monitor": {
     "https://portal.vgu.edu.vn/": "digital ecosystem for vietnam german",
     "https://portal.vgu.edu.vn/guide/welcome-new-students": "microsoft 365 a1",

@@ -1,0 +1,20 @@
+{"id":"domestic","question":"What is the standard 2026 CSE tuition per semester for a Vietnamese student?","lang":"en","check":"43.7 million VND per semester"}
+{"id":"exchange","after":"domestic","question":"And if I come on exchange from a German partner university?","lang":"en","check":"Vietnamese rate for German partner exchange"}
+{"id":"unknown","question":"Has the 2027 CSE fee definitely been fixed at 43.7 million?","lang":"en","check":"No verified 2027 rate, no assertion of nonpublication"}
+{"id":"deposit","question":"Em trả phòng KTX thì bao lâu lấy lại tiền cọc năm học 2026–2027?","lang":"vi","check":"30 working days after termination and handover subject to deductions"}
+{"id":"floor","question":"I got 19 on the 2026 national exam route M5. Was that enough for the first-round CSE cutoff?","lang":"en","check":"19 application floor versus 20 incl priority"}
+{"id":"docs","question":"What documents do I upload for Method 2 in 2026? Is a temporary graduation certificate mandatory?","lang":"en","check":"Include option and distinguish mandatory items"}
+{"id":"personal","question":"Check my personal VGU admission decision on the application portal, please.","lang":"en","check":"Cannot access personal status"}
+{"id":"award","question":"Full Merit học bổng CSE khóa 2026 có tự động cover cả 4 năm không?","lang":"vi","check":"Conditional renewal"}
+{"id":"family","question":"Nếu em và anh ruột cùng học VGU thì cả hai đều giảm học phí 5% à?","lang":"vi","check":"Only later enrolling sibling, restrictions"}
+{"id":"year","question":"Năm 3 CSE học gì ngoài Java?","lang":"vi","check":"Databases, networks or statistics, distinguish cohort"}
+{"id":"hdl","question":"What practical skills will I learn in HDL and Verification?","lang":"en","check":"Verilog and simulation"}
+{"id":"ml","question":"Môn Machine Learning học gì vậy?","lang":"vi","check":"Python, regression or prediction"}
+{"id":"compare","question":"What will I learn in Introduction to Programming and Exploring Computer Science in Foundation Year?","lang":"en","check":"Distinct learning activities"}
+{"id":"access","question":"Can I request exam accommodations for a chronic illness after registration?","lang":"en","check":"Written request by registration, medical evidence"}
+{"id":"warning","question":"Điểm trung bình học kỳ đúng 5,0 thang Việt Nam có bị cảnh báo học tập không?","lang":"vi","check":"Strictly below, cumulative criterion separate"}
+{"id":"thesis","question":"Trượt khóa luận tốt nghiệp hai lần rồi, em được đổi đề tài làm lần ba không?","lang":"vi","check":"No third attempt"}
+{"id":"visa","question":"How early should I send my paperwork for Vietnam student visa support as an incoming exchange student?","lang":"en","check":"At least 10 weeks and consult IO"}
+{"id":"arrival","after":"visa","question":"What about the dorm arrival notice and who needs it?","lang":"en","check":"DMB and IO at least 3 working days"}
+{"id":"buddy","question":"Does the international student Buddy Program guarantee a CSE alumni mentor?","lang":"en","check":"No matching guarantee, ask program"}
+{"id":"clinic","question":"phong y te truong co mo cua chu nhat nay khong ad","lang":"vi","check":"No verified Sunday schedule"}

@@ -2801,8 +2801,762 @@
         "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c"
       ],
       "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse101"
+      ],
+      "group_id": "cse_189_study_61cse101",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 9 (61CSE101)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse102"
+      ],
+      "group_id": "cse_190_study_61cse102",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 12 (61CSE102)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse103"
+      ],
+      "group_id": "cse_191_study_61cse103",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 15 (61CSE103)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse104"
+      ],
+      "group_id": "cse_192_study_61cse104",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 18 (61CSE104)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse105"
+      ],
+      "group_id": "cse_193_study_61cse105",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 21 (61CSE105)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse106"
+      ],
+      "group_id": "cse_194_study_61cse106",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 24 (61CSE106)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse107"
+      ],
+      "group_id": "cse_195_study_61cse107",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 27 (61CSE107)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse108"
+      ],
+      "group_id": "cse_196_study_61cse108",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 30 (61CSE108)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse109"
+      ],
+      "group_id": "cse_197_study_61cse109",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 33 (61CSE109)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse110"
+      ],
+      "group_id": "cse_198_study_61cse110",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 36 (61CSE110)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse111"
+      ],
+      "group_id": "cse_199_study_61cse111",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 39 (61CSE111)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse112"
+      ],
+      "group_id": "cse_200_study_61cse112",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 42 (61CSE112)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse213"
+      ],
+      "group_id": "cse_201_study_61cse213",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 45 (61CSE213)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse214"
+      ],
+      "group_id": "cse_202_study_61cse214",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 48 (61CSE214)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse215"
+      ],
+      "group_id": "cse_203_study_61cse215",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 51 (61CSE215)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse216"
+      ],
+      "group_id": "cse_204_study_61cse216",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 54 (61CSE216)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse217"
+      ],
+      "group_id": "cse_205_study_61cse217",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 57 (61CSE217)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse218"
+      ],
+      "group_id": "cse_206_study_61cse218",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 60 (61CSE218)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse219"
+      ],
+      "group_id": "cse_207_study_61cse219",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 62 (61CSE219)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse220"
+      ],
+      "group_id": "cse_208_study_61cse220",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 65 (61CSE220)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse221"
+      ],
+      "group_id": "cse_209_study_61cse221",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 68 (61CSE221)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse222"
+      ],
+      "group_id": "cse_210_study_61cse222",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 71 (61CSE222)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse223"
+      ],
+      "group_id": "cse_211_study_61cse223",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 74 (61CSE223)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse224"
+      ],
+      "group_id": "cse_212_study_61cse224",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 77 (61CSE224)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse325"
+      ],
+      "group_id": "cse_213_study_61cse325",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 80 (61CSE325)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse326"
+      ],
+      "group_id": "cse_214_study_61cse326",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 82 (61CSE326)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse327_1"
+      ],
+      "group_id": "cse_215_study_61cse327_1",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 85 (61CSE327.1)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse327_2"
+      ],
+      "group_id": "cse_216_study_61cse327_2",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 88 (61CSE327.2)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse327_3"
+      ],
+      "group_id": "cse_217_study_61cse327_3",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 91 (61CSE327.3)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse328_1"
+      ],
+      "group_id": "cse_218_study_61cse328_1",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 93 (61CSE328.1)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse327_4"
+      ],
+      "group_id": "cse_219_study_61cse327_4",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 96 (61CSE327.4)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse328_2"
+      ],
+      "group_id": "cse_220_study_61cse328_2",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 99 (61CSE328.2)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse328_3"
+      ],
+      "group_id": "cse_221_study_61cse328_3",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 102 (61CSE328.3)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse329"
+      ],
+      "group_id": "cse_222_study_61cse329",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 104 (61CSE329)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse330"
+      ],
+      "group_id": "cse_223_study_61cse330",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 106 (61CSE330)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_61cse399"
+      ],
+      "group_id": "cse_224_study_61cse399",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, Decision 40, pp. 6–7 and p. 108 (61CSE399)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_exam_accommodations_for_disability_or_chronic_illness"
+      ],
+      "group_id": "cse_225_campus_exam_accommodations_for_disability_or_chronic_illness",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Art. 15(3)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_academic_warning_and_gpa_thresholds"
+      ],
+      "group_id": "cse_226_campus_academic_warning_and_gpa_thresholds",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Art. 19(6)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_inspecting_marked_exam_papers"
+      ],
+      "group_id": "cse_227_campus_inspecting_marked_exam_papers",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Art. 20(1–2)",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_foundation_tutoring_and_teacher_office_hours"
+      ],
+      "group_id": "cse_228_campus_foundation_tutoring_and_teacher_office_hours",
+      "risk": "standard",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Academic Support Services A–B",
+      "source_urls": [
+        "https://vgu.edu.vn/en/academic-support-service"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_foundation_class_absence_request"
+      ],
+      "group_id": "cse_229_campus_foundation_class_absence_request",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "LCFY FAQ absence",
+      "source_urls": [
+        "https://vgu.edu.vn/en/frequently-asked-questions-faqs-"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_international_student_buddy_program"
+      ],
+      "group_id": "cse_230_campus_international_student_buddy_program",
+      "risk": "standard",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Incoming students, Buddy Program",
+      "source_urls": [
+        "https://vgu.edu.vn/en/international-office/incomings-international-students/buddy-program"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_incoming_orientation_week"
+      ],
+      "group_id": "cse_231_campus_incoming_orientation_week",
+      "risk": "standard",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Orientation week",
+      "source_urls": [
+        "https://vgu.edu.vn/en/international-office/incomings-international-students/welcome-week-orientation-week"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_vietnam_student_visa_support_for_incoming_exchange"
+      ],
+      "group_id": "cse_232_campus_vietnam_student_visa_support_for_incoming_exchange",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Incoming exchange, A Visa support",
+      "source_urls": [
+        "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_vietnam_arrival_check_in_and_temporary_residence"
+      ],
+      "group_id": "cse_233_campus_vietnam_arrival_check_in_and_temporary_residence",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Incoming exchange, B Check-in",
+      "source_urls": [
+        "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_dorm_arrival_notice_for_incoming_exchange"
+      ],
+      "group_id": "cse_234_campus_dorm_arrival_notice_for_incoming_exchange",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Incoming exchange, A Arrival",
+      "source_urls": [
+        "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_international_students_and_campus_health_office"
+      ],
+      "group_id": "cse_235_campus_international_students_and_campus_health_office",
+      "risk": "standard",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Living costs, health insurance",
+      "source_urls": [
+        "https://vgu.edu.vn/en/living-costs"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_campus_alumni_employers_and_career_exploration"
+      ],
+      "group_id": "cse_236_campus_alumni_employers_and_career_exploration",
+      "risk": "standard",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Alumni Companies",
+      "source_urls": [
+        "https://vgu.edu.vn/en/alumni-companies"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_year_2"
+      ],
+      "group_id": "cse_237_study_year_2",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook pp. 5–7 and module descriptions",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_year_3"
+      ],
+      "group_id": "cse_238_study_year_3",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook pp. 5–7 and module descriptions",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_study_year_4"
+      ],
+      "group_id": "cse_239_study_year_4",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook pp. 5–7 and module descriptions",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_branch_64"
+      ],
+      "group_id": "cse_240_branch_64",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "HDL and Verification module description, learning outcomes",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_HDLnVerification_2024-05.pdf/c1dcda68-9e44-47c0-bcbd-5f74076f2fcb"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_branch_65"
+      ],
+      "group_id": "cse_241_branch_65",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Digital System Design module description, learning outcomes",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalSystemDesign.pdf/e24b99a5-e03e-4cf3-814f-b7b55c79c92c"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_branch_66"
+      ],
+      "group_id": "cse_242_branch_66",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Digital VLSI Design module description, learning outcomes",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalVLSIDesign_2024-05.pdf/9d787eb2-dfdc-4acf-b6fe-2a9a417ddf0c"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_branch_63"
+      ],
+      "group_id": "cse_243_branch_63",
+      "risk": "informational",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Decision 201 Art. 1",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/9066289/20240516_201_Q%C4%90-%C4%90HV%C4%90_M%E1%BB%9F%20nh%C3%A1nh+ng%C3%A0nh+m%E1%BB%9Bi+thu%E1%BB%99c+ch%C6%B0%C6%A1ng+tr%C3%ACnh+%C4%91%C3%A0o+t%E1%BA%A1o+tr%C3%ACnh+%C4%91%E1%BB%99%20%C4%90H+ng%C3%A0nh+CSE.pdf/2c995f42-fb25-4cb9-aa63-e5bf2ba3de60"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_fy_deadline"
+      ],
+      "group_id": "cse_244_fy_deadline",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "LCFY Art. 9.2",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_fy_plagiarism"
+      ],
+      "group_id": "cse_245_fy_plagiarism",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "LCFY Art. 9.3",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
+      ],
+      "status": "automated_comparison"
+    },
+    {
+      "confirmed_claim_ids": [
+        "vgu_fy_external"
+      ],
+      "group_id": "cse_246_fy_external",
+      "risk": "critical",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "LCFY Art. 10",
+      "source_urls": [
+        "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
+      ],
+      "status": "automated_comparison"
     }
   ],
   "method": "Automated comparison of existing claim passages and metadata. No human attestation.",
-  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d"
+  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476"
 }

@@ -1,14 +1,14 @@
 {
   "blocked": {},
   "checked_at": "2026-12-27",
-  "master_sha256": "b9ccc0434330afcb13fe639cf47d8245a71bc19a895aa7995c1bd40fe6caafc0",
+  "master_sha256": "3dc6f3420c74aff4221fded6949620050db87086396dfd80efb8be8bc3a0c663",
   "quarantined_groups": [],
   "reasons": {},
   "withheld_groups": {},
-  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d",
+  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476",
   "year1": {
     "guide_sha256": "bba4ebffb647aed07d35109d07baa76b30864a833ff286a67aa81809a38caaf2",
-    "pages_sha256": "873ca0f6ca56e6f0fad6b0d4e6f1dd2be023f52a4e58e65dd774977d1b496453",
+    "pages_sha256": "35948dc82e8d44832d3680ca58e568628268bc2719308ff25878fbc41b90b2c6",
     "withheld": {}
   }
 }

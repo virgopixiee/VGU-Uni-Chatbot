@@ -15,6 +15,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from openpyxl import load_workbook
 
 from audit_sources import evaluate_claim_state, write_claim_state
+from catalogue import branch_dependencies, inspect_catalogue
 from evidence import collect, digest, observe
 from quarantine import (
     MASTER,
@@ -378,6 +379,7 @@ def run(apply=False, documents=None):
     ):
         raise ValueError("Evidence pins do not match master and source anchors")
     corpus, _ = read_corpus(MASTER)
+    catalogue = inspect_catalogue(corpus, pins)
     last = ROOT / "current.json"
     previous = load(last) if last.exists() else {}
     guide_source = ROOT / "master/year1.json"
@@ -399,6 +401,7 @@ def run(apply=False, documents=None):
     if observations.keys() != pins["claims"].keys():
         raise ValueError("claim index incomplete")
     state = evidence_state(observations, documents, pins)
+    branch_dependencies(corpus, pins, documents, state)
     for key, entries in observations.items():
         if key not in state and all(v["reason"] for v in entries.values()):
             # The only non-occurrence substitute is the independently pinned tuition table.
@@ -425,6 +428,7 @@ def run(apply=False, documents=None):
                                    regulation_ok=verified)
         write_audit(root, documents, pins, manifest)
         report = assess(root, manifest, previous)
+        report["catalogue"] = catalogue
         report["sources"] = dict(Counter(d["kind"] for d in documents.values()))
         report["blocked"] = manifest["blocked"]
         report["source_status"] = [
@@ -458,6 +462,7 @@ def run(apply=False, documents=None):
             if (canonical_text_sha256(guide_source) != pins["year1"]
                     or canonical_text_sha256(guide_target) != original_guide):
                 raise ValueError("Year 1 inputs changed during maintenance")
+            inspect_catalogue(corpus, pins)
             if not any(d["text"] for d in documents.values()):
                 raise ValueError("Total outage: no verified candidate")
             save(root / "data/maintenance/report.json", report)

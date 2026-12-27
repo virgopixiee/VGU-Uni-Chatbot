@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-27",
   "fingerprint_method": "normalized document with rendered text and table OCR",
-  "source_anchors_sha256": "79473b4e88c6ff1ae25668c7af6c15666f68110d09fac6dfb78594e796b4bbe2",
+  "source_anchors_sha256": "2c7c653ac4c94148f787ff6755d3efa55ead6a64526f52e127914adfaf6187e6",
   "sources": [
     {
       "changed": false,
@@ -466,7 +466,46 @@
         "cse_121_java_prerequisite",
         "cse_122_os_workload",
         "cse_123_database_semester",
-        "cse_183_fy_intro_programming"
+        "cse_183_fy_intro_programming",
+        "cse_189_study_61cse101",
+        "cse_190_study_61cse102",
+        "cse_191_study_61cse103",
+        "cse_192_study_61cse104",
+        "cse_193_study_61cse105",
+        "cse_194_study_61cse106",
+        "cse_195_study_61cse107",
+        "cse_196_study_61cse108",
+        "cse_197_study_61cse109",
+        "cse_198_study_61cse110",
+        "cse_199_study_61cse111",
+        "cse_200_study_61cse112",
+        "cse_201_study_61cse213",
+        "cse_202_study_61cse214",
+        "cse_203_study_61cse215",
+        "cse_204_study_61cse216",
+        "cse_205_study_61cse217",
+        "cse_206_study_61cse218",
+        "cse_207_study_61cse219",
+        "cse_208_study_61cse220",
+        "cse_209_study_61cse221",
+        "cse_210_study_61cse222",
+        "cse_211_study_61cse223",
+        "cse_212_study_61cse224",
+        "cse_213_study_61cse325",
+        "cse_214_study_61cse326",
+        "cse_215_study_61cse327_1",
+        "cse_216_study_61cse327_2",
+        "cse_217_study_61cse327_3",
+        "cse_218_study_61cse328_1",
+        "cse_219_study_61cse327_4",
+        "cse_220_study_61cse328_2",
+        "cse_221_study_61cse328_3",
+        "cse_222_study_61cse329",
+        "cse_223_study_61cse330",
+        "cse_224_study_61cse399",
+        "cse_237_study_year_2",
+        "cse_238_study_year_3",
+        "cse_239_study_year_4"
       ],
       "http_status": 200,
       "sha256": "80eb2d4bce6a94acc5ece3a595db540fce83fb44aace00da0b7c961f961b1387",
@@ -546,7 +585,10 @@
         "cse_170_internship_thesis_guide",
         "cse_177_academic_leave_transfer",
         "cse_178_transcripts_diploma_supplement",
-        "cse_179_graduation_clearance_checklist"
+        "cse_179_graduation_clearance_checklist",
+        "cse_225_campus_exam_accommodations_for_disability_or_chronic_illness",
+        "cse_226_campus_academic_warning_and_gpa_thresholds",
+        "cse_227_campus_inspecting_marked_exam_papers"
       ],
       "http_status": 200,
       "sha256": "69dd7c107b95ca944b8e7630f590ad2508eeedcf8b0c768e7a4c190afb13ea2f",
@@ -589,12 +631,71 @@
         "cse_182_fy_academic_writing_2",
         "cse_183_fy_intro_programming",
         "cse_184_fy_exploring_cs",
-        "cse_185_fy_applied_math"
+        "cse_185_fy_applied_math",
+        "cse_244_fy_deadline",
+        "cse_245_fy_plagiarism",
+        "cse_246_fy_external"
       ],
       "http_status": 200,
       "sha256": "bfe69b34c57647988e91ba8f05053625c35201b1d427c50f65135b30330aa324",
       "state": "accessible",
       "url": "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "to open new branch major in integrated circuit design"
+      ],
+      "extraction": "pdf",
+      "groups": [
+        "cse_243_branch_63"
+      ],
+      "http_status": 200,
+      "sha256": "c8900d66c3cac04611287769f3489b60e3e36e0863b82ca8ddb7a12f110c63f7",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/documents/10192/9066289/20240516_201_Q%C4%90-%C4%90HV%C4%90_M%E1%BB%9F%20nh%C3%A1nh+ng%C3%A0nh+m%E1%BB%9Bi+thu%E1%BB%99c+ch%C6%B0%C6%A1ng+tr%C3%ACnh+%C4%91%C3%A0o+t%E1%BA%A1o+tr%C3%ACnh+%C4%91%E1%BB%99%20%C4%90H+ng%C3%A0nh+CSE.pdf/2c995f42-fb25-4cb9-aa63-e5bf2ba3de60"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "simplify combinational logic expression"
+      ],
+      "extraction": "pdf",
+      "groups": [
+        "cse_241_branch_65"
+      ],
+      "http_status": 200,
+      "sha256": "27db761f4407d109a5517ff90e0741fa64e97aa039f9c2fc76c18989bb650027",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalSystemDesign.pdf/e24b99a5-e03e-4cf3-814f-b7b55c79c92c"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "design considerations such as power and performance"
+      ],
+      "extraction": "pdf",
+      "groups": [
+        "cse_242_branch_66"
+      ],
+      "http_status": 200,
+      "sha256": "1b3ac117cc6afb24fa081e0259dfeae2269a35356b0e3d3765b1b39cc74a32af",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_DigitalVLSIDesign_2024-05.pdf/9d787eb2-dfdc-4acf-b6fe-2a9a417ddf0c"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "write and simulate simple digital designs using verilog"
+      ],
+      "extraction": "pdf",
+      "groups": [
+        "cse_240_branch_64"
+      ],
+      "http_status": 200,
+      "sha256": "1e0f8d367fe2ab22ff7ef2d7eef8f1e3d3573fe4ac6fdaf33b5d285a5bb90bba",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/documents/10192/9066289/ModuleDescription_HDLnVerification_2024-05.pdf/c1dcda68-9e44-47c0-bcbd-5f74076f2fcb"
     },
     {
       "changed": false,
@@ -732,6 +833,34 @@
     {
       "changed": false,
       "checked_anchors": [
+        "student tutorials by senior students"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_228_campus_foundation_tutoring_and_teacher_office_hours"
+      ],
+      "http_status": 200,
+      "sha256": "145c7059bd1f9b44fff08c8f6dfc1fd4cdbafea0ba1295829e254078432df797",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/en/academic-support-service"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "both alumni and current students are employed"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_236_campus_alumni_employers_and_career_exploration"
+      ],
+      "http_status": 200,
+      "sha256": "5425f95988fac56a464f27723a911b24d0955508f64a1abfd228035cb6f0dea8",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/en/alumni-companies"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
         "prior to the start of the semester or school year"
       ],
       "extraction": "rendered",
@@ -750,7 +879,8 @@
       ],
       "extraction": "rendered",
       "groups": [
-        "cse_037_phases"
+        "cse_037_phases",
+        "cse_229_campus_foundation_class_absence_request"
       ],
       "http_status": 200,
       "sha256": "7e9b09b43e2bbffee149e0b67f9268523104f9f1fadf1d49473aac836b6140f6",
@@ -760,11 +890,58 @@
     {
       "changed": false,
       "checked_anchors": [
+        "the buddy program is there to help and support you"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_230_campus_international_student_buddy_program"
+      ],
+      "http_status": 200,
+      "sha256": "5d80f1e660d0babc7a57943fff2737459620e13e585100340e90ed787fbe3b0c",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/buddy-program"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "required documents must be provided to vgu international office at least 10 weeks",
+        "request them to proceed with your temporary residency registration",
+        "at least 03 working days in advance via email"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_232_campus_vietnam_student_visa_support_for_incoming_exchange",
+        "cse_233_campus_vietnam_arrival_check_in_and_temporary_residence",
+        "cse_234_campus_dorm_arrival_notice_for_incoming_exchange"
+      ],
+      "http_status": 200,
+      "sha256": "c3fa224d9c6fb603510670ce4cdbf7eff498c175b8d8993be7aea98c1aacdb6c",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/pre-departure-management-visa"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "orientation week is organized once every year"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_231_campus_incoming_orientation_week"
+      ],
+      "http_status": 200,
+      "sha256": "cd9af970e88b24a005099fa6d31aea178a9ac18d495a013241cd46a3b84c36d1",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/en/international-office/incomings-international-students/welcome-week-orientation-week"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
         "live on campus"
       ],
       "extraction": "rendered",
       "groups": [
-        "cse_162_canteen_budget"
+        "cse_162_canteen_budget",
+        "cse_235_campus_international_students_and_campus_health_office"
       ],
       "http_status": 200,
       "sha256": "9d038892e8906ccf26a7b5a73fa0a3b11b8378f23c0f46004c4ae468adb0e0b0",
@@ -1122,5 +1299,5 @@
       "url": "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen"
     }
   ],
-  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d"
+  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476"
 }
