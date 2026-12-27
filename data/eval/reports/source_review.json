@@ -6,7 +6,7 @@
       ],
       "group_id": "cse_001_name",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program heading and overview",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -19,7 +19,7 @@
       ],
       "group_id": "cse_002_duration",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, four-year duration",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -32,7 +32,7 @@
       ],
       "group_id": "cse_003_credits",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, 180 specialization credits",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -46,7 +46,7 @@
       ],
       "group_id": "cse_004_foundation_credits",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Article 3.6, internal credits and progress to Bachelor studies",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -60,7 +60,7 @@
       ],
       "group_id": "cse_005_format",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Opening sentence, regular full-time undergraduate admissions; CSE programme row",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026"
@@ -73,7 +73,7 @@
       ],
       "group_id": "cse_006_program_code",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "CSE program and admission code table",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -83,27 +83,37 @@
     {
       "confirmed_claim_ids": [
         "cse_intro_c_cpp",
-        "fy_intro_programming_python"
+        "fy_intro_programming_python",
+        "fy_python_language",
+        "moodle_60sci025_code",
+        "programming_1_c"
       ],
       "group_id": "cse_007_programming_languages",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "LCFY Regulation EN Annex 1 B p. 17 (60SCI025 Python); CSE overview (C and C++)",
       "source_urls": [
+        "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
       ],
       "status": "automated_comparison"
     },
     {
       "confirmed_claim_ids": [
-        "cse_math_subjects"
+        "cse_math_subjects",
+        "lcfy_eng_math_2_probability",
+        "moodle_60sci003_listing",
+        "moodle_math_1",
+        "moodle_math_2"
       ],
       "group_id": "cse_008_math",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "CSE Module Handbook (61CSE101, 61CSE102, 61CSE107); LCFY Regulation pp. 15-16 and Moodle 270",
       "source_urls": [
+        "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
         "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
       ],
@@ -115,8 +125,8 @@
       ],
       "group_id": "cse_009_theory",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Contents and module Theoretical Computer Science",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, finite automata",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -129,8 +139,8 @@
       ],
       "group_id": "cse_010_algorithms",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Contents and module Data Structures and Algorithms",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, sort search hashing",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -143,8 +153,8 @@
       ],
       "group_id": "cse_011_architecture",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Contents and module Computer Architecture",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, processor pipelining",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -157,10 +167,11 @@
       ],
       "group_id": "cse_012_database",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Program structure, Year 2 databases",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, database design and relational",
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
+        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
+        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f"
       ],
       "status": "automated_comparison"
     },
@@ -170,10 +181,11 @@
       ],
       "group_id": "cse_013_software",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Program structure, Year 2 software engineering",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, software requirements analysis",
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
+        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
+        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f"
       ],
       "status": "automated_comparison"
     },
@@ -183,10 +195,11 @@
       ],
       "group_id": "cse_014_network",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Program structure, Year 2 computer networks",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, routing bridging switching",
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
+        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
+        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f"
       ],
       "status": "automated_comparison"
     },
@@ -196,8 +209,8 @@
       ],
       "group_id": "cse_015_security",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Contents and module IT Security",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, authentication",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -210,8 +223,8 @@
       ],
       "group_id": "cse_016_os",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Contents and module Operating Systems",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, processes and process management",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -224,8 +237,8 @@
       ],
       "group_id": "cse_017_realtime",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Contents and module Realtime System",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, real time scheduling",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f",
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -238,10 +251,11 @@
       ],
       "group_id": "cse_018_java",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Program structure, Year 2 Java",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE module handbook, develop a java application",
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
+        "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
+        "https://vgu.edu.vn/documents/10192/2362585/CSE%2BModule%2BHandbook.pdf/53640745-edaa-4059-97d2-44c7c3f1079f"
       ],
       "status": "automated_comparison"
     },
@@ -251,7 +265,7 @@
       ],
       "group_id": "cse_019_new_modules",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, new subjects from specialization years starting 2024",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -260,12 +274,13 @@
     },
     {
       "confirmed_claim_ids": [
-        "cse_current_topics_variable"
+        "cse_current_topics_variable",
+        "current_topics_seminar"
       ],
       "group_id": "cse_020_current_topics",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Page 80, Current Topics in Computer Science, variable topics and teaching assignment",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Page 80, Current Topics in Computer Science, variable topics and teaching assignment / 2022 module handbook, 61CSE325, pp. 80–81",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
       ],
@@ -277,7 +292,7 @@
       ],
       "group_id": "cse_021_elective_list",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Compulsory Elective Modules for the final year, elective list",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -290,7 +305,7 @@
       ],
       "group_id": "cse_022_ic_date",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "IC Design major branch paragraph, effective from September 2024",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -303,7 +318,7 @@
       ],
       "group_id": "cse_023_ic_modules",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "IC Design major branch paragraph, four named courses",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -316,7 +331,7 @@
       ],
       "group_id": "cse_024_handbook",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Examination regulations and module handbook downloads",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -329,7 +344,7 @@
       ],
       "group_id": "cse_025_exact_schedule",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Examination regulations and module handbook downloads; applicability by cohort to confirm",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
@@ -343,7 +358,7 @@
       ],
       "group_id": "cse_026_module_credits",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program duration and module handbook; handbook credit entry for Databases",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
@@ -357,7 +372,7 @@
       ],
       "group_id": "cse_027_fields",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, published fields",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -370,7 +385,7 @@
       ],
       "group_id": "cse_028_ai_track",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, AI and machine learning",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -383,7 +398,7 @@
       ],
       "group_id": "cse_029_data_track",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, data science",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -396,7 +411,7 @@
       ],
       "group_id": "cse_030_cyber_track",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, IT security",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -410,7 +425,7 @@
       ],
       "group_id": "cse_031_track_selection",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Compulsory Elective Modules; confirm operational timing for the cohort",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs",
@@ -424,7 +439,7 @@
       ],
       "group_id": "cse_032_separate_degree",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "IC Design major branch paragraph, elective offering only; confirm award with coordinator",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -434,11 +449,13 @@
     },
     {
       "confirmed_claim_ids": [
-        "fy_purpose_preparation"
+        "fy_purpose_preparation",
+        "moodle_60sci025_code",
+        "moodle_60sci026_code"
       ],
       "group_id": "cse_033_purpose",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "LCFY Regulation EN Art. 1 & Annex 1 pp. 17-18; Moodle category 270",
       "source_urls": [
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
@@ -448,12 +465,13 @@
     },
     {
       "confirmed_claim_ids": [
-        "fy_includes_german"
+        "fy_includes_german",
+        "moodle_german_1"
       ],
       "group_id": "cse_034_german",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "LCFY Regulation EN Art. 1.3, Art. 6.1-6.2 (pp. 10-11), Annex 1 A.4 (p. 15); Moodle 270 (60GER001-60GER004)",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "LCFY Article 6.2 including certificate exemptions. Moodle LCFY German 1.",
       "source_urls": [
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
@@ -466,7 +484,7 @@
       ],
       "group_id": "cse_035_presentation",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Article 1.2 and Annex 1, presentation skills",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
@@ -475,11 +493,12 @@
     },
     {
       "confirmed_claim_ids": [
-        "fy_academic_writing"
+        "fy_academic_writing",
+        "moodle_60eap004_code"
       ],
       "group_id": "cse_036_writing",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "LCFY Regulation EN Art. 9.3 (p. 12) & Annex 1 A.2 (p. 14); Moodle 270 (60EAP004)",
       "source_urls": [
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
@@ -493,8 +512,8 @@
       ],
       "group_id": "cse_037_phases",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Foundation Year structure question, phases and weeks; corroborate with LCFY regulation",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "LCFY Article 3.1.1, general CSE schedule. MEN excluded.",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc",
         "https://vgu.edu.vn/en/frequently-asked-questions-faqs-"
@@ -507,7 +526,7 @@
       ],
       "group_id": "cse_038_placement",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Article 3, English placement and exemption",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
@@ -521,7 +540,7 @@
       ],
       "group_id": "cse_039_completion_credits",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "§3.6, conditions for completing the Foundation Year",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
@@ -534,7 +553,7 @@
       ],
       "group_id": "cse_040_deadline",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Articles 1.1 and 3.6, date differences and adjustment clause",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
@@ -547,7 +566,7 @@
       ],
       "group_id": "cse_041_methods",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Admission methods M1–M5",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -560,7 +579,7 @@
       ],
       "group_id": "cse_042_multiple",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Multiple application methods and independent consideration",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -573,7 +592,7 @@
       ],
       "group_id": "cse_043_portal",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Application portal, submission",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -586,7 +605,7 @@
       ],
       "group_id": "cse_044_testas_module",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M1 §2, subject module for Computer Science",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -600,7 +619,7 @@
       ],
       "group_id": "cse_045_testas_weight",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M1 §2, test components and composite weighting",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -616,7 +635,7 @@
       ],
       "group_id": "cse_046_testas_floor",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M1 §3, component minimum and admission conditions",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -630,7 +649,7 @@
       ],
       "group_id": "cse_047_paper_testas",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M4 international qualifications table, paper TestAS minimum",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -643,7 +662,7 @@
       ],
       "group_id": "cse_048_transcript_year",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M2 §1, eligible graduation year",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -654,11 +673,12 @@
       "confirmed_claim_ids": [
         "supplement_2026_m2_threshold",
         "supplement_2026_m5_threshold",
-        "supplement_2026_round_scope"
+        "supplement_2026_round_scope",
+        "supplement_score_basis"
       ],
       "group_id": "cse_049_supplement_cutoffs",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "CSE row of the M2/M5 supplementary application floor tables",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026"
@@ -672,7 +692,7 @@
       ],
       "group_id": "cse_050_application_open",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Opening paragraph, 30 September deadline or quota closure",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026"
@@ -685,7 +705,7 @@
       ],
       "group_id": "cse_051_ielts_entry",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "English requirements item 1(a), language certificate",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -699,7 +719,7 @@
       ],
       "group_id": "cse_052_etest_score",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "English requirements item 1(b), 75/100 and exam in admissions year",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -712,7 +732,7 @@
       ],
       "group_id": "cse_053_etest_skills",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M1 §2, university English test skills",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -725,7 +745,7 @@
       ],
       "group_id": "cse_054_school_english",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Entry English item 1(c), school English average applies only to M2 and M5",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -739,7 +759,7 @@
       ],
       "group_id": "cse_055_progression",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Article 3.6, English threshold for FY completion",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
@@ -753,7 +773,7 @@
       ],
       "group_id": "cse_056_english_exemption",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Entry English item 2, exemption categories",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -766,7 +786,7 @@
       ],
       "group_id": "cse_057_domestic",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -783,7 +803,7 @@
       ],
       "group_id": "cse_058_international",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -795,12 +815,13 @@
     {
       "confirmed_claim_ids": [
         "cse_2025_fixed_semester_rate",
-        "cse_tuition_cohort_preserved"
+        "cse_tuition_cohort_preserved",
+        "tuition_cohort_change"
       ],
       "group_id": "cse_059_fixed",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "CSE program page, Tuition fees, 2025 paragraph; Decision 239, PDF pp. 5 and 11, Arts. 3.1 and 11.1",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "CSE program page, Tuition fees, 2025 paragraph; Decision 239, PDF pp. 5 and 11, Arts. 3.1 and 11.1 / Decision 239 transitional provisions",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
@@ -815,7 +836,7 @@
       ],
       "group_id": "cse_060_annual",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -831,7 +852,7 @@
       ],
       "group_id": "cse_061_full_program",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; derived estimate; Decision 239, PDF p. 12, Appendix 1, CSE row; Decision 239, PDF p. 12, Appendix 1, CSE row; derived calculation",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -845,7 +866,7 @@
       ],
       "group_id": "cse_062_partner_fee",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF pp. 5 and 17, Art. 2.6 and Appendix 5",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -859,7 +880,7 @@
       ],
       "group_id": "cse_063_directory",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Undergraduate scholarship directory",
       "source_urls": [
         "https://vgu.edu.vn/en/scholarships-for-bachelor-programs"
@@ -872,7 +893,7 @@
       ],
       "group_id": "cse_064_full_coverage",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Article 1, award scope and continued eligibility",
       "source_urls": [
         "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026"
@@ -885,7 +906,7 @@
       ],
       "group_id": "cse_065_english",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Eligibility, valid international English certificate",
       "source_urls": [
         "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026"
@@ -898,7 +919,7 @@
       ],
       "group_id": "cse_066_academic",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Academic eligibility routes",
       "source_urls": [
         "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026"
@@ -912,7 +933,7 @@
       ],
       "group_id": "cse_067_renewal",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Maintenance from Year 2, preceding academic year GPA",
       "source_urls": [
         "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026"
@@ -926,7 +947,7 @@
       ],
       "group_id": "cse_068_contact",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Contact details and application guidance",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
@@ -940,7 +961,7 @@
       ],
       "group_id": "cse_069_opportunity",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, semester abroad",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -953,7 +974,7 @@
       ],
       "group_id": "cse_070_funding",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, funding options for semester abroad",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -966,7 +987,7 @@
       ],
       "group_id": "cse_071_thesis_abroad",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, final-year thesis abroad",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -979,7 +1000,7 @@
       ],
       "group_id": "cse_072_guarantee",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Semester abroad, final-year opportunity contingent on placement",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -993,7 +1014,7 @@
       ],
       "group_id": "cse_073_gpa",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "CSE email for selection criteria; no cohort-specific minimum is asserted",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -1008,7 +1029,7 @@
       ],
       "group_id": "cse_074_budget",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Housing and living-cost planning categories; no fixed total asserted",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -1022,7 +1043,7 @@
       ],
       "group_id": "cse_075_award_title",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Degree award wording, Bachelor of Science",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs"
@@ -1036,7 +1057,7 @@
       ],
       "group_id": "cse_076_automatic_double",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "CSE graduate testimonial on six months in Germany and double degree",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/",
@@ -1051,7 +1072,7 @@
       ],
       "group_id": "cse_077_exchange_degree",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "VGU partnership listing describes exchange suitability rather than an individual degree entitlement",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs",
@@ -1065,7 +1086,7 @@
       ],
       "group_id": "cse_078_master_acceptance",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Programme-specific admission procedure and foreign credentials",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -1079,7 +1100,7 @@
       ],
       "group_id": "cse_079_software_jobs",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Career prospects, software development",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -1092,7 +1113,7 @@
       ],
       "group_id": "cse_080_web_jobs",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Career prospects, web applications",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -1105,7 +1126,7 @@
       ],
       "group_id": "cse_081_data_jobs",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Career prospects, data engineering and data science",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -1118,7 +1139,7 @@
       ],
       "group_id": "cse_082_network_jobs",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Career prospects, networks and IoT",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -1131,7 +1152,7 @@
       ],
       "group_id": "cse_083_career_support",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "What We Offer, consulting, internship and job opportunities, resume and cover letter",
       "source_urls": [
         "https://vgu.edu.vn/career2"
@@ -1144,7 +1165,7 @@
       ],
       "group_id": "cse_084_career_email",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Contact, Career Services mailbox",
       "source_urls": [
         "https://vgu.edu.vn/career2"
@@ -1157,7 +1178,7 @@
       ],
       "group_id": "cse_085_practice_components",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, final-year project, internship and graduation thesis",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -1172,7 +1193,7 @@
       ],
       "group_id": "cse_086_duration",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1; Program Structure, third-year practical training and thesis description",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
@@ -1188,7 +1209,7 @@
       ],
       "group_id": "cse_087_thesis_duration",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.1; Program Structure, third-year practical training and thesis description",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
@@ -1202,7 +1223,7 @@
       ],
       "group_id": "cse_088_paid",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Student-arranged and contract-type placements; confirm compensation with the host",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -1216,7 +1237,7 @@
       ],
       "group_id": "cse_089_inventory",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Overview, listed computers and rooms",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories"
@@ -1229,7 +1250,7 @@
       ],
       "group_id": "cse_090_general_lab",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "General Lab and Computer Science Lab",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories"
@@ -1242,7 +1263,7 @@
       ],
       "group_id": "cse_091_network_lab",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Networking Lab, hardware and software",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories"
@@ -1255,7 +1276,7 @@
       ],
       "group_id": "cse_092_security_lab",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "IT Security Lab",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories"
@@ -1268,7 +1289,7 @@
       ],
       "group_id": "cse_093_open_lab",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Open Computer Lab, group work and projects",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories"
@@ -1281,7 +1302,7 @@
       ],
       "group_id": "cse_094_software",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Computer lab overview, installed packages",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/laboratories"
@@ -1294,7 +1315,7 @@
       ],
       "group_id": "cse_095_academic_contact",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Contact, email address for CSE",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs"
@@ -1307,7 +1328,7 @@
       ],
       "group_id": "cse_096_admission_contact",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Admissions enquiries, email",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -1320,7 +1341,7 @@
       ],
       "group_id": "cse_097_ielts_registration",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "IELTS Test Centre, registration options and contact email",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/fy/other-services"
@@ -1343,7 +1364,7 @@
       ],
       "group_id": "cse_098_dorm_cost",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "PDF p. 1, Arts. 1–2; pp. 3–4, §§2.1–2.2, room rates, deposit and other fees",
       "source_urls": [
         "https://dorm.vgu.edu.vn/",
@@ -1358,7 +1379,7 @@
       ],
       "group_id": "cse_099_missed_classes",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Programme coordinator contact for late enrolment questions",
       "source_urls": [
         "https://portal.vgu.edu.vn/guide/welcome-new-students",
@@ -1373,7 +1394,7 @@
       ],
       "group_id": "cse_100_salary",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Career and job-search guidance; no fixed CSE starting salary stated",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -1387,7 +1408,7 @@
       ],
       "group_id": "cse_101_cs_reading_guide",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Computer Science subject guide heading",
       "source_urls": [
         "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs"
@@ -1400,7 +1421,7 @@
       ],
       "group_id": "cse_102_c_book",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Books, Programming in C by Stephen G. Kochan",
       "source_urls": [
         "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs"
@@ -1413,7 +1434,7 @@
       ],
       "group_id": "cse_103_discrete_book",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Books, Discrete Mathematics and Its Applications by Kenneth H. Rosen",
       "source_urls": [
         "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs"
@@ -1426,7 +1447,7 @@
       ],
       "group_id": "cse_104_algorithm_book",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Books, Data Structures and Algorithms in Java by Goodrich and Tamassia",
       "source_urls": [
         "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs"
@@ -1439,7 +1460,7 @@
       ],
       "group_id": "cse_105_software_book",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Books, Software Engineering by Ian Sommerville",
       "source_urls": [
         "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs"
@@ -1452,7 +1473,7 @@
       ],
       "group_id": "cse_106_python_resources",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Additional resources, Python links",
       "source_urls": [
         "https://libguide.vgu.edu.vn/subjects/guide.php?subject=cs"
@@ -1465,7 +1486,7 @@
       ],
       "group_id": "cse_107_library_support",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Library contact (information & citation skills training); FAQ",
       "source_urls": [
         "https://library.vgu.edu.vn/contact/",
@@ -1479,7 +1500,7 @@
       ],
       "group_id": "cse_108_room_booking",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Booking link and group reservation instructions",
       "source_urls": [
         "https://library.vgu.edu.vn/vgu-library-room-service/"
@@ -1492,7 +1513,7 @@
       ],
       "group_id": "cse_109_renew_guide",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Use E-Services on Discovery",
       "source_urls": [
         "https://library.vgu.edu.vn/itutorials/"
@@ -1505,7 +1526,7 @@
       ],
       "group_id": "cse_110_interlibrary_request",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Service description and request eligibility",
       "source_urls": [
         "https://library.vgu.edu.vn/inter-library-services-loan/"
@@ -1518,7 +1539,7 @@
       ],
       "group_id": "cse_111_interlibrary_duration",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Borrowing duration, transaction limit and renewals",
       "source_urls": [
         "https://library.vgu.edu.vn/inter-library-services-loan/"
@@ -1531,7 +1552,7 @@
       ],
       "group_id": "cse_112_research_support",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Information and citation skills training, request guidance",
       "source_urls": [
         "https://library.vgu.edu.vn/faq/"
@@ -1544,7 +1565,7 @@
       ],
       "group_id": "cse_113_robotics_club",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Academic, Arts and Culture clubs, Robotics and Electronic Club",
       "source_urls": [
         "https://vgu.edu.vn/en/student-clubs"
@@ -1557,7 +1578,7 @@
       ],
       "group_id": "cse_114_german_club",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Academic, Arts and Culture clubs, VGU Deutsch Club",
       "source_urls": [
         "https://vgu.edu.vn/en/student-clubs"
@@ -1570,7 +1591,7 @@
       ],
       "group_id": "cse_115_football_club",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Sports clubs, VGU Football Club",
       "source_urls": [
         "https://vgu.edu.vn/en/student-clubs"
@@ -1583,7 +1604,7 @@
       ],
       "group_id": "cse_116_multiple_clubs",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Introduction, participation in more than one club",
       "source_urls": [
         "https://vgu.edu.vn/en/student-clubs"
@@ -1597,7 +1618,7 @@
       ],
       "group_id": "cse_117_delay_eligibility",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Current online tuition-extension instructions, §3; Decision 239, PDF p. 10, Art. 10.4",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -1612,7 +1633,7 @@
       ],
       "group_id": "cse_118_delay_documents",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Current online tuition-extension instructions, §2; Decision 239, PDF p. 10, Art. 10.4",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -1627,7 +1648,7 @@
       ],
       "group_id": "cse_119_delay_submission",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Current online tuition-extension instructions, §2; Current online tuition-extension instructions, contact at end",
       "source_urls": [
         "https://vgu.edu.vn/vi/gia-han-hoc-phi"
@@ -1642,7 +1663,7 @@
       ],
       "group_id": "cse_120_delay_timeline",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 10, Art. 10.4; Current online tuition-extension instructions, §4",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -1656,7 +1677,7 @@
       ],
       "group_id": "cse_121_java_prerequisite",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Page 51, 61CSE215 OO Programming in Java, prerequisite Programming-2",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
@@ -1670,7 +1691,7 @@
       ],
       "group_id": "cse_122_os_workload",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Page 60, 61CSE218 Operating System, study load table",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
@@ -1684,7 +1705,7 @@
       ],
       "group_id": "cse_123_database_semester",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Page 54, 61CSE216 Databases, planned semester and workload table",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa"
@@ -1698,7 +1719,7 @@
       ],
       "group_id": "cse_124_internship_prerequisite",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.1",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833"
@@ -1713,7 +1734,7 @@
       ],
       "group_id": "cse_125_thesis_prerequisite",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 7.1",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833"
@@ -1728,7 +1749,7 @@
       ],
       "group_id": "cse_126_internship_confirmation",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 6.2",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833"
@@ -1743,7 +1764,7 @@
       ],
       "group_id": "cse_127_module_retakes",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 20, PDF p. 11, Arts. 12.4–5; Decision 20, PDF p. 11, Art. 12.4; Decision 20, PDF p. 11, Art. 12.5",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
@@ -1756,7 +1777,7 @@
       ],
       "group_id": "cse_128_improve_passed_grade",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 20, PDF p. 11, Art. 12.1",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
@@ -1772,7 +1793,7 @@
       ],
       "group_id": "cse_129_illness_exam",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 20, PDF p. 12, Art. 13.2; Decision 20, PDF p. 13, Art. 15.2; Decision 20, PDF p. 12, Art. 13.3",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
@@ -1785,7 +1806,7 @@
       ],
       "group_id": "cse_130_helpdesk_request",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Campus Network and support, IT ticket email",
       "source_urls": [
         "https://portal.vgu.edu.vn/guide/welcome-new-students"
@@ -1798,7 +1819,7 @@
       ],
       "group_id": "cse_131_helpdesk_tracking",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "IT help via the published mail ticket channel; keeping case reference is practical advice, not a guarantee of tracking",
       "source_urls": [
         "https://portal.vgu.edu.vn/guide/welcome-new-students"
@@ -1812,7 +1833,7 @@
       ],
       "group_id": "cse_132_forgot_password",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "IT Support FAQ, passwords and student or personal email",
       "source_urls": [
         "https://portal.vgu.edu.vn/"
@@ -1825,7 +1846,7 @@
       ],
       "group_id": "cse_133_microsoft_365",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Section 6, Microsoft 365 A1 for students",
       "source_urls": [
         "https://portal.vgu.edu.vn/guide/welcome-new-students"
@@ -1838,7 +1859,7 @@
       ],
       "group_id": "cse_134_counselling_booking",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Counselling appointment request form and follow-up",
       "source_urls": [
         "https://vgu.edu.vn/vi/well-being-and-mental-health-care-services"
@@ -1851,7 +1872,7 @@
       ],
       "group_id": "cse_135_book_allowance",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Borrowing categories, three books for one week for students and administrative staff",
       "source_urls": [
         "https://library.vgu.edu.vn/regulations/"
@@ -1865,7 +1886,7 @@
       ],
       "group_id": "cse_136_lost_library_card",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Loss of a library card and access blocking",
       "source_urls": [
         "https://library.vgu.edu.vn/privacy/"
@@ -1878,7 +1899,7 @@
       ],
       "group_id": "cse_137_lost_book",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Penalty and Compensation Policies, lost materials and processing/shipping",
       "source_urls": [
         "https://library.vgu.edu.vn/regulations/"
@@ -1891,7 +1912,7 @@
       ],
       "group_id": "cse_138_academic_portal",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Sections for Moodle and Student Information System",
       "source_urls": [
         "https://portal.vgu.edu.vn/guide/welcome-new-students"
@@ -1904,7 +1925,7 @@
       ],
       "group_id": "cse_139_print_copy_scan",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Print, Copy, Scan services",
       "source_urls": [
         "https://library.vgu.edu.vn/print-copy-scan-services/"
@@ -1917,7 +1938,7 @@
       ],
       "group_id": "cse_140_thesis_examples",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Theses, research repository and open access theses",
       "source_urls": [
         "https://library.vgu.edu.vn/faq/"
@@ -1928,13 +1949,17 @@
       "confirmed_claim_ids": [
         "cse_germany_funding_daad_or_self",
         "cse_new_modules_2024",
-        "cse_specialization_ects"
+        "cse_specialization_ects",
+        "fy_python_language",
+        "moodle_60sci025_code",
+        "moodle_60sci026_code"
       ],
       "group_id": "cse_141_curriculum_overview",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, duration, curriculum stages and semester abroad",
       "source_urls": [
+        "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
       ],
@@ -1950,11 +1975,12 @@
         "supplement_2026_m2_threshold",
         "supplement_2026_m4_digital_testas",
         "supplement_2026_m4_paper_testas",
-        "supplement_2026_m5_threshold"
+        "supplement_2026_m5_threshold",
+        "supplement_score_basis"
       ],
       "group_id": "cse_142_entry_requirements",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Admission Methods 1–5 and English requirements items 1–2",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
@@ -1968,7 +1994,7 @@
       ],
       "group_id": "cse_143_career_prospects",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Career prospects, enumerated roles",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh"
@@ -1981,7 +2007,7 @@
       ],
       "group_id": "cse_144_program_partners_overview",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Overview, three German university partners",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -1999,7 +2025,7 @@
       ],
       "group_id": "cse_145_tuition_and_fees",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row; Finance notice, PDF p. 1 scope and pp. 1–4 country list; Decision 239, PDF p. 10, Art. 9.3; Decision 239, PDF p. 10, Art. 9.1–2",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f",
@@ -2015,7 +2041,7 @@
       ],
       "group_id": "cse_146_admission_deadlines_2026",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Opening paragraph, 30 September deadline or quota closure",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
@@ -2038,7 +2064,7 @@
       ],
       "group_id": "cse_147_scholarship_policy",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "PDF p. 1, promulgating Art. 2; PDF p. 3, annex Art. 2.1–2.2",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -2051,13 +2077,17 @@
     {
       "confirmed_claim_ids": [
         "cse_module_handbook_cohort_check",
-        "cse_specialization_ects"
+        "cse_specialization_ects",
+        "fy_python_language",
+        "moodle_60sci025_code",
+        "moodle_60sci026_code"
       ],
       "group_id": "cse_148_module_directory",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Program structure, Foundation Year and Years 2–4",
       "source_urls": [
+        "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
       ],
@@ -2066,14 +2096,19 @@
     {
       "confirmed_claim_ids": [
         "dorm_portal_services",
+        "sports_2026_booking",
+        "sports_2026_hours",
+        "sports_2026_indoor",
+        "sports_2026_outdoor",
         "vgu_campus_facilities"
       ],
       "group_id": "cse_149_dormitory_and_campus",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "DMB services, rooms, contracts and payments; campus facilities on VGU CSE programme page",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "Dormitory portal, CSE campus description, Decision 508 sports complex §2.5, 2026–27.",
       "source_urls": [
         "https://dorm.vgu.edu.vn/",
+        "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c",
         "https://vgu.edu.vn/en/study-programs/bachelor/cs"
       ],
       "status": "automated_comparison"
@@ -2086,7 +2121,7 @@
       ],
       "group_id": "cse_150_admissions_contact",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Admissions enquiries, email, phone and application portal",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -2100,7 +2135,7 @@
       ],
       "group_id": "cse_151_application_steps",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Four application steps",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -2117,7 +2152,7 @@
       ],
       "group_id": "cse_152_graduation_requirements",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40, PDF pp. 5–6, Arts. 3.1 and 5.2; Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 7, Art. 9.1; Decision 40, PDF p. 6, Art. 5.2; 2024 Foundation Year regulation, §3.6",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
@@ -2132,7 +2167,7 @@
       ],
       "group_id": "cse_153_faq_summary",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Programme content, 180 ECTS and German cooperation",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/",
@@ -2146,7 +2181,7 @@
       ],
       "group_id": "cse_154_faq_english_instruction",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "English-language program description and module-specific applicability",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc",
@@ -2161,7 +2196,7 @@
       ],
       "group_id": "cse_155_faq_degree_recognition",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "CSE graduate testimonial on double degree",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/",
@@ -2175,7 +2210,7 @@
       ],
       "group_id": "cse_156_faq_credit_transfer",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "ECTS specialization programme; receiving institution confirms recognition separately",
       "source_urls": [
         "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure",
@@ -2192,7 +2227,7 @@
       ],
       "group_id": "cse_157_tuition_2025",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 12, Appendix 1, CSE row",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5",
@@ -2207,7 +2242,7 @@
       ],
       "group_id": "cse_158_tuition_payment_frequency",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 239, PDF p. 10, Art. 10.1; Decision 239, PDF p. 10, Art. 10.2",
       "source_urls": [
         "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
@@ -2222,7 +2257,7 @@
       ],
       "group_id": "cse_159_dorm_rates_2024_2025",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Section 2.1, 2024–2025 dormitory rates table and additional charges",
       "source_urls": [
         "https://dorm.vgu.edu.vn/",
@@ -2237,7 +2272,7 @@
       ],
       "group_id": "cse_160_supplement_testas",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M4 supplementary international certification table, digital and paper TestAS",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026"
@@ -2252,7 +2287,7 @@
       ],
       "group_id": "cse_161_library_hours",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Opening hours, standard weekly schedule",
       "source_urls": [
         "https://library.vgu.edu.vn/faq/",
@@ -2267,7 +2302,7 @@
       ],
       "group_id": "cse_162_canteen_budget",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Monthly living costs table, meals, approximate canteen price",
       "source_urls": [
         "https://vgu.edu.vn/en/living-costs"
@@ -2276,12 +2311,13 @@
     },
     {
       "confirmed_claim_ids": [
-        "m2_documents_upload_2026"
+        "m2_documents_upload_2026",
+        "m2_graduation_evidence_if_available"
       ],
       "group_id": "cse_163_m2_documents",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "M2 §2, application records",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "M2 §2, application records / 2026 admissions, application upload checklist",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
       ],
@@ -2294,7 +2330,7 @@
       ],
       "group_id": "cse_164_m1_registration",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M1 §1, registration and 16 May session",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -2308,7 +2344,7 @@
       ],
       "group_id": "cse_165_m5_previous_results",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M5 §3, permitted examination years",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1"
@@ -2323,7 +2359,7 @@
       ],
       "group_id": "cse_166_module_registration",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 20, PDF p. 11, Art. 11.2; Decision 20, PDF p. 11, Art. 11.3; Decision 20, PDF p. 11, Art. 11.6",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
@@ -2338,7 +2374,7 @@
       ],
       "group_id": "cse_167_thesis_extension",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40, promulgating Art. 2 and annex Art. 12, PDF pp. 1 and 8; Decision 40, PDF p. 6, Art. 8.2–3; Decision 20, PDF p. 20, Art. 23.10",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
@@ -2358,7 +2394,7 @@
       ],
       "group_id": "cse_168_contacts_routing_guide",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Admissions enquiries, CSE program contact, Career Services mailbox, Library email",
       "source_urls": [
         "https://library.vgu.edu.vn/contact/",
@@ -2384,7 +2420,7 @@
       ],
       "group_id": "cse_169_exams_registration_guide",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 20, PDF pp. 11–13, Arts. 11.2–11.6, 12.1–12.5, 13.2–13.3, 15.2",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
@@ -2408,7 +2444,7 @@
       ],
       "group_id": "cse_170_internship_thesis_guide",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 40 Arts. 6–8, 12; Decision 20 Art. 23.10; Program Structure; Internship Guide",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh",
@@ -2433,7 +2469,7 @@
       ],
       "group_id": "cse_171_degree_recognition_guide",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Degree award, partner listing, Master admission procedure, ECTS specialization credits",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/",
@@ -2458,7 +2494,7 @@
       ],
       "group_id": "cse_172_m4_sat_2026_thresholds",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Section 3b, Method 4 supplementary application thresholds (SAT, ACT, IBD, A-Level, WACE/SACE, GED, International HS, TestAS)",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
@@ -2476,15 +2512,19 @@
         "m4_alevel_conversion_rules",
         "m4_ged_component_floor",
         "m4_testas_component_floor",
-        "tuition_reduction_25_5"
+        "supplement_grad_exceptions",
+        "tuition_reduction_25_5",
+        "tuition_support_limit"
       ],
       "group_id": "cse_173_m4_scoring_rules_quota_2026",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "M1/M4/M5 scoring rules, quota table (CSE 7480101), test fees, tie-breaker, and tuition reduction policy",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
-        "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d"
+        "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026",
+        "https://vgu.edu.vn/documents/14921/13223308/CSE%2C%20SPE%2C%20AIP.pdf/42ad961a-db66-4599-96ed-764ae24c887d",
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
       ],
       "status": "automated_comparison"
     },
@@ -2503,7 +2543,7 @@
       ],
       "group_id": "cse_174_m4_sat_scholarship_tiers",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 213 Annex Arts. 3, 6–7, 9 (pp. 3, 5–7, 10) and hocbong Method 4 & 5 tables",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/hocbong",
@@ -2514,17 +2554,24 @@
     {
       "confirmed_claim_ids": [
         "cse_pre2026_final_cutoff_unpublished",
+        "final_cutoff_2024",
+        "final_cutoff_2025",
+        "final_cutoff_2026",
+        "final_tests_2026",
         "main_2026_diem_san_floors",
         "supplement_2026_m5_threshold"
       ],
       "group_id": "cse_175_historical_cutoffs_pre2026",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "09/07/2026 main-round floor table (CSE 7480101); 2026 supplementary notice §3 boundary; nhaphoc-1",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "VGU 23 Aug 2023, 17 Aug 2024, 22 Aug 2025 CSE rows, 10 Aug 2026 CSE and other-program test tables, July application floors and supplementary notice",
       "source_urls": [
-        "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
         "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026",
-        "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026"
+        "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026",
+        "https://vgu.edu.vn/news?id-bai-viet=7659695&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-trung-tuyen-bang-diem-thi-tot-nghiep-THPT-2023",
+        "https://vgu.edu.vn/news?id-bai-viet=9651621&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-chuan-trung-tuyen-phuong-thuc-xet-ket-qua-thi-tot-nghiep-THPT-2024",
+        "https://vgu.edu.vn/web/cms/new-model-university?id-bai-viet=14647078&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_Ui9vxs95kvTY&reCall=1&title=VGU-thong-bao-muc-diem-chuan-trung-tuyen-dot-mot-nam-2026",
+        "https://vgu.edu.vn/web/cms/news?id-bai-viet=12064635&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-DH-Viet-Duc-cong-bo-diem-chuan-trung-tuyen-dai-hoc-2025"
       ],
       "status": "automated_comparison"
     },
@@ -2533,6 +2580,10 @@
         "admission_2026_grad_exam_floor",
         "cse_2026_intake_quota",
         "cse_pre2026_final_cutoff_unpublished",
+        "final_cutoff_2024",
+        "final_cutoff_2025",
+        "final_cutoff_2026",
+        "final_tests_2026",
         "supplement_2026_m2_threshold",
         "supplement_2026_m4_act",
         "supplement_2026_m4_alevel",
@@ -2543,16 +2594,21 @@
         "supplement_2026_m4_paper_testas",
         "supplement_2026_m4_sat",
         "supplement_2026_m4_wace_sace",
-        "supplement_2026_m5_threshold"
+        "supplement_2026_m5_threshold",
+        "supplement_grad_exceptions",
+        "supplement_score_basis"
       ],
       "group_id": "cse_176_admissions_cutoffs_m4_guide",
       "risk": "critical",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "2026 supplementary §3a–b; nhaphoc-1 CSE quota & M4 rules; 09/07/2026 main-round cutoff boundary",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "VGU 23 Aug 2023, 17 Aug 2024, 22 Aug 2025 CSE rows, 10 Aug 2026 CSE and other-program test tables, July application floors and supplementary notice",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/nhaphoc-1",
         "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026",
-        "https://tuyensinh.vgu.edu.vn/post/tr%C6%B0%E1%BB%9Dng-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-vi%E1%BB%87t-%C4%91%E1%BB%A9c-c%C3%B4ng-b%E1%BB%91-%C4%91i%E1%BB%83m-s%C3%A0n-x%C3%A9t-tuy%E1%BB%83n-v%C3%A0o-c%C3%A1c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-%C4%91%C3%A0o-t%E1%BA%A1o-b%E1%BA%ADc-%C4%91%E1%BA%A1i-h%E1%BB%8Dc-n%C4%83m-2026"
+        "https://vgu.edu.vn/news?id-bai-viet=7659695&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-trung-tuyen-bang-diem-thi-tot-nghiep-THPT-2023",
+        "https://vgu.edu.vn/news?id-bai-viet=9651621&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-chuan-trung-tuyen-phuong-thuc-xet-ket-qua-thi-tot-nghiep-THPT-2024",
+        "https://vgu.edu.vn/web/cms/new-model-university?id-bai-viet=14647078&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_Ui9vxs95kvTY&reCall=1&title=VGU-thong-bao-muc-diem-chuan-trung-tuyen-dot-mot-nam-2026",
+        "https://vgu.edu.vn/web/cms/news?id-bai-viet=12064635&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-DH-Viet-Duc-cong-bo-diem-chuan-trung-tuyen-dai-hoc-2025"
       ],
       "status": "automated_comparison"
     },
@@ -2561,14 +2617,16 @@
         "ger_deregistration_clearance",
         "ger_program_transfer_once",
         "ger_resumption_notice_1_week",
-        "ger_suspension_max_4_semesters"
+        "ger_suspension_max_4_semesters",
+        "tuition_refund_scope"
       ],
       "group_id": "cse_177_academic_leave_transfer",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "PDF pp. 23–24 (doc pp. 22–23), Article 27, Temporary Suspension, Withdrawal of Studies and Program Transfer",
       "source_urls": [
-        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
+        "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12",
+        "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
       ],
       "status": "automated_comparison"
     },
@@ -2581,7 +2639,7 @@
       ],
       "group_id": "cse_178_transcripts_diploma_supplement",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "PDF pp. 24–26, Articles 29–31, Degree Certificate, Transcript of Records, Diploma Supplement, Loss/Duplicates, Inspection",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12"
@@ -2596,7 +2654,7 @@
       ],
       "group_id": "cse_179_graduation_clearance_checklist",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Decision 20 PDF pp. 21–22 (Arts. 25.1, 26.6–7); Decision 40 PDF pp. 6–8 (Arts. 8.4–5, 9, 12)",
       "source_urls": [
         "https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833",
@@ -2611,7 +2669,7 @@
       ],
       "group_id": "cse_180_student_id_card_replacement",
       "risk": "informational",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "PDF p. 6 (doc p. 5), §2.4 Replacement Card Fee (Notice 20/TB-ĐHVĐ)",
       "source_urls": [
         "https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4"
@@ -2626,8 +2684,8 @@
       ],
       "group_id": "cse_181_exchange_daad_wus_funding",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "hocbong DAAD Type 2 & WUS tabs; Decision 213 PDF p. 11, Annex Art. 10.1–10.2",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "VGU scholarship guidance §5, DAAD II and WUS. Decision 213 Art. 10(1–3), sponsor and Board exceptions.",
       "source_urls": [
         "https://tuyensinh.vgu.edu.vn/hocbong",
         "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db"
@@ -2641,7 +2699,7 @@
       ],
       "group_id": "cse_182_fy_academic_writing_2",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "LCFY Regulation EN Art. 9.3 (p. 12) and Annex 1 A.2 (p. 14); Moodle category 270 (60EAP004)",
       "source_urls": [
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
@@ -2652,14 +2710,18 @@
     {
       "confirmed_claim_ids": [
         "fy_60sci025_python_emphasis",
-        "moodle_60sci025_code"
+        "fy_python_language",
+        "moodle_60sci025_code",
+        "moodle_60sci026_code",
+        "programming_1_c"
       ],
       "group_id": "cse_183_fy_intro_programming",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "LCFY Regulation EN Annex 1 B (p. 17); Moodle category 270 (60SCI025)",
       "source_urls": [
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
+        "https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa",
         "https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc"
       ],
       "status": "automated_comparison"
@@ -2667,11 +2729,13 @@
     {
       "confirmed_claim_ids": [
         "fy_60sci026_survey_topics",
+        "fy_python_language",
+        "moodle_60sci025_code",
         "moodle_60sci026_code"
       ],
       "group_id": "cse_184_fy_exploring_cs",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "LCFY Regulation EN Annex 1 B (pp. 17-18); Moodle category 270 (60SCI026)",
       "source_urls": [
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
@@ -2686,7 +2750,7 @@
       ],
       "group_id": "cse_185_fy_applied_math",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "Moodle category 270 tree (60SCI003-Applied Math for Computer Science); LCFY Regulation EN p. 16 (Engineering Mathematics 2)",
       "source_urls": [
         "https://moodle.vgu.edu.vn/course/index.php?categoryid=270",
@@ -2700,7 +2764,7 @@
       ],
       "group_id": "cse_186_bus_service",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
+      "source_checked_at": "2026-12-27",
       "source_locator": "VGU bus service page (https://vgu.edu.vn/vi/bus and https://vgu.edu.vn/en/bus)",
       "source_urls": [
         "https://vgu.edu.vn/en/bus",
@@ -2714,21 +2778,24 @@
       ],
       "group_id": "cse_187_health_insurance_enrollment",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "VGU Welcome New Students guide and Academic and Student Affairs contact routing",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "ASA contact at end of tuition extension guidance",
       "source_urls": [
-        "https://portal.vgu.edu.vn/guide/welcome-new-students"
+        "https://portal.vgu.edu.vn/guide/welcome-new-students",
+        "https://vgu.edu.vn/vi/gia-han-hoc-phi"
       ],
       "status": "automated_comparison"
     },
     {
       "confirmed_claim_ids": [
-        "dorm_cancellation_portal_routing"
+        "dorm_2026_deposit_months",
+        "dorm_cancellation_portal_routing",
+        "dorm_deposit_checkout_2026"
       ],
       "group_id": "cse_188_dorm_cancellation_deposit",
       "risk": "standard",
-      "source_checked_at": "2026-12-19",
-      "source_locator": "Dormitory Information Portal (contracts and regulations); Decision 508/QĐ-ĐHVĐ §2.1 row III (2-month deposit)",
+      "source_checked_at": "2026-12-27",
+      "source_locator": "DMB portal and Decision 508 general provisions, checkout and accommodation deposit, §2.1.",
       "source_urls": [
         "https://dorm.vgu.edu.vn/",
         "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c"
@@ -2737,5 +2804,5 @@
     }
   ],
   "method": "Automated comparison of existing claim passages and metadata. No human attestation.",
-  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca"
+  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d"
 }

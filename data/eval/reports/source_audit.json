@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-27",
   "fingerprint_method": "normalized document with rendered text and table OCR",
-  "source_anchors_sha256": "6358a682ef846b18d3ed51ba18f1c8a4a2be57759a559e5c2de8bdc29061b346",
+  "source_anchors_sha256": "79473b4e88c6ff1ae25668c7af6c15666f68110d09fac6dfb78594e796b4bbe2",
   "sources": [
     {
       "changed": false,
@@ -193,16 +193,20 @@
       ],
       "extraction": "html",
       "groups": [
+        "cse_007_programming_languages",
+        "cse_008_math",
         "cse_033_purpose",
         "cse_034_german",
         "cse_036_writing",
+        "cse_141_curriculum_overview",
+        "cse_148_module_directory",
         "cse_182_fy_academic_writing_2",
         "cse_183_fy_intro_programming",
         "cse_184_fy_exploring_cs",
         "cse_185_fy_applied_math"
       ],
       "http_status": 200,
-      "sha256": "a2cc901f6c1154117455e716ebdc1dc79ee829a0510937f179f0fe2c2de1f5c4",
+      "sha256": "c52209e68fdf3a91f29d01cf6d1793907d8efebb60810d683ec9e483237e9219",
       "state": "accessible",
       "url": "https://moodle.vgu.edu.vn/course/index.php?categoryid=270"
     },
@@ -360,7 +364,6 @@
         "cse_168_contacts_routing_guide",
         "cse_172_m4_sat_2026_thresholds",
         "cse_173_m4_scoring_rules_quota_2026",
-        "cse_175_historical_cutoffs_pre2026",
         "cse_176_admissions_cutoffs_m4_guide"
       ],
       "http_status": 200,
@@ -385,6 +388,7 @@
         "cse_146_admission_deadlines_2026",
         "cse_160_supplement_testas",
         "cse_172_m4_sat_2026_thresholds",
+        "cse_173_m4_scoring_rules_quota_2026",
         "cse_175_historical_cutoffs_pre2026",
         "cse_176_admissions_cutoffs_m4_guide"
       ],
@@ -401,8 +405,7 @@
       ],
       "extraction": "html",
       "groups": [
-        "cse_175_historical_cutoffs_pre2026",
-        "cse_176_admissions_cutoffs_m4_guide"
+        "cse_175_historical_cutoffs_pre2026"
       ],
       "http_status": 200,
       "sha256": "7885222b64652b2ba2ef751cd1989841d4ac5f5898100b02ee3bd504d91c02aa",
@@ -456,12 +459,14 @@
       ],
       "extraction": "pdf",
       "groups": [
+        "cse_007_programming_languages",
         "cse_008_math",
         "cse_020_current_topics",
         "cse_026_module_credits",
         "cse_121_java_prerequisite",
         "cse_122_os_workload",
-        "cse_123_database_semester"
+        "cse_123_database_semester",
+        "cse_183_fy_intro_programming"
       ],
       "http_status": 200,
       "sha256": "80eb2d4bce6a94acc5ece3a595db540fce83fb44aace00da0b7c961f961b1387",
@@ -483,9 +488,13 @@
         "cse_009_theory",
         "cse_010_algorithms",
         "cse_011_architecture",
+        "cse_012_database",
+        "cse_013_software",
+        "cse_014_network",
         "cse_015_security",
         "cse_016_os",
-        "cse_017_realtime"
+        "cse_017_realtime",
+        "cse_018_java"
       ],
       "http_status": 200,
       "sha256": "0d4b9f4144383bf656f2aa965053b90e83b5700865e18bad892af1c3b737f385",
@@ -648,7 +657,9 @@
         "cse_120_delay_timeline",
         "cse_145_tuition_and_fees",
         "cse_157_tuition_2025",
-        "cse_158_tuition_payment_frequency"
+        "cse_158_tuition_payment_frequency",
+        "cse_173_m4_scoring_rules_quota_2026",
+        "cse_177_academic_leave_transfer"
       ],
       "http_status": 200,
       "sha256": "8b4a866c44678f123278015fe73bdccc2c5161c7d76ae6b2ea1891aa686c58ab",
@@ -710,6 +721,7 @@
       "extraction": "pdf",
       "groups": [
         "cse_098_dorm_cost",
+        "cse_149_dormitory_and_campus",
         "cse_188_dorm_cancellation_deposit"
       ],
       "http_status": 200,
@@ -920,6 +932,38 @@
     {
       "changed": false,
       "checked_anchors": [
+        "khoa học máy tính cse 7480101 a00 a01 d07 22",
+        "thpt 2023"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_175_historical_cutoffs_pre2026",
+        "cse_176_admissions_cutoffs_m4_guide"
+      ],
+      "http_status": 200,
+      "sha256": "edddc32c9a3ae96ec1d063a3e18d5917725bdb7a2a2b1991bb05054e23bd39d3",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/news?id-bai-viet=7659695&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-trung-tuyen-bang-diem-thi-tot-nghiep-THPT-2023"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "khoa học máy tính cse 7480101 a00 a01 d07 d26 22",
+        "thpt 2024"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_175_historical_cutoffs_pre2026",
+        "cse_176_admissions_cutoffs_m4_guide"
+      ],
+      "http_status": 200,
+      "sha256": "4deea3ac1e6acfd89aebe61f90c0af1ca6a80b208200b901b6606a507e1edcc1",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/news?id-bai-viet=9651621&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-chuan-trung-tuyen-phuong-thuc-xet-ket-qua-thi-tot-nghiep-THPT-2024"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
         "lịch trình xe đón sinh viên"
       ],
       "extraction": "rendered",
@@ -941,7 +985,8 @@
         "cse_117_delay_eligibility",
         "cse_118_delay_documents",
         "cse_119_delay_submission",
-        "cse_120_delay_timeline"
+        "cse_120_delay_timeline",
+        "cse_187_health_insurance_enrollment"
       ],
       "http_status": 200,
       "sha256": "e6728428a91fdef64eac9b805140de19d78953be88cfaffbbe8ef7d7d70b3555",
@@ -961,6 +1006,40 @@
       "sha256": "72b4a5f147e688b18bf94d711d80b5ce5d6066789d25addba9e38d51016e2613",
       "state": "accessible",
       "url": "https://vgu.edu.vn/vi/well-being-and-mental-health-care-services"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "khoa học máy tính 7480101 20 8 04",
+        "điểm chuẩn trúng tuyển đợt một năm 2026",
+        "sat 1361 1150"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_175_historical_cutoffs_pre2026",
+        "cse_176_admissions_cutoffs_m4_guide"
+      ],
+      "http_status": 200,
+      "sha256": "3997f93149ceb3de61b66a8e78d62c35220aa7b4abdc6b83fcd713237c2d37a2",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/web/cms/new-model-university?id-bai-viet=14647078&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_Ui9vxs95kvTY&reCall=1&title=VGU-thong-bao-muc-diem-chuan-trung-tuyen-dot-mot-nam-2026"
+    },
+    {
+      "changed": false,
+      "checked_anchors": [
+        "khoa học máy tính cse 7480101 90 21",
+        "điểm trúng tuyển",
+        "năm 2025"
+      ],
+      "extraction": "rendered",
+      "groups": [
+        "cse_175_historical_cutoffs_pre2026",
+        "cse_176_admissions_cutoffs_m4_guide"
+      ],
+      "http_status": 200,
+      "sha256": "bf171e3b17722f575d864a565f59ed956a989ec84d23a6777e2bad3b0cdb346e",
+      "state": "accessible",
+      "url": "https://vgu.edu.vn/web/cms/news?id-bai-viet=12064635&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-DH-Viet-Duc-cong-bo-diem-chuan-trung-tuyen-dai-hoc-2025"
     },
     {
       "changed": false,
@@ -1043,5 +1122,5 @@
       "url": "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen"
     }
   ],
-  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca"
+  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d"
 }

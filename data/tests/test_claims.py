@@ -40,6 +40,11 @@ class ClaimIntegrityTests(unittest.TestCase):
             (129, "if the Examination Board accepts the reason", "as soon as you provide a reason"),
             (166, "when the eligibility conditions are met", "regardless of eligibility"),
             (167, "before the deadline", "after the deadline"),
+            (175, "22 points in 2023", "20 points in 2023"),
+            (175, "22 points in 2024", "21 points in 2024"),
+            (175, "TestAS 90 and 21", "TestAS 90 and 20"),
+            (176, "M5 20 and M2 8.04", "M5 19 and M2 7.85"),
+            (188, "30 working days", "30 calendar days"),
         ]:
             with self.subTest(group=number):
                 rows = deepcopy(self.corpus)
@@ -245,7 +250,7 @@ class ClaimIntegrityTests(unittest.TestCase):
         self.assertIn("cse_176_admissions_cutoffs_m4_guide", issues_conflict["translation_claims"])
 
     def test_cross_year_intake_cutoff_swap(self):
-        # Swapping 2026 intake year with 2025 or replacing 2023-2025 unpublished boundary with 2026 supp M5 20
+        # Swapping 2026 intake year with 2025 or replacing 2023-2024 result with 2026 supp M5 20
         rows_year = deepcopy(self.corpus)
         rid_172 = "cse_172_m4_sat_2026_thresholds_en"
         rows_year[rid_172]["answer"] = rows_year[rid_172]["answer"].replace("2026", "2025")
@@ -255,9 +260,9 @@ class ClaimIntegrityTests(unittest.TestCase):
 
         rows_hist = deepcopy(self.corpus)
         rid_175 = "cse_175_historical_cutoffs_pre2026_en"
-        self.assertIn("NOT published in the verified official vgu.edu.vn corpus", rows_hist[rid_175]["answer"])
+        self.assertIn("The final CSE graduation-exam cutoff was 22 points in 2023 and 22 points in 2024, with separate English requirements", rows_hist[rid_175]["answer"])
         rows_hist[rid_175]["answer"] = rows_hist[rid_175]["answer"].replace(
-            "NOT published in the verified official vgu.edu.vn corpus",
+            "The final CSE graduation-exam cutoff was 22 points in 2023 and 22 points in 2024, with separate English requirements",
             "published as M5 20 for 2023–2025",
         )
         self.assertIn(rid_175, scoped_claim_issues(rows_hist)["claim_answer_mismatch"])

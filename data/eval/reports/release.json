@@ -1,17 +1,23 @@
 {
   "benchmark_overlaps": [],
   "canonical_hashes": {
-    "acceptance": "a033dd427ebc83528a7459e052892ab58bfc52df4c3e55f64e4fc9dcbabe8935",
-    "development": "0537a9b3d932e11cbfab455df827bd4c19b8c21d799db25f31be2581b7d05202",
-    "eval": "b722fe122efb861f69ac4550b4448a87a22e556f73ed6a286e0952f142e3f796"
+    "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
+    "development": "cc9ae2904a893e9dfe8956860b845572199ba5437f779cb6ea23fe770cc882ad",
+    "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
-  "canonical_source_anchors_sha256": "6358a682ef846b18d3ed51ba18f1c8a4a2be57759a559e5c2de8bdc29061b346",
+  "canonical_source_anchors_sha256": "79473b4e88c6ff1ae25668c7af6c15666f68110d09fac6dfb78594e796b4bbe2",
   "certified_score": null,
   "critical_order_sensitive_breakdown": {
     "native_fail_to_shuffled_pass": [],
-    "native_pass_to_shuffled_fail": []
+    "native_pass_to_shuffled_fail": [
+      "p6_boundary_058_2_vi",
+      "stress_12_vi"
+    ]
   },
-  "critical_order_sensitive_cases": [],
+  "critical_order_sensitive_cases": [
+    "p6_boundary_058_2_vi",
+    "stress_12_vi"
+  ],
   "data_readiness": false,
   "development_composition": {
     "en": {
@@ -38,7 +44,78 @@
   "end_to_end": {
     "status": "unmeasured"
   },
-  "expiring_manual_checks_within_7d": [],
+  "expiring_manual_checks_within_7d": [
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/documents/14921/10713048/20250212_53_QD-DHVD_Ve%2Bviec%2Bban%2Bhanh%2BQuy%2Bdinh%2Bve%2Bhoc%2Bbong%2Btai%2Bnang%2Bcac%2Bchuong%2Btrinh%2Bdao%2Btao%2Btrinh%2Bdo%2Bdai%2Bhoc_EN.pdf/c1aedc25-178e-4ef9-9eb3-74f216de5baf#page=3"
+    },
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db"
+    },
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c"
+    },
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/en/frequently-asked-questions-faqs-"
+    },
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/en/scholarships-for-bachelor-programs"
+    },
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs"
+    },
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/fy/other-services"
+    },
+    {
+      "days_remaining": 2,
+      "expires_on": "2026-12-29",
+      "url": "https://vgu.edu.vn/en/vgu-full-merit-scholarship-for-intake-2026"
+    },
+    {
+      "days_remaining": 3,
+      "expires_on": "2026-12-30",
+      "url": "https://vgu.edu.vn/documents/14921/10674296/TB%20Ve%20viec%20tuyen%20sinh%20dai%20hoc%20chinh%20quy%20nam%202025-VN_up%20moi1.pdf/741dbace-1995-4e77-8b38-10097dbf73e4#page=5"
+    },
+    {
+      "days_remaining": 3,
+      "expires_on": "2026-12-30",
+      "url": "https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f"
+    },
+    {
+      "days_remaining": 3,
+      "expires_on": "2026-12-30",
+      "url": "https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63"
+    },
+    {
+      "days_remaining": 3,
+      "expires_on": "2026-12-30",
+      "url": "https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure"
+    },
+    {
+      "days_remaining": 3,
+      "expires_on": "2026-12-30",
+      "url": "https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs"
+    },
+    {
+      "days_remaining": 3,
+      "expires_on": "2026-12-30",
+      "url": "https://vgu.edu.vn/vi/gia-han-hoc-phi"
+    }
+  ],
   "failed_source_urls": [],
   "frontend_passes": [
     "workflow_145_vi",
@@ -57,13 +134,13 @@
   },
   "groups": 188,
   "hashes": {
-    "acceptance": "a033dd427ebc83528a7459e052892ab58bfc52df4c3e55f64e4fc9dcbabe8935",
-    "development": "0537a9b3d932e11cbfab455df827bd4c19b8c21d799db25f31be2581b7d05202",
-    "eval": "b722fe122efb861f69ac4550b4448a87a22e556f73ed6a286e0952f142e3f796"
+    "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
+    "development": "cc9ae2904a893e9dfe8956860b845572199ba5437f779cb6ea23fe770cc882ad",
+    "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "independent_holdout": false,
   "manual_source_checks_accepted": [],
-  "monitored_source_urls_count": 53,
+  "monitored_source_urls_count": 57,
   "multi_document": {
     "acceptance": {
       "de": {
@@ -125,7 +202,7 @@
   "permutation_max_full_rate_drift": {
     "de": 0.004166666666666667,
     "en": 0.0070028011204481795,
-    "vi": 0.006839945280437756
+    "vi": 0.005471956224350205
   },
   "quality_issues": {},
   "retrieval_targets_met": {
@@ -148,14 +225,14 @@
     "scheduling": 5.0,
     "scoring_integrity": 4.0,
     "source_monitoring": 5.0,
-    "stability": 3,
+    "stability": 0,
     "structure": 15,
     "student_workflows": 7.0,
     "translation_assurance": 0
   },
-  "rubric_evidence_score": 76.0,
+  "rubric_evidence_score": 73.0,
   "rubric_version": 2,
-  "source_anchors_sha256": "6358a682ef846b18d3ed51ba18f1c8a4a2be57759a559e5c2de8bdc29061b346",
+  "source_anchors_sha256": "79473b4e88c6ff1ae25668c7af6c15666f68110d09fac6dfb78594e796b4bbe2",
   "source_audit_matches_workbook": true,
   "source_review_coverage": {
     "inconsistent_groups": [],
@@ -334,7 +411,6 @@
         "coverage_141_de",
         "coverage_148_en",
         "coverage_148_vi",
-        "coverage_149_en",
         "coverage_154_en",
         "dev_120_de",
         "dev_23_vi",
@@ -397,7 +473,6 @@
         "p4_combine_09_vi",
         "p4_combine_12_vi",
         "p5_boundary_039_3_vi",
-        "p5_boundary_049_3_vi",
         "p5_boundary_052_3_vi",
         "p5_combine_01_en",
         "p5_combine_01_vi",
@@ -470,12 +545,12 @@
           0.84274
         ],
         "en": [
-          0.91209,
-          0.94988
+          0.91375,
+          0.95116
         ],
         "vi": [
-          0.82332,
-          0.87684
+          0.8249,
+          0.8782
         ]
       },
       "languages": {
@@ -502,25 +577,25 @@
           "unanswerable_adjacent_topic_at_1": 0
         },
         "en": {
-          "all_spans_at_6": 633,
+          "all_spans_at_6": 632,
           "answerable": 676,
-          "answerable_critical_negative_at_1": 2,
-          "any_at_1": 501,
+          "answerable_critical_negative_at_1": 1,
+          "any_at_1": 507,
           "any_at_3": 607,
-          "any_at_6": 637,
+          "any_at_6": 638,
           "any_span_at_6": 642,
           "cases": 755,
           "critical_answerable": 438,
           "critical_full_at_6": 423,
-          "critical_negative_at_1": 4,
-          "full_at_1": 458,
+          "critical_negative_at_1": 3,
+          "full_at_1": 465,
           "full_at_3": 591,
-          "full_at_6": 631,
-          "hard_negative_at_1": 4,
-          "hard_negative_at_6": 304,
+          "full_at_6": 632,
+          "hard_negative_at_1": 3,
+          "hard_negative_at_6": 301,
           "language_mismatches": 0,
           "single_fact": 607,
-          "single_fact_at_1": 446,
+          "single_fact_at_1": 452,
           "unanswerable": 79,
           "unanswerable_adjacent_topic_at_1": 2,
           "unanswerable_with_results": 79
@@ -529,22 +604,22 @@
           "all_spans_at_6": 577,
           "answerable": 676,
           "answerable_critical_negative_at_1": 0,
-          "any_at_1": 427,
-          "any_at_3": 542,
-          "any_at_6": 588,
+          "any_at_1": 425,
+          "any_at_3": 541,
+          "any_at_6": 589,
           "any_span_at_6": 593,
           "cases": 755,
           "critical_answerable": 438,
-          "critical_full_at_6": 393,
+          "critical_full_at_6": 394,
           "critical_negative_at_1": 2,
-          "full_at_1": 390,
-          "full_at_3": 520,
-          "full_at_6": 576,
+          "full_at_1": 388,
+          "full_at_3": 518,
+          "full_at_6": 577,
           "hard_negative_at_1": 2,
-          "hard_negative_at_6": 232,
+          "hard_negative_at_6": 230,
           "language_mismatches": 0,
           "single_fact": 607,
-          "single_fact_at_1": 375,
+          "single_fact_at_1": 373,
           "unanswerable": 79,
           "unanswerable_adjacent_topic_at_1": 2,
           "unanswerable_with_results": 79
@@ -640,7 +715,7 @@
           "full_at_3": 26,
           "full_at_6": 30,
           "hard_negative_at_1": 3,
-          "hard_negative_at_6": 8,
+          "hard_negative_at_6": 9,
           "language_mismatches": 0,
           "single_fact": 29,
           "single_fact_at_1": 21,
@@ -653,5 +728,5 @@
   },
   "unanchored_accessible_urls": [],
   "unresolved_critical_source_urls": [],
-  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca"
+  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d"
 }

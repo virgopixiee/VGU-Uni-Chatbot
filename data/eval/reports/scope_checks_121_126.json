@@ -1,6 +1,6 @@
 {
-  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca",
-  "pages_json_canonical_sha256": "dbabc1797ddb715b2cc4af3a9aeb60718c95f7ab3488b5e7eb81276a7af617c0",
+  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d",
+  "pages_json_canonical_sha256": "873ca0f6ca56e6f0fad6b0d4e6f1dd2be023f52a4e58e65dd774977d1b496453",
   "model_id": "offline_retrieval_only",
   "total": 6,
   "passed_count": 6,
@@ -39,8 +39,8 @@
           "group_id": "cse_034_german",
           "doc_id": "cse_034_german_en",
           "title": "Does the English-medium CSE Foundation Year (FY) include German language preparation in the first year?",
-          "score": 5.6339,
-          "excerpt": "Does the English-medium CSE Foundation Year (FY) include German language preparation in the first year?\nFY includes German-language preparation starting at beginner level A1.1 (German 1, 60GER001), although when you start and your schedule depend on your English placement group. Under LCFY Article 6.2, students with IELTS 6.0+ start German in FY instead of IELTS, and four German courses (German 1 A1.1 through German 4 A2.2) must be completed by the end of the third academic year of Bachelor studies rather than all four inside FY.\nTopic: foundation year"
+          "score": 6.0119,
+          "excerpt": "Does the English-medium CSE Foundation Year (FY) include German language preparation in the first year?\nFY includes German-language preparation starting at beginner level A1.1 (German 1, 60GER001), although when you start and your schedule depend on your English placement group. In the Foundation Year (FY), under LCFY Article 6.2, official IELTS 6.0 or equivalent TOEFL lets you begin German instead of further IELTS classes. Complete German 1–4 through A2.2 by the third bachelor year, excluding FY. A qualifying certificate can exempt you from classes and exams. Proof of an external course alone may waive classes but still require exams. Ask LCFY to check your certificate.\nTopic: foundation year"
         },
         {
           "rank": 3,
@@ -56,7 +56,7 @@
           "doc_id": "cse_020_current_topics_en",
           "title": "Does Current Topics cover the same material every year in the CSE program at VGU?",
           "score": 4.2559,
-          "excerpt": "Does Current Topics cover the same material every year in the CSE program at VGU?\nNot entirely. Current Topics can change from year to year depending on the lecturers involved.\nTopic: curriculum"
+          "excerpt": "Does Current Topics cover the same material every year in the CSE program at VGU?\nNot entirely. Current Topics can change from year to year depending on the lecturers involved. In the 2022 handbook, you explore a recent computing topic through a group project and seminar. Check the current outline for the topic.\nTopic: curriculum"
         },
         {
           "rank": 5,
@@ -106,7 +106,7 @@
           "doc_id": "cse_033_purpose_vi",
           "title": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?",
           "score": 8.7136,
-          "excerpt": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?\nFY giúp bạn chuẩn bị tiếng Anh học thuật, ôn toán và khoa học, đồng thời làm quen với kỹ năng học tập và phần mềm trước khi vào chuyên ngành. Tài liệu Năm đại cương và Moodle ghi nhận các môn kỹ thuật ví dụ liên quan đến CSE như Nhập môn lập trình (Introduction to Programming, 60SCI025) và Khám phá khoa học máy tính (Exploring Computer Science, 60SCI026) cùng ôn tập toán/khoa học, chứ không phải một danh sách cố định chung cho mọi khóa. Hãy xem kế hoạch học tập của khóa bạn; thực tập và khóa luận tốt nghiệp thuộc các năm chuyên ngành sau. Các ví dụ không bao quát mọi niên khóa. Thiếu bài giảng không đồng nghĩa với được miễn học.\nTopic: foundation year"
+          "excerpt": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?\nFY giúp bạn chuẩn bị tiếng Anh học thuật, ôn toán và khoa học, đồng thời làm quen với kỹ năng học tập và phần mềm trước khi vào chuyên ngành. Tài liệu Năm đại cương và Moodle ghi nhận các môn kỹ thuật ví dụ liên quan đến CSE như Nhập môn lập trình (Introduction to Programming, 60SCI025) và Khám phá khoa học máy tính (Exploring Computer Science, 60SCI026) cùng ôn tập toán/khoa học, chứ không phải một danh sách cố định chung cho mọi khóa. Hãy xem kế hoạch học tập của khóa bạn; thực tập và khóa luận tốt nghiệp thuộc các năm chuyên ngành sau. Các ví dụ không bao quát mọi niên khóa. Thiếu bài giảng không đồng nghĩa với được miễn học. Môn học và thời gian học có thể thay đổi theo khóa và năm học. Thiếu tài liệu không có nghĩa là môn tự chọn. Hãy xem thời khóa biểu hiện hành.\nTopic: foundation year"
         },
         {
           "rank": 2,
@@ -114,7 +114,7 @@
           "doc_id": "cse_020_current_topics_vi",
           "title": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?",
           "score": 8.3974,
-          "excerpt": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?\nKhông cố định hoàn toàn. Nội dung Current Topics có thể thay đổi theo từng năm và giảng viên phụ trách.\nTopic: curriculum"
+          "excerpt": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?\nKhông cố định hoàn toàn. Nội dung Current Topics có thể thay đổi theo từng năm và giảng viên phụ trách. Theo sổ tay học phần năm 2022, bạn tìm hiểu một chủ đề mới trong tin học qua dự án nhóm và hội thảo. Hãy xem đề cương hiện hành để biết chủ đề cụ thể.\nTopic: curriculum"
         },
         {
           "rank": 3,
@@ -130,7 +130,7 @@
           "doc_id": "cse_059_fixed_vi",
           "title": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?",
           "score": 7.8974,
-          "excerpt": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?\nTrang giới thiệu chương trình CSE (bản EN) ghi rõ: với khóa tuyển 2025, học phí đóng theo từng học kỳ và mức phí mỗi kỳ không đổi trong thời gian đào tạo tiêu chuẩn của khóa. Quyết định 239/QĐ-ĐHVĐ (Phụ lục 1) quy định riêng biểu phí cho khóa tuyển CSE 2026 (43.700.000 VND cho sinh viên Việt Nam và 65.550.000 VND cho diện quốc tế mỗi học kỳ). Không áp dụng mức phí hay quy tắc giữ nguyên của khóa 2025 cho khóa 2026, năm 2027 hoặc các học kỳ kéo dài ngoài thời gian chuẩn.\nTopic: tuition\nApplies to: 2025"
+          "excerpt": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?\nTrang giới thiệu chương trình CSE (bản EN) ghi rõ: với khóa tuyển 2025, học phí đóng theo từng học kỳ và mức phí mỗi kỳ không đổi trong thời gian đào tạo tiêu chuẩn của khóa. Quyết định 239/QĐ-ĐHVĐ (Phụ lục 1) quy định riêng biểu phí cho khóa tuyển CSE 2026 (43.700.000 VND cho sinh viên Việt Nam và 65.550.000 VND cho diện quốc tế mỗi học kỳ). Không áp dụng mức phí hay quy tắc giữ nguyên của khóa 2025 cho khóa 2026, năm 2027 hoặc các học kỳ kéo dài ngoài thời gian chuẩn. Theo điều khoản chuyển giao của Quyết định 239, nếu chuyển sang khóa sau, bạn áp dụng mức học phí của khóa mới.\nTopic: tuition\nApplies to: 2025"
         },
         {
           "rank": 5,
@@ -166,32 +166,40 @@
         "cse_148_module_directory"
       ],
       "ranked_groups": [
-        "cse_034_german",
+        "cse_158_tuition_payment_frequency",
         "cse_020_current_topics",
+        "cse_034_german",
         "cse_040_deadline",
         "cse_061_full_program",
-        "cse_158_tuition_payment_frequency",
         "cse_033_purpose"
       ],
       "retrieved_excerpts": [
         {
           "rank": 1,
-          "group_id": "cse_034_german",
-          "doc_id": "cse_034_german_en",
-          "title": "Does the English-medium CSE Foundation Year (FY) include German language preparation in the first year?",
-          "score": 3.9487,
-          "excerpt": "Does the English-medium CSE Foundation Year (FY) include German language preparation in the first year?\nFY includes German-language preparation starting at beginner level A1.1 (German 1, 60GER001), although when you start and your schedule depend on your English placement group. Under LCFY Article 6.2, students with IELTS 6.0+ start German in FY instead of IELTS, and four German courses (German 1 A1.1 through German 4 A2.2) must be completed by the end of the third academic year of Bachelor studies rather than all four inside FY.\nTopic: foundation year"
+          "group_id": "cse_158_tuition_payment_frequency",
+          "doc_id": "cse_158_tuition_payment_frequency_en",
+          "title": "Is CSE tuition paid every semester rather than upfront for the whole program?",
+          "score": 4.2649,
+          "excerpt": "Is CSE tuition paid every semester rather than upfront for the whole program?\nTuition is paid each semester. Check the VGU fee notice for the applicable due date and any separate charges. Decision 239 sets payment before February 28 for the summer semester and before August 31 for the winter semester. Paying by semester means you do not pay tuition upfront for the whole four-year CSE program.\nTopic: tuition"
         },
         {
           "rank": 2,
           "group_id": "cse_020_current_topics",
           "doc_id": "cse_020_current_topics_en",
           "title": "Does Current Topics cover the same material every year in the CSE program at VGU?",
-          "score": 3.6325,
-          "excerpt": "Does Current Topics cover the same material every year in the CSE program at VGU?\nNot entirely. Current Topics can change from year to year depending on the lecturers involved.\nTopic: curriculum"
+          "score": 3.9487,
+          "excerpt": "Does Current Topics cover the same material every year in the CSE program at VGU?\nNot entirely. Current Topics can change from year to year depending on the lecturers involved. In the 2022 handbook, you explore a recent computing topic through a group project and seminar. Check the current outline for the topic.\nTopic: curriculum"
         },
         {
           "rank": 3,
+          "group_id": "cse_034_german",
+          "doc_id": "cse_034_german_en",
+          "title": "Does the English-medium CSE Foundation Year (FY) include German language preparation in the first year?",
+          "score": 3.9487,
+          "excerpt": "Does the English-medium CSE Foundation Year (FY) include German language preparation in the first year?\nFY includes German-language preparation starting at beginner level A1.1 (German 1, 60GER001), although when you start and your schedule depend on your English placement group. In the Foundation Year (FY), under LCFY Article 6.2, official IELTS 6.0 or equivalent TOEFL lets you begin German instead of further IELTS classes. Complete German 1–4 through A2.2 by the third bachelor year, excluding FY. A qualifying certificate can exempt you from classes and exams. Proof of an external course alone may waive classes but still require exams. Ask LCFY to check your certificate.\nTopic: foundation year"
+        },
+        {
+          "rank": 4,
           "group_id": "cse_040_deadline",
           "doc_id": "cse_040_deadline_en",
           "title": "How do I confirm my cohort’s IELTS submission deadline for Foundation Year?",
@@ -199,20 +207,12 @@
           "excerpt": "How do I confirm my cohort’s IELTS submission deadline for Foundation Year?\n2024 Foundation Year regulation — Ask LCFY for your cohort's deadline. The public document gives different August dates and allows adjustments, so a single deadline cannot be confirmed here.\nTopic: foundation year\nApplies to: 2024\nNote: Confirm your cohort’s applicable deadline with LCFY."
         },
         {
-          "rank": 4,
+          "rank": 5,
           "group_id": "cse_061_full_program",
           "doc_id": "cse_061_full_program_en",
           "title": "What is the estimated eight-semester (four-year) 2026 CSE tuition for Vietnamese students?",
           "score": 3.6325,
           "excerpt": "What is the estimated eight-semester (four-year) 2026 CSE tuition for Vietnamese students?\nEstimate. For a Vietnamese student in intake 2026, over eight semesters, estimated tuition is VND 349,600,000 (8 × 43,700,000) before scholarships. This excludes living expenses, exchange costs and other charges.\nTopic: tuition\nApplies to: 2026"
-        },
-        {
-          "rank": 5,
-          "group_id": "cse_158_tuition_payment_frequency",
-          "doc_id": "cse_158_tuition_payment_frequency_en",
-          "title": "Is CSE tuition paid every semester rather than upfront for the whole program?",
-          "score": 3.6325,
-          "excerpt": "Is CSE tuition paid every semester rather than upfront for the whole program?\nTuition is paid each semester. Check the VGU fee notice for the applicable due date and any separate charges. Decision 239 sets payment before February 28 for the summer semester and before August 31 for the winter semester. Paying by semester does not bundle separate charges onto the same invoice or require paying the whole program at once.\nTopic: tuition"
         },
         {
           "rank": 6,
@@ -262,7 +262,7 @@
           "doc_id": "cse_020_current_topics_vi",
           "title": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?",
           "score": 9.75,
-          "excerpt": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?\nKhông cố định hoàn toàn. Nội dung Current Topics có thể thay đổi theo từng năm và giảng viên phụ trách.\nTopic: curriculum"
+          "excerpt": "Môn Current Topics có học giống nhau mỗi năm không trong chương trình CSE tại VGU?\nKhông cố định hoàn toàn. Nội dung Current Topics có thể thay đổi theo từng năm và giảng viên phụ trách. Theo sổ tay học phần năm 2022, bạn tìm hiểu một chủ đề mới trong tin học qua dự án nhóm và hội thảo. Hãy xem đề cương hiện hành để biết chủ đề cụ thể.\nTopic: curriculum"
         },
         {
           "rank": 3,
@@ -278,7 +278,7 @@
           "doc_id": "cse_034_german_vi",
           "title": "Năm FY có học tiếng Đức không trong chương trình CSE tại VGU?",
           "score": 8.5,
-          "excerpt": "Năm FY có học tiếng Đức không trong chương trình CSE tại VGU?\nFY có mục tiêu xây dựng nền tảng tiếng Đức bắt đầu từ trình độ sơ cấp A1.1 (German 1, 60GER001), nhưng thời điểm bắt đầu và thời khóa biểu cụ thể phụ thuộc nhóm tiếng Anh xếp lớp. Theo Điều 6.2 Quy chế Năm đại cương, sinh viên đạt IELTS 6,0 trở lên học tiếng Đức trong FY thay cho IELTS, và bốn học phần tiếng Đức bắt buộc (German 1 A1.1 đến German 4 A2.2) phải hoàn thành muộn nhất vào năm thứ ba bậc Cử nhân chứ không bắt buộc học hết cả bốn môn ngay trong năm FY.\nTopic: foundation year"
+          "excerpt": "Năm FY có học tiếng Đức không trong chương trình CSE tại VGU?\nFY có mục tiêu xây dựng nền tảng tiếng Đức bắt đầu từ trình độ sơ cấp A1.1 (German 1, 60GER001), nhưng thời điểm bắt đầu và thời khóa biểu cụ thể phụ thuộc nhóm tiếng Anh xếp lớp. Theo Điều 6.2 Quy chế Năm đại cương, sinh viên CSE có thể học tiếng Đức trong năm dự bị (FY). Cụ thể, khi có IELTS chính thức từ 6,0 hoặc TOEFL tương đương, bạn có thể bắt đầu học tiếng Đức thay vì tiếp tục học IELTS. Cần hoàn thành German 1–4 đến A2.2 chậm nhất vào năm cử nhân thứ ba, không tính FY. Chứng chỉ đạt yêu cầu có thể giúp bạn được miễn cả học và thi. Giấy hoàn thành khóa học bên ngoài có thể chỉ giúp miễn học, vẫn phải thi. Hãy nhờ LCFY kiểm tra chứng chỉ.\nTopic: foundation year"
         },
         {
           "rank": 5,
@@ -286,7 +286,7 @@
           "doc_id": "cse_059_fixed_vi",
           "title": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?",
           "score": 8.0,
-          "excerpt": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?\nTrang giới thiệu chương trình CSE (bản EN) ghi rõ: với khóa tuyển 2025, học phí đóng theo từng học kỳ và mức phí mỗi kỳ không đổi trong thời gian đào tạo tiêu chuẩn của khóa. Quyết định 239/QĐ-ĐHVĐ (Phụ lục 1) quy định riêng biểu phí cho khóa tuyển CSE 2026 (43.700.000 VND cho sinh viên Việt Nam và 65.550.000 VND cho diện quốc tế mỗi học kỳ). Không áp dụng mức phí hay quy tắc giữ nguyên của khóa 2025 cho khóa 2026, năm 2027 hoặc các học kỳ kéo dài ngoài thời gian chuẩn.\nTopic: tuition\nApplies to: 2025"
+          "excerpt": "Học phí CSE mỗi kỳ của khóa 2025 có giữ nguyên cố định trong thời gian đào tạo chuẩn (và có áp dụng cho khóa 2026 không)?\nTrang giới thiệu chương trình CSE (bản EN) ghi rõ: với khóa tuyển 2025, học phí đóng theo từng học kỳ và mức phí mỗi kỳ không đổi trong thời gian đào tạo tiêu chuẩn của khóa. Quyết định 239/QĐ-ĐHVĐ (Phụ lục 1) quy định riêng biểu phí cho khóa tuyển CSE 2026 (43.700.000 VND cho sinh viên Việt Nam và 65.550.000 VND cho diện quốc tế mỗi học kỳ). Không áp dụng mức phí hay quy tắc giữ nguyên của khóa 2025 cho khóa 2026, năm 2027 hoặc các học kỳ kéo dài ngoài thời gian chuẩn. Theo điều khoản chuyển giao của Quyết định 239, nếu chuyển sang khóa sau, bạn áp dụng mức học phí của khóa mới.\nTopic: tuition\nApplies to: 2025"
         },
         {
           "rank": 6,
@@ -335,7 +335,7 @@
           "doc_id": "cse_181_exchange_daad_wus_funding_en",
           "title": "What exchange and hardship funding do DAAD Type 2 and WUS (HMWEVL) offer at VGU, and can they be combined with a VGU Talent Scholarship (Decision 213 Article 10)?",
           "score": 4.4142,
-          "excerpt": "What exchange and hardship funding do DAAD Type 2 and WUS (HMWEVL) offer at VGU, and can they be combined with a VGU Talent Scholarship (Decision 213 Article 10)?\nOn VGU's scholarship page (listed as reference information subject to annual change), DAAD Type 2 (exchange semester in Germany) covers airfare (about 775 EUR) plus 650 EUR/month for Bachelor students for 6–12 months, capped at 20% of students in eligible programs, requiring academic achievement, German skills, extracurricular activities, and a valid IELTS 6.0 certificate (within 2 years of the test date). The WUS scholarship (funded by HMWEVL) grants 1,000 EUR/student across 18 awards for Year 2–4 Bachelor students based on financial need and academic achievement. Under Decision 213/QĐ-ĐHVĐ Article 10 (p. 11), a VGU Talent Scholarship CAN be combined with DAAD Type 2 (study in Germany), but CANNOT be combined in the same academic year with DAAD Type 1 (Sur place), WUS, or corporate scholarships.\nTopic: scholarship\nNote: VGU's scholarship page lists DAAD Type 2 and WUS stipend/quota figures as reference only (subject to annual change); verify each year's call via ASA email."
+          "excerpt": "What exchange and hardship funding do DAAD Type 2 and WUS (HMWEVL) offer at VGU, and can they be combined with a VGU Talent Scholarship (Decision 213 Article 10)?\nOn VGU's scholarship page (listed as reference information subject to annual change), DAAD Type 2 (exchange semester in Germany) covers airfare (about 775 EUR) plus 650 EUR/month for Bachelor students for 6–12 months, capped at 20% of students in eligible programs, requiring academic achievement, German skills, extracurricular activities, and a valid IELTS 6.0 certificate (within 2 years of the test date). The WUS scholarship (funded by HMWEVL) grants 1,000 EUR/student across 18 awards for Year 2–4 Bachelor students based on financial need and academic achievement. Under Decision 213/QĐ-ĐHVĐ Article 10 (p. 11), a VGU Talent Scholarship normally CAN be combined with DAAD Type 2 (study in Germany), but CANNOT be combined in the same academic year with DAAD Type 1 (Sur place), WUS. Both programs’ rules must be met. Sponsor permission or an exceptional Presidential Board decision for benefits beyond tuition can change the restriction. VGU’s guidance also lists corporate awards, which Article 10(1) does not name. Confirm with ASA before combining awards.\nTopic: scholarship\nNote: VGU's scholarship page lists DAAD Type 2 and WUS stipend/quota figures as reference only (subject to annual change); verify each year's call via ASA email."
         },
         {
           "rank": 3,
@@ -367,7 +367,7 @@
           "doc_id": "cse_017_realtime_en",
           "title": "Are real-time systems included in the CSE program at VGU?",
           "score": 3.7071,
-          "excerpt": "Are real-time systems included in the CSE program at VGU?\nYes. Realtime Systems is listed in the program.\nTopic: curriculum"
+          "excerpt": "Are real-time systems included in the CSE program at VGU?\nYes. Realtime Systems is listed in the program. The handbook describes how you’ll schedule tasks with timing constraints and integrate sensors and actuators.\nTopic: curriculum"
         }
       ],
       "offline_scope_completeness_pass": true,
@@ -390,9 +390,9 @@
         "cse_033_purpose",
         "cse_021_elective_list",
         "cse_090_general_lab",
-        "cse_066_academic",
         "cse_142_entry_requirements",
-        "cse_148_module_directory"
+        "cse_148_module_directory",
+        "cse_066_academic"
       ],
       "retrieved_excerpts": [
         {
@@ -401,7 +401,7 @@
           "doc_id": "cse_033_purpose_vi",
           "title": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?",
           "score": 13.2136,
-          "excerpt": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?\nFY giúp bạn chuẩn bị tiếng Anh học thuật, ôn toán và khoa học, đồng thời làm quen với kỹ năng học tập và phần mềm trước khi vào chuyên ngành. Tài liệu Năm đại cương và Moodle ghi nhận các môn kỹ thuật ví dụ liên quan đến CSE như Nhập môn lập trình (Introduction to Programming, 60SCI025) và Khám phá khoa học máy tính (Exploring Computer Science, 60SCI026) cùng ôn tập toán/khoa học, chứ không phải một danh sách cố định chung cho mọi khóa. Hãy xem kế hoạch học tập của khóa bạn; thực tập và khóa luận tốt nghiệp thuộc các năm chuyên ngành sau. Các ví dụ không bao quát mọi niên khóa. Thiếu bài giảng không đồng nghĩa với được miễn học.\nTopic: foundation year"
+          "excerpt": "Năm nhất CSE ở VGU gồm những môn nào ngoài ngoại ngữ và chuẩn bị gì cho chuyên ngành?\nFY giúp bạn chuẩn bị tiếng Anh học thuật, ôn toán và khoa học, đồng thời làm quen với kỹ năng học tập và phần mềm trước khi vào chuyên ngành. Tài liệu Năm đại cương và Moodle ghi nhận các môn kỹ thuật ví dụ liên quan đến CSE như Nhập môn lập trình (Introduction to Programming, 60SCI025) và Khám phá khoa học máy tính (Exploring Computer Science, 60SCI026) cùng ôn tập toán/khoa học, chứ không phải một danh sách cố định chung cho mọi khóa. Hãy xem kế hoạch học tập của khóa bạn; thực tập và khóa luận tốt nghiệp thuộc các năm chuyên ngành sau. Các ví dụ không bao quát mọi niên khóa. Thiếu bài giảng không đồng nghĩa với được miễn học. Môn học và thời gian học có thể thay đổi theo khóa và năm học. Thiếu tài liệu không có nghĩa là môn tự chọn. Hãy xem thời khóa biểu hiện hành.\nTopic: foundation year"
         },
         {
           "rank": 2,
@@ -421,27 +421,27 @@
         },
         {
           "rank": 4,
+          "group_id": "cse_142_entry_requirements",
+          "doc_id": "cse_142_entry_requirements_vi",
+          "title": "Điều kiện đầu vào học thuật, 5 phương thức tuyển sinh VGU (M1–M5, xét học bạ, thi THPT) và tiếng Anh (IELTS, V-ETEST, miễn tiếng Anh) ngành CSE năm 2026 là gì?",
+          "score": 6.6106,
+          "excerpt": "Điều kiện đầu vào học thuật, 5 phương thức tuyển sinh VGU (M1–M5, xét học bạ, thi THPT) và tiếng Anh (IELTS, V-ETEST, miễn tiếng Anh) ngành CSE năm 2026 là gì?\nTuyển sinh CSE năm 2026\nVGU công bố 5 phương thức: M1 TestAS; M2 học bạ THPT; M3 tuyển thẳng; M4 chứng chỉ hoặc bằng THPT quốc tế; M5 kết quả thi tốt nghiệp THPT.\nRiêng đợt bổ sung 2026, mức nhận hồ sơ ngành CSE là 20 điểm M5 và 8,04 điểm M2. Đạt ngưỡng nhận hồ sơ không đồng nghĩa với trúng tuyển.\nTrong đợt bổ sung, TestAS thuộc M4: 75 điểm bài thi trên máy tính hoặc 90 điểm bài thi viết. Không áp dụng các ngưỡng này như một điểm chuẩn chung cho M1.\nĐiều kiện tiếng Anh: IELTS Academic từ 5,0 còn hiệu lực hoặc tương đương; hoặc V-ETEST ít nhất 75/100; hoặc điểm trung bình tiếng Anh ba năm THPT từ 8,0/10 (chỉ M2 và M5).\nDiện miễn: thí sinh từ quốc gia đủ điều kiện theo phụ lục của VGU; hoặc tốt nghiệp chương trình THPT quốc tế giảng dạy và kiểm tra hoàn toàn bằng tiếng Anh, có xác nhận của trường. Môn tiếng Anh học bạ (8,0/10) chỉ dùng cho M2 và M5, không áp dụng cho M1; chứng chỉ tiếng Anh phải còn hiệu lực khi nộp hồ sơ 2026. Trong đợt này, M2 dùng điểm tổng hợp sáu môn đã gồm điểm cộng, không phải điểm trung bình chung. M5 đã gồm điểm ưu tiên.\nTopic: admission\nApplies to: 2026"
+        },
+        {
+          "rank": 5,
+          "group_id": "cse_148_module_directory",
+          "doc_id": "cse_148_module_directory_vi",
+          "title": "Sinh viên CSE học gì trong bốn năm?",
+          "score": 6.6106,
+          "excerpt": "Sinh viên CSE học gì trong bốn năm?\nCấu trúc CSE gồm Năm đại cương và sáu học kỳ chuyên ngành, tổng 180 ECTS chuyên ngành. Ở Năm đại cương, tài liệu LCFY/Moodle ghi nhận Nhập môn lập trình (60SCI025, chú trọng Python) và Khám phá khoa học máy tính (60SCI026), còn trang tổng quan CSE nhắc đến lập trình cơ bản (như C và C++) và toán cơ sở; cơ sở dữ liệu, kỹ thuật phần mềm, mạng và Java ở năm hai; các chủ đề chuyên sâu, dự án, thực tập và khóa luận ở năm ba và năm bốn. Xem kế hoạch học tập và sổ tay học phần của khóa để biết học kỳ và môn chính xác. Mốc thời gian chỉ để tham khảo, tùy khóa, tùy niên học. Các mốc trên theo trang tuyển sinh. Ví dụ năm đầu chưa đầy đủ. Hãy kiểm tra học kỳ của Java, cơ sở dữ liệu và mạng trong kế hoạch của khóa bạn.\nTopic: curriculum"
+        },
+        {
+          "rank": 6,
           "group_id": "cse_066_academic",
           "doc_id": "cse_066_academic_vi",
           "title": "Ngoài chứng chỉ Anh ngữ, những diện thành tích học thuật nào (TestAS, giải học sinh giỏi) được xét học bổng Full Merit khóa 2026?",
           "score": 6.3091,
           "excerpt": "Ngoài chứng chỉ Anh ngữ, những diện thành tích học thuật nào (TestAS, giải học sinh giỏi) được xét học bổng Full Merit khóa 2026?\nTuyển sinh 2026 — Bạn cần thuộc một trong các diện được quy định: đạt mức học bổng 100% qua TestAS, có giải thưởng trong các kỳ thi được chấp nhận, hoặc có điểm chứng chỉ học thuật quốc tế đủ mức học bổng 100%.\nTopic: scholarship\nApplies to: 2026"
-        },
-        {
-          "rank": 5,
-          "group_id": "cse_142_entry_requirements",
-          "doc_id": "cse_142_entry_requirements_vi",
-          "title": "Điều kiện đầu vào học thuật, 5 phương thức tuyển sinh VGU (M1–M5, xét học bạ, thi THPT) và tiếng Anh (IELTS, V-ETEST, miễn tiếng Anh) ngành CSE năm 2026 là gì?",
-          "score": 6.3091,
-          "excerpt": "Điều kiện đầu vào học thuật, 5 phương thức tuyển sinh VGU (M1–M5, xét học bạ, thi THPT) và tiếng Anh (IELTS, V-ETEST, miễn tiếng Anh) ngành CSE năm 2026 là gì?\nTuyển sinh CSE năm 2026\nVGU công bố 5 phương thức: M1 TestAS; M2 học bạ THPT; M3 tuyển thẳng; M4 chứng chỉ hoặc bằng THPT quốc tế; M5 kết quả thi tốt nghiệp THPT.\nRiêng đợt bổ sung 2026, mức nhận hồ sơ ngành CSE là 20 điểm M5 và 8,04 điểm M2. Đạt ngưỡng nhận hồ sơ không đồng nghĩa với trúng tuyển.\nTrong đợt bổ sung, TestAS thuộc M4: 75 điểm bài thi trên máy tính hoặc 90 điểm bài thi viết. Không áp dụng các ngưỡng này như một điểm chuẩn chung cho M1.\nĐiều kiện tiếng Anh: IELTS Academic từ 5,0 còn hiệu lực hoặc tương đương; hoặc V-ETEST ít nhất 75/100; hoặc điểm trung bình tiếng Anh ba năm THPT từ 8,0/10 (chỉ M2 và M5).\nDiện miễn: thí sinh từ quốc gia đủ điều kiện theo phụ lục của VGU; hoặc tốt nghiệp chương trình THPT quốc tế giảng dạy và kiểm tra hoàn toàn bằng tiếng Anh, có xác nhận của trường. Môn tiếng Anh học bạ (8,0/10) chỉ dùng cho M2 và M5, không áp dụng cho M1; chứng chỉ tiếng Anh phải còn hiệu lực khi nộp hồ sơ 2026.\nTopic: admission\nApplies to: 2026"
-        },
-        {
-          "rank": 6,
-          "group_id": "cse_148_module_directory",
-          "doc_id": "cse_148_module_directory_vi",
-          "title": "Sinh viên CSE học gì trong bốn năm?",
-          "score": 6.3091,
-          "excerpt": "Sinh viên CSE học gì trong bốn năm?\nCấu trúc CSE gồm Năm đại cương và sáu học kỳ chuyên ngành, tổng 180 ECTS chuyên ngành. Ở Năm đại cương, tài liệu LCFY/Moodle ghi nhận Nhập môn lập trình (60SCI025, chú trọng Python) và Khám phá khoa học máy tính (60SCI026), còn trang tổng quan CSE nhắc đến lập trình cơ bản (như C và C++) và toán cơ sở; cơ sở dữ liệu, kỹ thuật phần mềm, mạng và Java ở năm hai; các chủ đề chuyên sâu, dự án, thực tập và khóa luận ở năm ba và năm bốn. Xem kế hoạch học tập và sổ tay học phần của khóa để biết học kỳ và môn chính xác. Mốc thời gian chỉ để tham khảo, tùy khóa, tùy niên học.\nTopic: curriculum"
         }
       ],
       "offline_scope_completeness_pass": true,

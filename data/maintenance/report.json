@@ -1,7 +1,7 @@
 {
   "blocked": {},
   "certification": "Separate release gates required. No reviewer attestation.",
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-27",
   "data_status": "issues",
   "failure_counts": {
     "decision_matrix": 26,
@@ -204,9 +204,9 @@
   ],
   "fallback_groups": 0,
   "fixtures": {
-    "acceptance": "a033dd427ebc83528a7459e052892ab58bfc52df4c3e55f64e4fc9dcbabe8935",
-    "development": "0537a9b3d932e11cbfab455df827bd4c19b8c21d799db25f31be2581b7d05202",
-    "eval": "b722fe122efb861f69ac4550b4448a87a22e556f73ed6a286e0952f142e3f796"
+    "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
+    "development": "cc9ae2904a893e9dfe8956860b845572199ba5437f779cb6ea23fe770cc882ad",
+    "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "gates": {
     "A_structure": true,
@@ -245,11 +245,11 @@
         208
       ],
       "en": [
-        631,
+        632,
         676
       ],
       "vi": [
-        576,
+        577,
         676
       ]
     },
@@ -533,13 +533,35 @@
       "kind": "html",
       "matches_snapshot": true,
       "url": "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/web/cms/news?id-bai-viet=12064635&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-DH-Viet-Duc-cong-bo-diem-chuan-trung-tuyen-dai-hoc-2025"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/web/cms/new-model-university?id-bai-viet=14647078&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_Ui9vxs95kvTY&reCall=1&title=VGU-thong-bao-muc-diem-chuan-trung-tuyen-dot-mot-nam-2026"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/news?id-bai-viet=7659695&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-trung-tuyen-bang-diem-thi-tot-nghiep-THPT-2023"
+    },
+    {
+      "kind": "rendered",
+      "matches_snapshot": true,
+      "url": "https://vgu.edu.vn/news?id-bai-viet=9651621&pid=CmsHienThiBaiViet_WAR_cmsportlet_INSTANCE_agoLpZTgeq46&reCall=1&title=Truong-Dai-hoc-Viet-Duc-thong-bao-diem-chuan-trung-tuyen-phuong-thuc-xet-ket-qua-thi-tot-nghiep-THPT-2024"
     }
   ],
   "sources": {
     "html": 22,
     "pdf": 14,
-    "rendered": 17
+    "rendered": 21
   },
   "withheld": {},
-  "workbook_sha256": "79a59c27c101c5085e055f8626e200e64935acb1247513b38121b2623c2b45ca"
+  "workbook_sha256": "080744e8445366c0cfdfa14ee5d91945296fe70cdbc327ef16d7a80952454a6d",
+  "year1_restored": [],
+  "year1_withheld": {}
 }
