@@ -2,7 +2,7 @@
   "commit": "0d7799bdf08423542eefe55bb0240cc38bbef8d0",
   "fixtures": {
     "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
-    "development": "a9c70b0023542878cde4a200ca0a7c57a181c1992bdf80de0d5b6579fb54a5a9",
+    "development": "557595620ae20a0ccadf6976e055bb5da0b866592c4e883938279626e3985332",
     "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "groups": 188,
@@ -291,6 +291,19 @@
         "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
       },
       "change": "Added one SAT admission-versus-scholarship distinction case per language to acceptance and development; retained every previous case and baseline miss set. Existing cross-year case only gained an additional valid evidence group and exact spans."
+    },
+    {
+      "previous": {
+        "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
+        "development": "a9c70b0023542878cde4a200ca0a7c57a181c1992bdf80de0d5b6579fb54a5a9",
+        "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
+      },
+      "current": {
+        "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
+        "development": "557595620ae20a0ccadf6976e055bb5da0b866592c4e883938279626e3985332",
+        "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
+      },
+      "change": "Added six public SAT award-boundary cases (1279/1280 floor, 1360/1361 Type C/Type B, and 1450/1451 Type B/Type A) in English and Vietnamese for the new critical bridge group. Existing cases, miss sets, gates, and thresholds were preserved."
     }
   ]
 }

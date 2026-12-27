@@ -2,7 +2,7 @@
   "benchmark_overlaps": [],
   "canonical_hashes": {
     "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
-    "development": "a9c70b0023542878cde4a200ca0a7c57a181c1992bdf80de0d5b6579fb54a5a9",
+    "development": "557595620ae20a0ccadf6976e055bb5da0b866592c4e883938279626e3985332",
     "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "canonical_source_anchors_sha256": "2c7c653ac4c94148f787ff6755d3efa55ead6a64526f52e127914adfaf6187e6",
@@ -15,20 +15,20 @@
   "data_readiness": false,
   "development_composition": {
     "en": {
-      "critical_groups_with_three_boundary_cases": 87,
+      "critical_groups_with_three_boundary_cases": 88,
       "cross_hop": 56,
       "unsupported": 79
     },
     "vi": {
-      "critical_groups_with_three_boundary_cases": 87,
+      "critical_groups_with_three_boundary_cases": 88,
       "cross_hop": 56,
       "unsupported": 79
     }
   },
   "development_groups_at_required_minimum": {
     "de": 247,
-    "en": 246,
-    "vi": 246
+    "en": 247,
+    "vi": 247
   },
   "development_groups_by_language": {
     "de": 247,
@@ -121,7 +121,7 @@
     "A_structure": true,
     "B_factual_integrity": false,
     "C_freshness": false,
-    "D_coverage": false,
+    "D_coverage": true,
     "E_retrieval": false,
     "F_generated_answers": false,
     "G_independent_assurance": false
@@ -129,7 +129,7 @@
   "groups": 247,
   "hashes": {
     "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
-    "development": "a9c70b0023542878cde4a200ca0a7c57a181c1992bdf80de0d5b6579fb54a5a9",
+    "development": "557595620ae20a0ccadf6976e055bb5da0b866592c4e883938279626e3985332",
     "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "independent_holdout": false,
@@ -195,8 +195,8 @@
   },
   "permutation_max_full_rate_drift": {
     "de": 0.0,
-    "en": 0.0059382422802850355,
-    "vi": 0.0011641443538998836
+    "en": 0.005917159763313609,
+    "vi": 0.001160092807424594
   },
   "quality_issues": {},
   "retrieval_targets_met": {
@@ -210,21 +210,21 @@
     "applicability": 5.0,
     "benchmark": 6.0,
     "claims": 0.0,
-    "critical_boundaries": 4.943,
+    "critical_boundaries": 5.0,
     "frontend": 3.0,
     "generated_answer_evidence": 0,
     "independence": 0,
     "retrieval": 0,
     "reviewed_critical": 0.0,
     "scheduling": 5.0,
-    "scoring_integrity": 3.347,
+    "scoring_integrity": 3.349,
     "source_monitoring": 0,
     "stability": 3,
     "structure": 15,
-    "student_workflows": 6.981,
+    "student_workflows": 7.0,
     "translation_assurance": 0
   },
-  "rubric_evidence_score": 52.27,
+  "rubric_evidence_score": 52.35,
   "rubric_version": 2,
   "source_anchors_sha256": "2c7c653ac4c94148f787ff6755d3efa55ead6a64526f52e127914adfaf6187e6",
   "source_audit_matches_workbook": false,
@@ -789,12 +789,12 @@
           0.88683
         ],
         "en": [
-          0.92865,
-          0.96
+          0.92891,
+          0.96015
         ],
         "vi": [
-          0.85886,
-          0.90337
+          0.85938,
+          0.90374
         ]
       },
       "languages": {
@@ -821,48 +821,48 @@
           "unanswerable_adjacent_topic_at_1": 0
         },
         "en": {
-          "all_spans_at_6": 761,
-          "answerable": 803,
+          "all_spans_at_6": 764,
+          "answerable": 806,
           "answerable_critical_negative_at_1": 5,
-          "any_at_1": 621,
-          "any_at_3": 738,
-          "any_at_6": 766,
-          "any_span_at_6": 771,
-          "cases": 882,
-          "critical_answerable": 469,
-          "critical_full_at_6": 455,
+          "any_at_1": 622,
+          "any_at_3": 741,
+          "any_at_6": 769,
+          "any_span_at_6": 774,
+          "cases": 885,
+          "critical_answerable": 472,
+          "critical_full_at_6": 458,
           "critical_negative_at_1": 7,
-          "full_at_1": 579,
-          "full_at_3": 720,
-          "full_at_6": 760,
+          "full_at_1": 580,
+          "full_at_3": 723,
+          "full_at_6": 763,
           "hard_negative_at_1": 7,
-          "hard_negative_at_6": 294,
+          "hard_negative_at_6": 296,
           "language_mismatches": 1,
-          "single_fact": 733,
+          "single_fact": 735,
           "single_fact_at_1": 566,
           "unanswerable": 79,
           "unanswerable_adjacent_topic_at_1": 2,
           "unanswerable_with_results": 79
         },
         "vi": {
-          "all_spans_at_6": 710,
-          "answerable": 803,
+          "all_spans_at_6": 713,
+          "answerable": 806,
           "answerable_critical_negative_at_1": 3,
-          "any_at_1": 526,
-          "any_at_3": 677,
-          "any_at_6": 721,
-          "any_span_at_6": 726,
-          "cases": 882,
-          "critical_answerable": 469,
-          "critical_full_at_6": 427,
+          "any_at_1": 527,
+          "any_at_3": 678,
+          "any_at_6": 724,
+          "any_span_at_6": 729,
+          "cases": 885,
+          "critical_answerable": 472,
+          "critical_full_at_6": 430,
           "critical_negative_at_1": 5,
-          "full_at_1": 489,
-          "full_at_3": 654,
-          "full_at_6": 709,
+          "full_at_1": 490,
+          "full_at_3": 655,
+          "full_at_6": 712,
           "hard_negative_at_1": 6,
-          "hard_negative_at_6": 228,
+          "hard_negative_at_6": 231,
           "language_mismatches": 0,
-          "single_fact": 733,
+          "single_fact": 735,
           "single_fact_at_1": 472,
           "unanswerable": 79,
           "unanswerable_adjacent_topic_at_1": 2,

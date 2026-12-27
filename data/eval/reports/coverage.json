@@ -10,26 +10,26 @@
   ],
   "assessment": {
     "workbook_sha256": "8cc8afa9569b563cd7aed52fbb9ff0c13f3d7e612f6bc1510ef68f3e1afc833e",
-    "development_sha256": "a9c70b0023542878cde4a200ca0a7c57a181c1992bdf80de0d5b6579fb54a5a9",
+    "development_sha256": "557595620ae20a0ccadf6976e055bb5da0b866592c4e883938279626e3985332",
     "groups_at_dedicated_minimum": {
       "de": 247,
-      "en": 246,
-      "vi": 246
+      "en": 247,
+      "vi": 247
     },
     "critical_groups": 88,
     "development_composition": {
       "en": {
         "cross_hop": 56,
         "unsupported": 79,
-        "critical_groups_with_three_boundary_cases": 87
+        "critical_groups_with_three_boundary_cases": 88
       },
       "vi": {
         "cross_hop": 56,
         "unsupported": 79,
-        "critical_groups_with_three_boundary_cases": 87
+        "critical_groups_with_three_boundary_cases": 88
       }
     },
-    "development_cases": 2051,
+    "development_cases": 2057,
     "unresolved_critical_source_urls": [],
     "holdout_cases": 0,
     "holdout_paired_scenarios": 0,

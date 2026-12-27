@@ -86,3 +86,8 @@ All 40 stress IDs (01–20, English and Vietnamese), questions, language codes a
 ## Reverted Vietnamese title trial
 
 Five title changes for groups 061, 043, 038, 041 and 044 were selected using development, regression and acceptance cases. The trial gained 14 development hits within six with no regression-suite losses. Vietnamese internal candidate hits fell from 90 to 87 and critical hits from 66 to 63. Group 041 also overlapped a development question. The changes were reverted. The original report at revision `fb44875` records the exact wording and permutation failures.
+
+
+## SAT bridge boundary coverage
+
+Added six public English/Vietnamese development boundary cases for the newly served critical group `cse_247_sat_admission_vs_talent_threshold`: 1279 vs the 1280 lowest scholarship threshold (with the separate 1150 application floor), 1360/1361 Type C/Type B, and 1450/1451 Type B/Type A. Each case uses the bridge’s verbatim evidence spans. Prior IDs, questions, miss sets, thresholds and release gates are unchanged. The fixture digest and reason are recorded in `data/maintenance/baseline.json`.
