@@ -2160,6 +2160,11 @@
         "passage": "dbb73f6320d7dbdf0c899acb27b44377388a305758529cfc7fa816fbc25e0a9e",
         "reason": null,
         "url": "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db"
+      },
+      "cse_247_sat_admission_vs_talent_threshold": {
+        "passage": "dbb73f6320d7dbdf0c899acb27b44377388a305758529cfc7fa816fbc25e0a9e",
+        "reason": null,
+        "url": "https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db"
       }
     },
     "merit_213_m4_testas_tiers": {
@@ -2623,6 +2628,11 @@
       },
       "cse_176_admissions_cutoffs_m4_guide": {
         "passage": "0df45abe05e8637c673b7a39d5cb02d5008690ce346f386a75d2277e134ec6cc",
+        "reason": null,
+        "url": "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026"
+      },
+      "cse_247_sat_admission_vs_talent_threshold": {
+        "passage": "5d11cd70983d18fa8417e1166db254a5ecd21cc2415e2b01565d6015718e0cca",
         "reason": null,
         "url": "https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026"
       }
@@ -3305,7 +3315,7 @@
     "https://www.frankfurt-university.de/internationales/partner-und-netzwerke/io-partnerhochschulen/fachbereich-2-uebersee-partnerhochschulen": "59300212ee08d6da20c6180befc8ee31758919c6f5f7189068e4aef1decba4ad"
   },
   "foundation_inventory": "b836094df04b387e68707b878d985d154331332d9134fe90b80491f149f29b5f",
-  "master": "3dc6f3420c74aff4221fded6949620050db87086396dfd80efb8be8bc3a0c663",
+  "master": "9412013eeca168e4d31da6f82b036870d19e3953520419dd575ab194d5f25508",
   "monitor": {
     "https://portal.vgu.edu.vn/": "digital ecosystem for vietnam german",
     "https://portal.vgu.edu.vn/guide/welcome-new-students": "microsoft 365 a1",

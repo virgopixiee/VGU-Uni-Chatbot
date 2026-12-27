@@ -166,13 +166,13 @@ class QualityTests(unittest.TestCase):
     def test_real_workbook_and_ingestion(self):
         corpus, groups = read_corpus()
         self.assertGreater(len(corpus), 0)
-        self.assertEqual(validate_evaluation(corpus, groups)["acceptance"][0], 81)
+        self.assertEqual(validate_evaluation(corpus, groups)["acceptance"][0], 84)
         bundle = load_pages(corpus)
         self.assertEqual(len(bundle[0]), len(corpus))
         cases = read_cases("acceptance")
         one = evaluate(corpus, cases, bundle, seed=2)
         self.assertEqual(one, evaluate(corpus, cases, bundle, seed=2))
-        self.assertEqual(one["languages"]["vi"]["cases"], 27)
+        self.assertEqual(one["languages"]["vi"]["cases"], 28)
         self.assertIsNone(wilson(0, 0))
         self.assertEqual(normalized("V-ETEST 75/100"), "v etest 75 100")
 

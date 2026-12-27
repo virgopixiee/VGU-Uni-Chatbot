@@ -355,7 +355,7 @@ class LiveEvalAuditAndHoldoutTemplateTests(unittest.TestCase):
         expected_critical = sorted(
             gid for gid, rows in groups.items() if rows[0].get("risk_level") == "critical"
         )
-        self.assertEqual(len(expected_critical), 77)
+        self.assertEqual(len(expected_critical), 88)
         self.assertEqual(template["workbook_sha256"], sha256(WORKBOOK.read_bytes()).hexdigest())
         self.assertEqual(template["fixture_sha256"], "<SHA256_OF_data/eval/holdout.jsonl>")
         self.assertIsNone(template["reviewer"])

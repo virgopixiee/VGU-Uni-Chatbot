@@ -1,8 +1,8 @@
 {
   "commit": "0d7799bdf08423542eefe55bb0240cc38bbef8d0",
   "fixtures": {
-    "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
-    "development": "dd52a80e9271b1f2b5076a58dfebf8d77a450c3cb7315268d5d2fe432d9555e9",
+    "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
+    "development": "a9c70b0023542878cde4a200ca0a7c57a181c1992bdf80de0d5b6579fb54a5a9",
     "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
   },
   "groups": 188,
@@ -264,5 +264,33 @@
     }
   },
   "tests": 51,
-  "workbook": "66713879b8c393d6ca5791aaa1e78d2339ce5e45769994ad07966b65babc828a"
+  "workbook": "66713879b8c393d6ca5791aaa1e78d2339ce5e45769994ad07966b65babc828a",
+  "fixture_history": [
+    {
+      "previous": {
+        "acceptance": "4d409c4b81b02349457ef34836120d162b7ba07615f639a266b5165b12ba9aa7",
+        "development": "dd52a80e9271b1f2b5076a58dfebf8d77a450c3cb7315268d5d2fe432d9555e9",
+        "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
+      },
+      "current": {
+        "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
+        "development": "7f943df6eba0807f094173bd46aab2325328f8b7d0b0f40f3c3a8a1f234f7f70",
+        "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
+      },
+      "change": "Added one new SAT admission-versus-scholarship distinction case per language to acceptance and development; preserved all preexisting case records and baseline miss sets."
+    },
+    {
+      "previous": {
+        "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
+        "development": "7f943df6eba0807f094173bd46aab2325328f8b7d0b0f40f3c3a8a1f234f7f70",
+        "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
+      },
+      "current": {
+        "acceptance": "f0c0db2ef3248c963f1730a29dad0525c62802866c2c7990a63c60001b39b951",
+        "development": "a9c70b0023542878cde4a200ca0a7c57a181c1992bdf80de0d5b6579fb54a5a9",
+        "eval": "229245b5c9b4cb43b53a090f73f284ae883ac40aed6f51377f5c26bd2456e2f5"
+      },
+      "change": "Added one SAT admission-versus-scholarship distinction case per language to acceptance and development; retained every previous case and baseline miss set. Existing cross-year case only gained an additional valid evidence group and exact spans."
+    }
+  ]
 }
