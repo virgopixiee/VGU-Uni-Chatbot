@@ -5,10 +5,10 @@
   "quarantined_groups": [],
   "reasons": {},
   "withheld_groups": {},
-  "workbook_sha256": "3b1874d45fe24bbb2c4e24448cd706ab69bea2db6138e59b705ca5b27ddfb476",
+  "workbook_sha256": "8cc8afa9569b563cd7aed52fbb9ff0c13f3d7e612f6bc1510ef68f3e1afc833e",
   "year1": {
     "guide_sha256": "bba4ebffb647aed07d35109d07baa76b30864a833ff286a67aa81809a38caaf2",
-    "pages_sha256": "35948dc82e8d44832d3680ca58e568628268bc2719308ff25878fbc41b90b2c6",
+    "pages_sha256": "6908639249cc92708b146c2ead4b6600b3669108673a239d9ad444a73ffa8803",
     "withheld": {}
   }
 }
