@@ -193,7 +193,7 @@ def report(vary=None, pilot=None):
         for path in pilot:
             result = read(path)
             summary = pilot_summary(result)
-            wb = result["identity"]["files"]["data/curated/knowledge_base_v4.xlsx"]
+            wb = result["identity"]["files"]["data/curated/knowledge_base.xlsx"]
             rows.append(
                 (
                     "matching" if wb == state["workbook"] else "other build",

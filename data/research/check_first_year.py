@@ -9,7 +9,7 @@ from backend.year1 import StudyResult
 from scripts.build_pages import read_rows
 def run():
     main.load_index()
-    rows=read_rows(root/'data/curated/knowledge_base_v4.xlsx')
+    rows=read_rows(root/'data/curated/knowledge_base.xlsx')
     ids={(r['language'],r['question']):r['group_id'] for r in rows if r['language'] in ('en','vi')}
     if not main.pages or len(main.pages)!=len(ids) or {(p.lang,p.title) for p in main.pages}!=set(ids):
         raise RuntimeError('Rebuild pages and check unique titles before testing')

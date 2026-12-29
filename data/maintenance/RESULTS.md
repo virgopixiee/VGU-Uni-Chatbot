@@ -6,7 +6,7 @@
 
 [The source audit](../eval/reports/source_audit.json) found 22 HTML sources, 17 pages requiring browser rendering and 14 PDFs. All 53 matched the saved observations on the final refresh. Of 295 claims, 233 were marked supported and 62 retained known uncertainty. No claim was quarantined in this run. This measures continuity against stored records. It cannot independently prove every claim.
 
-The source workbook keeps historical values, so later availability checks can restore an affected fact without reconstructing it from a fallback. [Evidence fingerprints](evidence.json) cover the source workbook, monitored documents and passages. [The serving workbook](../curated/knowledge_base_v4.xlsx) contains 188 groups, each in three languages. Production includes 376 English and Vietnamese pages.
+The source workbook keeps historical values, so later availability checks can restore an affected fact without reconstructing it from a fallback. [Evidence fingerprints](evidence.json) cover the source workbook, monitored documents and passages. [The serving workbook](../curated/knowledge_base.xlsx) contains 188 groups, each in three languages. Production includes 376 English and Vietnamese pages.
 
 ## Comparison with 0d7799b
 

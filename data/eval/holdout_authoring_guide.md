@@ -2,7 +2,7 @@
 
 This guide defines the exact procedure, schema, sampling quotas, SHA-256 bindings, and independent sign-off rules required to pass **Gate G (`G_independent_assurance`)** and **Gate F (`F_generated_answers`)** in `data/check_release.py`.
 
-> **Separation from internal holdout:** `data/eval/holdout_internal_v2.jsonl` was authored and inspected internally during development and must remain **100% untouched** as an archive. An independent author (who did not write `knowledge_base_v4.xlsx` or tune against `development.jsonl`) must author a fresh `data/eval/holdout.jsonl`, and an independent reviewer must sign `data/eval/holdout-review.json` and grade live holdout responses. **Never self-sign.**
+> **Separation from internal holdout:** `data/eval/holdout_internal_v2.jsonl` was authored and inspected internally during development and must remain **100% untouched** as an archive. An independent author (who did not write `knowledge_base.xlsx` or tune against `development.jsonl`) must author a fresh `data/eval/holdout.jsonl`, and an independent reviewer must sign `data/eval/holdout-review.json` and grade live holdout responses. **Never self-sign.**
 
 ---
 
@@ -15,7 +15,7 @@ Per serving language (`en` and `vi` **each** must satisfy all minimums enforced 
 | Metric | Minimum per language (`en` & `vi`) | Notes |
 |---|---:|---|
 | Total cases | `200` | Paired across `en` and `vi` (`400` total) |
-| Answerable (`answerability == "answerable"`) | `>= 150` | Grounded in `data/curated/knowledge_base_v4.xlsx` |
+| Answerable (`answerability == "answerable"`) | `>= 150` | Grounded in `data/curated/knowledge_base.xlsx` |
 | Unanswerable (`answerability == "unanswerable"`) | `>= 50` | `expected_behavior` in `{"abstain", "clarify"}` |
 | Critical answerable (`critical == true`) | `>= 60` | Covers high-risk admissions, tuition, scholarships, exam rules, deadlines |
 | Critical unanswerable (`critical == true`) | `>= 25` | **Must include:** 2026 SAT admission (`1150`) vs scholarship (`1280`/`1361`/`1451`) confusion traps, 2023–2025 & 2026 main-round final cutoffs (`điểm chuẩn`) boundary vs 2026 supplementary thresholds, and 2027 future-year refusals |
@@ -95,7 +95,7 @@ Each line in `data/eval/holdout.jsonl` is a single UTF-8 JSON object validated b
    - Paired `en` and `vi` cases share the exact same `scenario_id`, `topic`, `critical`, `answerability`, and `query_type`.
 2. **`question`**:
    - Must satisfy `main.py` `ChatRequest` length limits: **`2 <= len(question) <= 1000`**.
-   - Must **not** match any serving `question` in `knowledge_base_v4.xlsx` or any question in `eval.jsonl`, `acceptance.jsonl`, or `development.jsonl` (`benchmark_overlaps == []`: Jaccard `< 0.75` or `SequenceMatcher < 0.86` after NFKD accent-folding).
+   - Must **not** match any serving `question` in `knowledge_base.xlsx` or any question in `eval.jsonl`, `acceptance.jsonl`, or `development.jsonl` (`benchmark_overlaps == []`: Jaccard `< 0.75` or `SequenceMatcher < 0.86` after NFKD accent-folding).
    - Must not trigger prompt-injection filters (no `system:`, role overrides, or Base64 tokens `>= 16` chars).
 3. **`answerability` & `expected_behavior`**:
    - If `"answerable"`: `expected_behavior == "answer"`, and `gold`, `acceptable_groups`, and `claims` must all be non-empty.
@@ -117,14 +117,14 @@ Each line in `data/eval/holdout.jsonl` is a single UTF-8 JSON object validated b
 
 `data/check_release.py` verifies cryptographic binding between the frozen serving workbook, the holdout fixture, and the independent reviewer attestation file `data/eval/holdout-review.json` (start from `data/eval/holdout_review_template.json`):
 
-1. **`workbook_sha256`**: exact lowercase hex SHA-256 of `data/curated/knowledge_base_v4.xlsx`.
+1. **`workbook_sha256`**: exact lowercase hex SHA-256 of `data/curated/knowledge_base.xlsx`.
 2. **`fixture_sha256`**: exact lowercase hex SHA-256 of `data/eval/holdout.jsonl`.
-3. **`critical_translation_groups`**: complete list of every `group_id` in `knowledge_base_v4.xlsx` where `risk_level == "critical"` (`check_release.py` enforces `critical_groups <= set(critical_translation_groups)`).
+3. **`critical_translation_groups`**: complete list of every `group_id` in `knowledge_base.xlsx` where `risk_level == "critical"` (`check_release.py` enforces `critical_groups <= set(critical_translation_groups)`).
 4. **`reviewer`**: non-empty name/identifier of the **independent human reviewer**.
 
 Compute the exact hashes from repo root (PowerShell):
 ```powershell
-python -c "from hashlib import sha256; from pathlib import Path; print('workbook_sha256:', sha256(Path('data/curated/knowledge_base_v4.xlsx').read_bytes()).hexdigest()); print('fixture_sha256: ', sha256(Path('data/eval/holdout.jsonl').read_bytes()).hexdigest())"
+python -c "from hashlib import sha256; from pathlib import Path; print('workbook_sha256:', sha256(Path('data/curated/knowledge_base.xlsx').read_bytes()).hexdigest()); print('fixture_sha256: ', sha256(Path('data/eval/holdout.jsonl').read_bytes()).hexdigest())"
 ```
 
 ---
@@ -132,7 +132,7 @@ python -c "from hashlib import sha256; from pathlib import Path; print('workbook
 ## 4. Independent Human Review Rules (Zero Self-Signing)
 
 To keep Gate G valid:
-- **Never self-sign:** The person/agent who curated `knowledge_base_v4.xlsx`, edited `development.jsonl`/`acceptance.jsonl`, or ran automated optimization **cannot** act as the independent `reviewer` in `data/eval/holdout-review.json` or as the independent grader for Gate F.
+- **Never self-sign:** The person/agent who curated `knowledge_base.xlsx`, edited `development.jsonl`/`acceptance.jsonl`, or ran automated optimization **cannot** act as the independent `reviewer` in `data/eval/holdout-review.json` or as the independent grader for Gate F.
 - **Reviewer checks:**
   1. Independently verify all critical `en` / `vi` / `de` translations in `critical_translation_groups` against cited primary sources.
   2. Audit `data/eval/holdout.jsonl` scenarios, `reference_answer`, `must_include`, `must_avoid`, and unanswerable boundary expectations (`2026 SAT 1150 vs 1280`, `2023–2025 & 2026 main-round cutoffs`, `2027` future-year refusals).

@@ -139,7 +139,7 @@ class ProjectionTests(unittest.TestCase):
             root = Path(folder)
             stage(root)
             report = build_candidate(root, self.rows, state, date.today(), self.pins["claims"], {})
-            rows, _ = read_corpus(root / "data/curated/knowledge_base_v4.xlsx")
+            rows, _ = read_corpus(root / "data/curated/knowledge_base.xlsx")
             return report, rows, load(root / "data/pages.json")
 
     def test_tuition_outage_and_recovery(self):
