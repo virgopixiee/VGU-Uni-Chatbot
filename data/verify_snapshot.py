@@ -75,7 +75,7 @@ DEFAULT_OUT = DATA_DIR / "eval" / "reports" / "baseline_snapshot.json"
 
 
 def verify_clean_snapshot(output_path: Path | None = None) -> dict:
-    """Build pages in a clean temp dir from a copy of knowledge_base_v4.xlsx and log digests."""
+    """Build pages in a clean temp dir from a copy of knowledge_base.xlsx and log digests."""
     supported = {".xlsx", ".csv", ".md", ".txt"}
     curated_files = [
         p

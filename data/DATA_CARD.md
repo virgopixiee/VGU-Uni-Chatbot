@@ -21,7 +21,7 @@ Seven new trilingual `standard`-risk groups (21 rows) plus 15 targeted P0–P2 g
 
 The complete [source workbook](maintenance/master/source.xlsx) has 564 rows across 188 topics. Each topic has English, Vietnamese and German versions. Maintenance compares 295 structured claims across 53 official sources, including public HTML, browser-rendered pages and PDF documents. The [evidence manifest](maintenance/evidence.json) binds the workbook to the stored fingerprints. It contains no full document copies.
 
-The [serving workbook](curated/knowledge_base_v4.xlsx) may contain fewer supported facts. A withdrawn claim stays in the source workbook for recovery. See the [current decision](maintenance/current.json), [claim states](eval/claim_state.jsonl) and [source report](eval/reports/source_audit.json). A machine comparison detects changes to previously recorded evidence. It cannot prove that every sentence was correct at the outset or that a newer policy does not exist elsewhere.
+The [serving workbook](curated/knowledge_base.xlsx) may contain fewer supported facts. A withdrawn claim stays in the source workbook for recovery. See the [current decision](maintenance/current.json), [claim states](eval/claim_state.jsonl) and [source report](eval/reports/source_audit.json). A machine comparison detects changes to previously recorded evidence. It cannot prove that every sentence was correct at the outset or that a newer policy does not exist elsewhere.
 
 ## Measurement and limitations
 

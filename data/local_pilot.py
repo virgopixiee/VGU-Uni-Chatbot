@@ -75,7 +75,7 @@ def identity(opts, questions, model_hash):
         Path(__file__),
         DATA / "pages.json",
         DATA / "year1.json",
-        DATA / "curated/knowledge_base_v4.xlsx",
+        DATA / "curated/knowledge_base.xlsx",
     ]
     files = {
         str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
