@@ -13,6 +13,7 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 | Batch 06 | `claude/verify-batch-06` | 12 | 28 | 28 | 0 | 0 | 0 | 0 | 2 |
 | Batch 07 | `claude/verify-batch-07` | 17 | 62 | 62 | 0 | 0 | 0 | 0 | 3 |
 | Batch 08 | `claude/verify-batch-08` | 14 | 18 | 18 | 0 | 0 | 0 | 0 | 2 |
+| Batch 09 | `claude/verify-batch-09` | 15 | 52 | 52 | 0 | 0 | 0 | 0 | 2 |
 
 ## Batch 01 — Tuition (`claude/verify-batch-01`)
 
@@ -158,3 +159,19 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 - **Checked URL(s)**: `https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure` and `https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`
 - **Finding**: `vgu.edu.vn/en/study-programs/bachelor/cs/program-structure` lists `Compulsory Elective Modules (Semester 7, year 4)` and `IC Design major branch` elective courses (from September 2024), without publishing a cohort registration/selection deadline or specifying whether IC Design adds a transcript concentration note under `"Bachelor of Science in Computer Science"`.
 - **Question for VGU (CSE Program Coordinator & ASA)**: When do CSE students formally select their focus-area/compulsory electives (including the IC Design branch), and is IC Design recorded as a specialization/concentration within `"Bachelor of Science in Computer Science"` rather than a separate degree?
+
+## Batch 09 — Course Details & Curriculum: 2022 Module Handbook Part 1 (`claude/verify-batch-09`)
+
+### [Q-09.1] `cse_008_math` — Foundation Year Math Naming & Cohort Placement (`Engineering Mathematics 1–2` vs. `60SCI001/002/003`)
+- **Issue type**: `scope_clarification`
+- **Claim**: `[lcfy_eng_math_2_probability]`, `[moodle_60sci003_listing]`, `[moodle_math_1]`, `[moodle_math_2]` Foundation Year materials list `60SCI001 Mathematics 1`, `60SCI002 Mathematics 2`, and `60SCI003 Applied Math for Computer Science` on Moodle, and `Engineering Mathematics 1–2` (including probability) in the LCFY Regulation.
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc` (Annex 1 B, pp. 15–16) and `https://moodle.vgu.edu.vn/course/index.php?categoryid=270`
+- **Finding**: LCFY Regulation Annex 1 B describes `Engineering Mathematics 1` (mathematical terminologies in English) and `Engineering Mathematics 2` (randomness and probability theory), whereas Moodle Category 270 (`LCFY / SCIENCE / 2026 / Winter 2026`) lists `60SCI001-Mathematics 1`, `60SCI002-Mathematics 2`, and `60SCI003-Applied Math for Computer Science`. Neither published source maps which specific Foundation Year math codes are compulsory for incoming CSE cohorts or whether `Engineering Mathematics 2` corresponds to `60SCI002` or `60SCI003`.
+- **Question for VGU (LCFY & CSE Program Coordinator)**: Which Foundation Year math courses (`60SCI001`, `60SCI002`, `60SCI003` vs. `Engineering Mathematics 1–2`) are required for 2026–2027 CSE Foundation Year students, and how do the LCFY Regulation course titles map to the `60SCI` Moodle course codes?
+
+### [Q-09.2] `cse_020_current_topics` — Unpublished Current Semester Topic Outline for `61CSE325 Current Topics in Computer Science`
+- **Issue type**: `scope_clarification`
+- **Claim**: `[cse_current_topics_variable]` Current Topics in Computer Science (`61CSE325`) changes from year to year depending on lecturers; students must check the current outline for the active topic.
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/10192/2362585/20220222_40_Q%C4%90_%C4%90HV%C4%90_CSE_Module%2BHandbook.pdf/e1b81768-87ee-471a-ba4f-509b8219d2fa` (pp. 80–81)
+- **Finding**: In the 2022 CSE Module Handbook (Decision 40/QĐ-ĐHVĐ, pp. 80–81), `61CSE325 Current Topics in Computer Science` leaves topics open (`new research and application topics`, `Lecturer hand out and documents`) rather than fixing a static syllabus, and `vgu.edu.vn/en/study-programs/bachelor/cs/program-structure` lists `Hardware Description Languages & Verification` as a 2024 Current Topics elective for the IC Design branch, while non-IC-Design semester topic outlines are distributed internally rather than published on the public website.
+- **Question for VGU (CSE Program Coordinator)**: Where can prospective and current CSE students access the current academic year's topic outline(s) for `61CSE325 Current Topics in Computer Science` outside Moodle course enrollment?
