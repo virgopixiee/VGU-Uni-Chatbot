@@ -11,6 +11,7 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 | Batch 04 | `claude/verify-batch-04` | 10 | 35 | 35 | 0 | 0 | 0 | 0 | 1 |
 | Batch 05 | `claude/verify-batch-05` | 18 | 74 | 74 | 0 | 0 | 0 | 0 | 3 |
 | Batch 06 | `claude/verify-batch-06` | 12 | 28 | 28 | 0 | 0 | 0 | 0 | 2 |
+| Batch 07 | `claude/verify-batch-07` | 17 | 62 | 62 | 0 | 0 | 0 | 0 | 3 |
 
 ## Batch 01 — Tuition (`claude/verify-batch-01`)
 
@@ -117,3 +118,26 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 - **Checked URL(s)**: `https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc` (PDF p. 5 Art. 3.4.3, Annex 1 pp. 14–19), `https://vgu.edu.vn/en/frequently-asked-questions-faqs-` (Q6), and `https://moodle.vgu.edu.vn/course/index.php?categoryid=270`
 - **Finding**: LCFY Regulation Art. 3.4.3 (PDF p. 5) prints `"A student is not permitted to resist any exam that s/he has already passed"` (a typographical error for `"resit"`, as correctly printed in `vgu.edu.vn/en/frequently-asked-questions-faqs-` Q6). Additionally, neither the LCFY Regulation nor `vgu.edu.vn` publishes a cohort-specific CSE Foundation Year curriculum table (course codes such as `60SCI025`, `60SCI026`, `60GER001`, and `60EAP004` are verified only via Moodle Category 270 listings).
 - **Question for VGU (LCFY & CSE Program Coordinator)**: Can VGU confirm the official 2026–2027 CSE Foundation Year course list/study plan and correct `"resist"` to `"resit"` in LCFY Regulation Art. 3.4.3?
+
+## Batch 07 — Regulations Part 3: Internship, Library & Dormitory/Fee Regulations (`claude/verify-batch-07`)
+
+### [Q-07.1] `cse_086_duration`, `cse_087_thesis_duration`, `cse_170_internship_thesis_guide` — Internship & Thesis Duration Discrepancy Across Decision 40 vs. Program Structure Page (`3 months` vs. `14 weeks` / `9 weeks`)
+- **Issue type**: `scope_clarification`
+- **Claim**: `[cse_exam_086_duration]`, `[cse_overview_086_duration]`, `[cse_exam_087_duration]`, `[cse_overview_087_duration]` CSE internship and Bachelor's thesis durations (`3 months` in Decision 40 Arts. 6.1 & 8.1 vs. `14 weeks` practical training / `9 weeks` thesis on `program-structure`).
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833` (PDF p. 6, Arts. 6.1 & 8.1) and `https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure`
+- **Finding**: Decision 40/QĐ-ĐHVĐ (22/02/2022, Intake 2021 onwards) specifies `"a compulsory internship of 3 months"` (Art. 6.1) and `"3 months to complete the work and submit their theses"` (Art. 8.1), whereas `vgu.edu.vn/en/study-programs/bachelor/cs/program-structure` describes `"14 weeks Practical Training Phase"` and `"9 weeks Bachelor Thesis"`. Additionally, `tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh` labels the three components `"Projects, Internships, and the Graduation Thesis"` rather than `"Project, Practical Training Phase, and Bachelor Thesis"`.
+- **Question for VGU (CSE Program Coordinator & ASA)**: Which internship and thesis duration is binding for current 2026–2027 CSE cohorts (`3 months` per Decision 40 vs. `14 weeks` internship / `9 weeks` thesis on `program-structure`), and can VGU align the program webpage with Decision 40?
+
+### [Q-07.2] `cse_161_library_hours` — Conflicting Library Closing Hours Across Official VGU Library Pages (`18:00` vs. `17:00` Saturday; `22:00` vs. `23:00` Top Banner)
+- **Issue type**: `contradicted` (conflicting sources)
+- **Claim**: `[library_hours_regulations]`, `[library_hours_faq_weekend]` VGU Library opening hours on weekdays and Saturday.
+- **Checked URL(s)**: `https://library.vgu.edu.vn/regulations/` and `https://library.vgu.edu.vn/faq/`
+- **Finding**: `https://library.vgu.edu.vn/regulations/` lists `"Mondays – Fridays: 8:30 am – 10:00 pm; Saturdays: 9:00 am – 6:00 pm"` (`08:30–22:00` Mon–Fri, `09:00–18:00` Sat), whereas `https://library.vgu.edu.vn/faq/` lists `"Saturday from 9:00 am to 5:00pm, closed on Sunday"` and `"Monday to Friday, from 8.30 am to 22.00 pm"` (`09:00–17:00` Sat). Meanwhile, the site-wide top header banner on both pages displays `"08:30 - 23:00"`.
+- **Question for VGU (Library – Information Center)**: Which Library opening schedule is currently authoritative (Saturday closing at `17:00` vs. `18:00`, and weekday closing at `22:00` vs. `23:00`), and can VGU reconcile `/regulations/`, `/faq/`, and the site header banner?
+
+### [Q-07.3] `cse_180_student_id_card_replacement` — 2026–2027 Currency of Student ID Card Replacement Fees (`100,000` / `50,000 VND`)
+- **Issue type**: `scope_clarification`
+- **Claim**: `[student_id_card_replacement_fee]` Under Notice 20/TB-ĐHVĐ in the 2024–2025 service fee schedule, student card replacement fees are `100,000 VND/card` and `50,000 VND/strap` via ASA Room 218.
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4` (actual PDF p. 6, §2.4) and `https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c` (Decision 508/QĐ-ĐHVĐ)
+- **Finding**: Decision 141/QĐ-ĐHVĐ-BQLKTX (2024–2025, PDF p. 6 §2.4, citing Notice 20/TB-ĐHVĐ of 16/12/2022) lists `100,000 VND/card` and `50,000 VND/strap`, whereas Decision 508/QĐ-ĐHVĐ (19/06/2026, effective 2026–2027, which replaces prior Dormitory/Sports fee regulations) omits the Student ID Card Replacement Fee section altogether. Additionally, the KB URL fragment `#page=4` points to PDF p. 4 (dorm rates) whereas §2.4 is on PDF p. 6.
+- **Question for VGU (Academic and Student Affairs Department — ASA)**: Do the Student ID Card (`100,000 VND`) and Card Strap (`50,000 VND`) replacement fees under Notice 20/TB-ĐHVĐ remain unchanged for 2026–2027?
