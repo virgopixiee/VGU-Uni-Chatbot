@@ -6,6 +6,7 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 | Batch | Branch | Groups | Claims Checked | Confirmed | Outdated | Contradicted | Not Found | Page Unreadable | Open Questions Added |
 |---|---|---|---|---|---|---|---|---|---|
 | Batch 01 | `claude/verify-batch-01` | 13 | 40 | 36 | 0 | 4 | 0 | 0 | 4 |
+| Batch 02 | `claude/verify-batch-02` | 16 | 51 | 50 | 0 | 1 | 0 | 0 | 2 |
 
 ## Batch 01 — Tuition (`claude/verify-batch-01`)
 
@@ -39,3 +40,19 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 - **Checked URL(s)**: `https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63`, `https://vgu.edu.vn/documents/14921/13564693/20260325_239_QD-DHVD_Tuition+fee+Regulation_EN.pdf/45b221b0-22e3-4482-b3aa-9f66b7268f37` (Art. 9.3), and `https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs` (§4)
 - **Finding**: Decision 239 VN (Art. 9.3) and the Finance notice title translate the World Bank group as `"thu nhập trung bình và dưới trung bình"` (`"middle and lower-middle income"`), while Decision 239 EN (Art. 9.3) states `"lower-middle-income and low-income countries"` (and the 75-country table includes low-income and lower-middle-income countries). Also, `for-bachelor-programs` §4 lists `560 EUR` directly for ECE while pointing CSE to the Regulations PDF, and neither Appendix 5 nor the webpage specifies which semester/due date the EUR 560 CSE partner fee is collected.
 - **Question for VGU (Finance – Accounting Department)**: Can VGU align the English/Vietnamese phrasing on the country-list notice (`lower-middle-income and low-income`), display `560 EUR` directly in the CSE row on `for-bachelor-programs` §4, and confirm the billing semester/due date for the EUR 560 CSE partner-university training fee?
+
+## Batch 02 — Admission Part 1 (`claude/verify-batch-02`)
+
+### [Q-02.1] `cse_173_m4_scoring_rules_quota_2026` — Conflicting TestAS Exam Fee (`105 EUR` vs. `3,000,000 VND`)
+- **Issue type**: `contradicted` (conflicting sources)
+- **Claim**: `[admissions_test_fees_2026]` 2026 TestAS fee is 105 EUR per session.
+- **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/nhaphoc-1` (M1 §1) and `https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f` (PDF p. 17, Phụ lục 6; also EN PDF p. 16 Appendix 6)
+- **Finding**: `tuyensinh.vgu.edu.vn/nhaphoc-1` (M1 §1) states `"Lệ phí thi TestAS là 105 EUR mỗi thí sinh cho mỗi đợt thi, được thanh toán trực tiếp trên hệ thống của TestAS"` (while the 16/05/2026 session uses VGU registration and emailed payment instructions). Meanwhile, Decision 239/QĐ-ĐHVĐ (25/03/2026) Appendix 6 (`Lệ phí thi tuyển sinh (VND)`) lists `"Lệ phí thi TestAS trên máy tính: 3.000.000"` (`Digital TestAS Exam: 3,000,000 VND`) without mentioning 105 EUR. Both sources agree on `1,000,000 VND` for VGU ETEST / V-ETEST.
+- **Question for VGU (Marketing & Student Recruitment / Finance – Accounting Department)**: Which TestAS fee applies to VGU-hosted Digital TestAS sessions (such as the 16/05/2026 session) versus direct TestAS-portal registration — `105 EUR` or `3,000,000 VND`?
+
+### [Q-02.2] `cse_163_m2_documents`, `cse_173_m4_scoring_rules_quota_2026` — Web Page Clarifications (`nhaphoc-1` M2 Tie-Breaker Copy-Paste & Supplementary M2 Exam Certificate)
+- **Issue type**: `scope_clarification`
+- **Claim**: Method 2 tie-breaker wording on `nhaphoc-1` and supplementary M2 document requirements (`nhaphoc-1` vs. `post2026`).
+- **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/nhaphoc-1` (M2 §3) and `https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026` (§5)
+- **Finding**: On `nhaphoc-1` under Method 2 §3 (`Yêu cầu xét tuyển`), the first bullet appears to be copied from Method 1 (`"xếp hạng từ cao đến thấp theo kết quả tổng hợp của bài thi đầu vào ... ưu tiên thí sinh có điểm bài thi kiến thức khối chuyên ngành cao hơn"`), even though Method 2 uses high-school records rather than an entrance test. Additionally, `post2026` §5 explicitly requires `Giấy chứng nhận kết quả thi tốt nghiệp THPT` for Vietnamese high-school graduates applying under Method 2, 3, 4, or 5 in the supplementary round, whereas `nhaphoc-1` M2 §2 lists only ID/passport, grade 10–12 records, and English certificate (with graduation certificate in the general checklist).
+- **Question for VGU (Marketing & Student Recruitment / ASA)**: What is the actual Method 2 tie-breaker rule (since M2 has no entrance-exam Subject Module), and should M2 applicants also upload their THPT graduation exam result certificate per the supplementary notice?
