@@ -1,0 +1,41 @@
+# Questions & Unresolved Items for VGU
+
+Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumulatively per batch.
+
+## Summary Tally
+| Batch | Branch | Groups | Claims Checked | Confirmed | Outdated | Contradicted | Not Found | Page Unreadable | Open Questions Added |
+|---|---|---|---|---|---|---|---|---|---|
+| Batch 01 | `claude/verify-batch-01` | 13 | 40 | 36 | 0 | 4 | 0 | 0 | 4 |
+
+## Batch 01 — Tuition (`claude/verify-batch-01`)
+
+### [Q-01.1] `cse_118_delay_documents`, `cse_119_delay_submission`, `cse_120_delay_timeline` — Conflicting VI and EN Tuition-Extension Instructions
+- **Issue type**: `contradicted` (conflicting sources)
+- **Claim**: Tuition payment extension form/submission procedure (online Google Form vs. downloadable PDF with parent/guardian signature + Room 218 / email), ASA contact (`studentaffairs@vgu.edu.vn`, ext. `20214` vs. `asa.ticket@vgu.edu.vn`, ext. `70147`), and response window (`5–7` vs. `5` working days).
+- **Checked URL(s)**: `https://vgu.edu.vn/vi/gia-han-hoc-phi` and `https://vgu.edu.vn/en/gia-han-hoc-phi` (plus linked PDF `https://vgu.edu.vn/documents/48694/10633277/20250715-Tuition+Fee+Payment+Delay.pdf/339369d4-99cc-4d13-b10a-cb4c0c61eb45` and Decision 239/QĐ-ĐHVĐ Art. 10.4)
+- **Finding**: Both official VGU pages render live via JS, and directly contradict each other:
+  - The Vietnamese page (`/vi/gia-han-hoc-phi`) directs students to an online Google Form (`https://docs.google.com/forms/d/e/1FAIpQLScNoz-lvRWvUH2lj4zTv22cnr9IJ2RuFUPz8a7VyW99eYmDYw/viewform?pli=1`), states ASA responds in `5-7 ngày làm việc` (`5–7 working days`), and lists `studentaffairs@vgu.edu.vn` / `0274 2220990 (ext. 20214)`.
+  - The English page (`/en/gia-han-hoc-phi`) directs students to download `20250715-Tuition+Fee+Payment+Delay.pdf`, obtain parent/guardian confirmation, and submit either hard copy to Room No. 218 or soft copy PDF to `asa.ticket@vgu.edu.vn`, states `within 5 working days`, and lists `asa.ticket@vgu.edu.vn` / `0274 2220990 (ext. 70147)`.
+  - Meanwhile, Decision 239/QĐ-ĐHVĐ Art. 10.4 states the request + payment plan goes to the program's Academic Coordinator and then to ASA and Finance at least 2 weeks before the deadline.
+- **Question for VGU (Academic and Student Affairs Department — ASA & Finance – Accounting Department)**: Which tuition-extension workflow is currently authoritative (the online Google Form on `/vi/gia-han-hoc-phi` or the downloadable PDF + Room 218/`asa.ticket@vgu.edu.vn` workflow on `/en/gia-han-hoc-phi`), which ASA email/extension is active (`studentaffairs@vgu.edu.vn` ext. `20214` vs. `asa.ticket@vgu.edu.vn` ext. `70147`), and is the official SLA `5` or `5–7` working days?
+
+### [Q-01.2] `cse_118_delay_documents` — Academic Coordinator Role in Decision 239 Art. 10.4 (VN vs. EN)
+- **Issue type**: `scope_clarification`
+- **Claim**: `[tuition_extension_payment_plan]` Under Decision 239 Art. 10.4, the delayed-payment request and payment plan are sent to the program coordinator for their opinion before submission to ASA and Finance.
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f` (PDF p. 10, Art. 10.4) and `https://vgu.edu.vn/documents/14921/13564693/20260325_239_QD-DHVD_Tuition+fee+Regulation_EN.pdf/45b221b0-22e3-4482-b3aa-9f66b7268f37` (PDF p. 9, Art. 10.4)
+- **Finding**: The Vietnamese Decision 239 states `"phải được gửi xin ý kiến Điều phối viên CTĐT"` (seek the opinion of the Academic Coordinator), whereas the English translation states `"must be approved by the program's Academic Coordinator"`.
+- **Question for VGU (ASA & Finance – Accounting Department)**: Does the Academic Coordinator provide advisory input/comment or formal approval before a delayed-payment request is forwarded to ASA and Finance?
+
+### [Q-01.3] `cse_059_fixed`, `cse_145_tuition_and_fees`, `cse_157_tuition_2025` — Admissions Page Cohort Label Mismatch & 2027 Intake Rates
+- **Issue type**: `scope_clarification`
+- **Claim**: CSE admissions overview pages vs. Decision 239/QĐ-ĐHVĐ cohort tuition rates (2024/2025/2026) and absence of published 2027 intake tuition rates.
+- **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`, `https://tuyensinh.vgu.edu.vn/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`, and `https://vgu.edu.vn/documents/14921/13564693/QUY+CHE+HP_VN.pdf/32d3d283-0872-4359-87d1-fe05ed2c092f` (PDF pp. 12–13, Phụ lục 1)
+- **Finding**: The EN CSE admissions page (`tuyensinh.vgu.edu.vn/en/...`) still displays 2025 rates (`42,600,000` / `63,900,000 VND`) labeled `students entering 2025`, whereas the VI CSE admissions page (`tuyensinh.vgu.edu.vn/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`) displays the 2026 rates (`43.700.000` / `65.550.000 VND`) under an outdated heading `Mức học phí áp dụng cho sinh viên khóa tuyển 2024` (Decision 239 Appendix 1 lists 2024 as `40.900.000` / `61.400.000 VND`). Additionally, Decision 239 Appendix 1 covers intakes 2020–2026 only and does not list 2027 intake tuition rates.
+- **Question for VGU (Marketing & Student Recruitment / Finance – Accounting Department)**: Can VGU update the cohort heading on the Vietnamese CSE admissions page (`khóa tuyển 2024` → `2026`) and publish approved tuition rates for the 2027 intake once decided?
+
+### [Q-01.4] `cse_058_international`, `cse_062_partner_fee`, `cse_145_tuition_and_fees` — Income-Group Wording & Partner Fee Due Date
+- **Issue type**: `scope_clarification`
+- **Claim**: International student eligibility wording (`middle and lower-middle income` vs. `lower-middle-income and low-income`) and due date for the EUR 560 CSE partner-university training fee.
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/14921/13564693/VN_ANNOUNCEMENT_The+list+of+middle+and+lower-middle+income+countries.pdf/08c708b9-614e-469b-83b2-e76d1398ed63`, `https://vgu.edu.vn/documents/14921/13564693/20260325_239_QD-DHVD_Tuition+fee+Regulation_EN.pdf/45b221b0-22e3-4482-b3aa-9f66b7268f37` (Art. 9.3), and `https://vgu.edu.vn/en/tuition-fees/for-bachelor-programs` (§4)
+- **Finding**: Decision 239 VN (Art. 9.3) and the Finance notice title translate the World Bank group as `"thu nhập trung bình và dưới trung bình"` (`"middle and lower-middle income"`), while Decision 239 EN (Art. 9.3) states `"lower-middle-income and low-income countries"` (and the 75-country table includes low-income and lower-middle-income countries). Also, `for-bachelor-programs` §4 lists `560 EUR` directly for ECE while pointing CSE to the Regulations PDF, and neither Appendix 5 nor the webpage specifies which semester/due date the EUR 560 CSE partner fee is collected.
+- **Question for VGU (Finance – Accounting Department)**: Can VGU align the English/Vietnamese phrasing on the country-list notice (`lower-middle-income and low-income`), display `560 EUR` directly in the CSE row on `for-bachelor-programs` §4, and confirm the billing semester/due date for the EUR 560 CSE partner-university training fee?
