@@ -12,6 +12,7 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 | Batch 05 | `claude/verify-batch-05` | 18 | 74 | 74 | 0 | 0 | 0 | 0 | 3 |
 | Batch 06 | `claude/verify-batch-06` | 12 | 28 | 28 | 0 | 0 | 0 | 0 | 2 |
 | Batch 07 | `claude/verify-batch-07` | 17 | 62 | 62 | 0 | 0 | 0 | 0 | 3 |
+| Batch 08 | `claude/verify-batch-08` | 14 | 18 | 18 | 0 | 0 | 0 | 0 | 2 |
 
 ## Batch 01 — Tuition (`claude/verify-batch-01`)
 
@@ -141,3 +142,19 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 - **Checked URL(s)**: `https://vgu.edu.vn/documents/10180/9465825/Regulations%2Bon%2Bservice%2Bfees%2Bfor%2BDormitories%2C%20Sports%2BAreas%2Band%2BGuest%2BHouses%2Bapplicable/75cbde9a-b60c-47be-b5a3-a1fabf121fcf#page=4` (actual PDF p. 6, §2.4) and `https://vgu.edu.vn/documents/48694/9103129/20260619_508_QD-DHVD_Ve+viec+quy+dinh+cac+khoan+thu+muc+thu+va+cac+loai+phi+tai+KTX%2C%20Khu+the+thao+ap+dung+trong+nam+2026-2027.pdf/a024f993-c12d-42da-baef-a635d472de9c` (Decision 508/QĐ-ĐHVĐ)
 - **Finding**: Decision 141/QĐ-ĐHVĐ-BQLKTX (2024–2025, PDF p. 6 §2.4, citing Notice 20/TB-ĐHVĐ of 16/12/2022) lists `100,000 VND/card` and `50,000 VND/strap`, whereas Decision 508/QĐ-ĐHVĐ (19/06/2026, effective 2026–2027, which replaces prior Dormitory/Sports fee regulations) omits the Student ID Card Replacement Fee section altogether. Additionally, the KB URL fragment `#page=4` points to PDF p. 4 (dorm rates) whereas §2.4 is on PDF p. 6.
 - **Question for VGU (Academic and Student Affairs Department — ASA)**: Do the Student ID Card (`100,000 VND`) and Card Strap (`50,000 VND`) replacement fees under Notice 20/TB-ĐHVĐ remain unchanged for 2026–2027?
+
+## Batch 08 — Program Overview & Specializations (`claude/verify-batch-08`)
+
+### [Q-08.1] `cse_144_program_partners_overview`, `cse_153_faq_summary` — Partner University List Scope, `"Computer Engineering"` Typo, & Missing `180 ECTS` on `/en/study-programs/bachelor/cs`
+- **Issue type**: `scope_clarification`
+- **Claim**: `[cse_three_german_partners]` CSE is offered in cooperation with Frankfurt UAS, Cologne UAS (TH Köln), and Bonn-Rhein-Sieg UAS; `[cse_specialization_ects]` six specialization semesters carry 180 ECTS.
+- **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`, `https://vgu.edu.vn/en/study-programs/bachelor/cs`, and `https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure`
+- **Finding**: `tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh` lists three German partners (`Frankfurt University of Applied Sciences, Cologne University of Applied Sciences, and Bonn-Rhein-Sieg University of Applied Sciences`) and has a typo `"Bachelor's program in Computer Engineering"` in Overview paragraph 3, whereas `vgu.edu.vn/en/study-programs/bachelor/cs` lists only `Fachhochschule Frankfurt am Main - University of Applied Sciences (FH FFM)` and omits the `180 ECTS` credit count (which is shown on `/cs/program-structure` with `"ETCs"` / `"ETCS"` typos).
+- **Question for VGU (Marketing & Student Recruitment / Faculty of Engineering)**: Can VGU clarify the respective roles of Cologne UAS (TH Köln) and Bonn-Rhein-Sieg UAS versus Frankfurt UAS in CSE, correct `"Computer Engineering"` to `"Computer Science"` on the admissions page, and fix the `"ETCs"` / `"ETCS"` typos on `/en/study-programs/bachelor/cs/program-structure`?
+
+### [Q-08.2] `cse_031_track_selection`, `cse_032_separate_degree` — Unconfirmed Elective Selection Deadline & IC Design Branch Degree Wording
+- **Issue type**: `scope_clarification`
+- **Claim**: `[cse_track_selection_timing_cohort]`, `[cse_ic_design_electives_no_separate_degree]` Focus-area/elective selection timing depends on cohort, and IC Design is listed as elective courses/major branch without confirming a separate degree.
+- **Checked URL(s)**: `https://vgu.edu.vn/en/study-programs/bachelor/cs/program-structure` and `https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`
+- **Finding**: `vgu.edu.vn/en/study-programs/bachelor/cs/program-structure` lists `Compulsory Elective Modules (Semester 7, year 4)` and `IC Design major branch` elective courses (from September 2024), without publishing a cohort registration/selection deadline or specifying whether IC Design adds a transcript concentration note under `"Bachelor of Science in Computer Science"`.
+- **Question for VGU (CSE Program Coordinator & ASA)**: When do CSE students formally select their focus-area/compulsory electives (including the IC Design branch), and is IC Design recorded as a specialization/concentration within `"Bachelor of Science in Computer Science"` rather than a separate degree?
