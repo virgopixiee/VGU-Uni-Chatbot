@@ -8,6 +8,7 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 | Batch 01 | `claude/verify-batch-01` | 13 | 40 | 36 | 0 | 4 | 0 | 0 | 4 |
 | Batch 02 | `claude/verify-batch-02` | 16 | 51 | 50 | 0 | 1 | 0 | 0 | 2 |
 | Batch 03 | `claude/verify-batch-03` | 14 | 58 | 58 | 0 | 0 | 0 | 0 | 1 |
+| Batch 04 | `claude/verify-batch-04` | 10 | 35 | 35 | 0 | 0 | 0 | 0 | 1 |
 
 ## Batch 01 — Tuition (`claude/verify-batch-01`)
 
@@ -66,3 +67,12 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 - **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/nhaphoc-1`, `https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`, and `https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026`
 - **Finding**: All 2026 VGU admission notices (`nhaphoc-1`, `09/07/2026` floor notice, `10/08/2026` Round 1 cutoff notice, and `26/08/2026` supplementary notice) consistently specify `≥ 8.0/10` three-year high-school English average for CSE under Methods 2 and 5 (`7.5/10` for BCE only). However, the English CSE program overview page (`tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`), which is still labeled `2025`, displays the older 2025 figure `≥ 7.5/10`. Additionally, no 2027 intake admission thresholds or cutoffs are published yet.
 - **Question for VGU (Marketing & Student Recruitment / Admissions)**: Can VGU update the English CSE program page (`tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`) from the 2025 `≥ 7.5/10` figure to `≥ 8.0/10` when updating to 2026/2027 rules, and confirm when 2027 intake thresholds and deadlines will be published?
+
+## Batch 04 — Scholarship (`claude/verify-batch-04`)
+
+### [Q-04.1] `cse_181_exchange_daad_wus_funding`, `cse_147_scholarship_policy` — `tuyensinh.vgu.edu.vn/hocbong` vs. Decision 213/QĐ-ĐHVĐ (Corporate Awards, Year 2+ Type C Quota, and 2027 Updates)
+- **Issue type**: `scope_clarification`
+- **Claim**: Compatibility of corporate awards with VGU Talent Scholarships (`hocbong` §5 vs. Decision 213 Art. 10.1), Year 2+ Type C award quota (`10%` on `hocbong` vs. `5%` in Decision 213 Art. 8.2), and annual DAAD/WUS/Full Merit updates.
+- **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/hocbong` and `https://vgu.edu.vn/documents/48694/12962566/20260320_213_QD-DHVD_Ve+viec+ban+hanh+Quy+dinh+ve+hoc+bong+tai+nang+cac+chuong+trinh+dao+tao+trinh+do+DH-VIE.pdf/260ef17b-a749-48ca-80e1-bb89a8c429db` (PDF pp. 9, 12)
+- **Finding**: `tuyensinh.vgu.edu.vn/hocbong` (which carries the disclaimer `"Thông tin mang tính tham khảo, quy chế học bổng sẽ có thay đổi theo từng năm"`) reflects Decision 213's Method 5 score tiers (`27.01–30.00`, `26.01–27.00`, `24.00–26.00`) in §4, but still retains two differences relative to Decision 213/QĐ-ĐHVĐ: (1) §5 lists `Học bổng doanh nghiệp` (corporate scholarships) as incompatible with Talent Scholarships in the same year, whereas Decision 213 Art. 10(1) does not name corporate scholarships; and (2) §4 Year 2+ states `10%` for Type C (matching superseded Decision 53 Art. 8.2), whereas Decision 213 Art. 8.2 specifies `5%` for Type C.
+- **Question for VGU (ASA & Marketing / Student Recruitment)**: Can VGU confirm whether corporate scholarships are still excluded from combining with Talent Scholarships under Decision 213 Art. 10, update `tuyensinh.vgu.edu.vn/hocbong` Year 2+ Type C quota from `10%` to `5%` to match Decision 213 Art. 8.2, and confirm any 2027 intake updates for Full Merit, DAAD Type 2, and WUS?
