@@ -10,6 +10,7 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 | Batch 03 | `claude/verify-batch-03` | 14 | 58 | 58 | 0 | 0 | 0 | 0 | 1 |
 | Batch 04 | `claude/verify-batch-04` | 10 | 35 | 35 | 0 | 0 | 0 | 0 | 1 |
 | Batch 05 | `claude/verify-batch-05` | 18 | 74 | 74 | 0 | 0 | 0 | 0 | 3 |
+| Batch 06 | `claude/verify-batch-06` | 12 | 28 | 28 | 0 | 0 | 0 | 0 | 2 |
 
 ## Batch 01 — Tuition (`claude/verify-batch-01`)
 
@@ -100,3 +101,19 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 - **Checked URL(s)**: `https://vgu.edu.vn/documents/10192/2362585/CSE_Specific+Examination+Regulation_Annex+A+and+B_EN.pdf/a9a6e46d-8857-4f42-946f-4e4cdd816833` (PDF p. 7, Art. 8(5)(c)) and `https://vgu.edu.vn/documents/10192/2374087/20220121_20_QD_DHVD_General+Examination+Regulation+for+Bachelor+and+Master+programs_EN.pdf/c7c17235-bf48-48c1-9125-71e2e3e4eb12` (PDF p. 21, Art. 24(1)(c))
 - **Finding**: Decision 40/QĐ-ĐHVĐ Art. 8(5)(c) prints `"One electrical copy of the final thesis to the study program and the library"` whereas Decision 20/QĐ-ĐHVĐ Art. 24(1)(c) states `"One electronic copy of the final thesis to their program office and the Library"`. Also, `vgu.edu.vn/en/study-programs/bachelor/cs/program-structure` lists `2024` IC Design branch electives alongside the 2022 Decision 40 PDF.
 - **Question for VGU (ASA & Faculty of Engineering)**: Can VGU confirm that `"electrical copy"` in Decision 40 Art. 8(5)(c) means `"electronic copy"` per Decision 20 Art. 24(1)(c), and confirm whether Decision 20/QĐ-ĐHVĐ (2022) and Decision 40/QĐ-ĐHVĐ (2022) remain the latest active examination regulations for 2026–2027 CSE cohorts?
+
+## Batch 06 — Regulations Part 2: Foundation Year (`claude/verify-batch-06`)
+
+### [Q-06.1] `cse_040_deadline`, `cse_039_completion_credits` — Blank Decision Number/Date & Internal August IELTS Deadline Discrepancy in LCFY Regulation (`August 31st` vs. `15th August`)
+- **Issue type**: `scope_clarification`
+- **Claim**: `[fy_ielts_deadline_cohort_dependent]` The 2024 LCFY Regulation states differing August dates and allows adjustments, so students must confirm their cohort's IELTS submission deadline with LCFY.
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc` (PDF pp. 1, 2, 6)
+- **Finding**: On PDF p. 1, the published Foundation Year Regulations PDF displays an unfilled promulgation header: `(Promulgated in conjunction with Decision No. /QĐ-ĐHVĐ dated 2024 by the President of the Vietnamese-German University)`. Internally, Art. 1.1 (PDF p. 2) states students should achieve IELTS 6.0 `"before August 31st of the year in which they intend to commence their Bachelor studies"`, whereas Art. 3.6 (PDF p. 6) requires submitting official evidence `"before 15th August of the year in which s/he intends to commence his/her bachelor studies (the deadline for IELTS certificate submission may be adjusted according to the actual circumstance of each year and each study program"`.
+- **Question for VGU (Language Center and Foundation Year — LCFY & ASA)**: Can VGU publish the signed Decision number and promulgation date for the current Foundation Year Regulations, clarify whether the default IELTS 6.0 submission deadline is August 15 or August 31 (or cohort-specific), and confirm whether the 2024 LCFY Regulation remains in force unchanged for 2026–2027 cohorts?
+
+### [Q-06.2] `cse_034_german`, `cse_035_presentation`, `cse_036_writing`, `cse_038_placement` — Typo in LCFY Art. 3.4.3 & Exact 2026–2027 CSE Foundation Year Course Plan
+- **Issue type**: `scope_clarification`
+- **Claim**: Foundation Year course list (`60SCI025`, `60SCI026`, `60GER001`, `60EAP004`), German/English rules, and Foundation Year exam resit rules.
+- **Checked URL(s)**: `https://vgu.edu.vn/documents/10192/8332876/LCFY%2BRegulation_EN.pdf/4156e77c-ca99-477f-8dcc-d11e139d1dfc` (PDF p. 5 Art. 3.4.3, Annex 1 pp. 14–19), `https://vgu.edu.vn/en/frequently-asked-questions-faqs-` (Q6), and `https://moodle.vgu.edu.vn/course/index.php?categoryid=270`
+- **Finding**: LCFY Regulation Art. 3.4.3 (PDF p. 5) prints `"A student is not permitted to resist any exam that s/he has already passed"` (a typographical error for `"resit"`, as correctly printed in `vgu.edu.vn/en/frequently-asked-questions-faqs-` Q6). Additionally, neither the LCFY Regulation nor `vgu.edu.vn` publishes a cohort-specific CSE Foundation Year curriculum table (course codes such as `60SCI025`, `60SCI026`, `60GER001`, and `60EAP004` are verified only via Moodle Category 270 listings).
+- **Question for VGU (LCFY & CSE Program Coordinator)**: Can VGU confirm the official 2026–2027 CSE Foundation Year course list/study plan and correct `"resist"` to `"resit"` in LCFY Regulation Art. 3.4.3?
