@@ -7,6 +7,7 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 |---|---|---|---|---|---|---|---|---|---|
 | Batch 01 | `claude/verify-batch-01` | 13 | 40 | 36 | 0 | 4 | 0 | 0 | 4 |
 | Batch 02 | `claude/verify-batch-02` | 16 | 51 | 50 | 0 | 1 | 0 | 0 | 2 |
+| Batch 03 | `claude/verify-batch-03` | 14 | 58 | 58 | 0 | 0 | 0 | 0 | 1 |
 
 ## Batch 01 — Tuition (`claude/verify-batch-01`)
 
@@ -56,3 +57,12 @@ Running audit of `data/curated/knowledge_base.xlsx` (247 groups). Updated cumula
 - **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/nhaphoc-1` (M2 §3) and `https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026` (§5)
 - **Finding**: On `nhaphoc-1` under Method 2 §3 (`Yêu cầu xét tuyển`), the first bullet appears to be copied from Method 1 (`"xếp hạng từ cao đến thấp theo kết quả tổng hợp của bài thi đầu vào ... ưu tiên thí sinh có điểm bài thi kiến thức khối chuyên ngành cao hơn"`), even though Method 2 uses high-school records rather than an entrance test. Additionally, `post2026` §5 explicitly requires `Giấy chứng nhận kết quả thi tốt nghiệp THPT` for Vietnamese high-school graduates applying under Method 2, 3, 4, or 5 in the supplementary round, whereas `nhaphoc-1` M2 §2 lists only ID/passport, grade 10–12 records, and English certificate (with graduation certificate in the general checklist).
 - **Question for VGU (Marketing & Student Recruitment / ASA)**: What is the actual Method 2 tie-breaker rule (since M2 has no entrance-exam Subject Module), and should M2 applicants also upload their THPT graduation exam result certificate per the supplementary notice?
+
+## Batch 03 — Admission Part 2 & English Requirement (`claude/verify-batch-03`)
+
+### [Q-03.1] `cse_054_school_english`, `cse_172_m4_sat_2026_thresholds`, `cse_176_admissions_cutoffs_m4_guide` — EN CSE Page Stale 7.5/10 English Average & 2027 Intake Figures
+- **Issue type**: `scope_clarification`
+- **Claim**: 2026 CSE three-year high-school English average (`≥ 8.0/10` for M2/M5 on `nhaphoc-1`) and 2027 intake thresholds/cutoffs (unpublished).
+- **Checked URL(s)**: `https://tuyensinh.vgu.edu.vn/nhaphoc-1`, `https://tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`, and `https://tuyensinh.vgu.edu.vn/post/th%C3%B4ng-b%C3%A1o-tuy%E1%BB%83n-sinh-b%E1%BB%95-sung-n%C4%83m-2026`
+- **Finding**: All 2026 VGU admission notices (`nhaphoc-1`, `09/07/2026` floor notice, `10/08/2026` Round 1 cutoff notice, and `26/08/2026` supplementary notice) consistently specify `≥ 8.0/10` three-year high-school English average for CSE under Methods 2 and 5 (`7.5/10` for BCE only). However, the English CSE program overview page (`tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`), which is still labeled `2025`, displays the older 2025 figure `≥ 7.5/10`. Additionally, no 2027 intake admission thresholds or cutoffs are published yet.
+- **Question for VGU (Marketing & Student Recruitment / Admissions)**: Can VGU update the English CSE program page (`tuyensinh.vgu.edu.vn/en/chuong-trinh-dai-hoc/khoa-hoc-may-tinh`) from the 2025 `≥ 7.5/10` figure to `≥ 8.0/10` when updating to 2026/2027 rules, and confirm when 2027 intake thresholds and deadlines will be published?
